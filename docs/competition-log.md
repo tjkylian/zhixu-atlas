@@ -1086,3 +1086,10 @@ src/
   - 公网 HTTP：首页 200（991 B）；`favicon-32` 200（1,996 B）、`apple-touch-180` 200（31,303 B）、`zhixu-atlas-mark` 200（16,967 B），均为 `image/png`。
   - 公网 Playwright（`verify_brand_public.py`）：侧栏 40×40、桌面报头 36×36、手机顶栏 24×24 均加载成功；favicon 走 `/_assets/ec00f876…/assets/favicon-32-…png` 且 200；手机顶栏高 56、无横向溢出；关于页头部 logo 显示。`FAILS: none`。
 
+**V0.1.0 定稿与仓库补齐（2026-12-03 21:45）**
+
+- 缺陷与修复：手机横屏 844×390 下，侧栏头部+导航+搜索+底部合计高于视口，且侧栏本身不可滚动，导致「关于知序」「数据备份」被裁切、点不到。修复：底部固定，导航+搜索+课程/笔记列表移入 `min-h-0 flex-1 overflow-y-auto` 滚动区。
+- 部署：`dep_6b1172609d338c649ab38bc2`，资源版本 `dc9a9628ee294feab2cabd967fc03bb5`，入口 `index-BvsCbrmQ.js`，44 s 成功，状态 9 / 进度 100%，截图已刷新。
+- 公网验收（`verify_final_public.py`）：首页引用本次版本资源；844×390 下「数据备份」位于视口内（top 286 / bottom 329 / 屏高 390），可打开备份弹层与「关于知序」；无脚本错误。`FAILS: none`。
+- 仓库：重写 README；补齐 `LICENSE`（保留所有权利）、`.nvmrc`、`.editorconfig`、`CHANGELOG.md`；提交并推送，Git 标签 `v0.1.0`。
+

@@ -203,9 +203,9 @@ zhixu-atlas/
 
 ## 版本与迭代
 
-- **V0.1.0**：当前阶段的定稿版本，功能、数据模型与本地存储格式在此版本稳定。
+- **V0.1.0**：当前阶段的定稿版本，功能、数据模型与本地存储格式在此版本稳定，对应 Git 标签 `v0.1.0`。
 - 后续迭代将保持对现有本地数据的兼容，优先修复缺陷与体验细节，不轻易改动持久化结构。
-- 版本变更记录见 [开发与验收记录](docs/competition-log.md)。
+- 版本变更见 [更新日志](CHANGELOG.md)，开发与验收记录见 [开发与验收记录](docs/competition-log.md)。
 
 ---
 
@@ -231,9 +231,16 @@ tests/
 
 ## 文档
 
+- [更新日志](CHANGELOG.md)
 - [开发与验收记录](docs/competition-log.md)
 - [验收报告](docs/competition/acceptance-v0.1.0-report.md)
 - [证据报告](docs/competition/evidence-report.md)
+
+---
+
+## 许可证
+
+本项目**保留所有权利**（All Rights Reserved）。未经作者书面许可，不得复制、修改、分发、公开传播或用于商业用途。详见 [LICENSE](LICENSE)。
 
 ---
 
