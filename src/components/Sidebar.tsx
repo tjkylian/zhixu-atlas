@@ -379,6 +379,7 @@ export function Sidebar({
         </button>
       </div>
 
+      <div className="min-h-0 flex-1 overflow-y-auto">
       <nav className="px-3 pb-2">
         <button
           type="button"
@@ -519,7 +520,7 @@ export function Sidebar({
 
       <div
         className={cn(
-          'flex-1 overflow-y-auto px-1.5 pb-4',
+          'px-1.5 pb-4',
           rail && 'lg:hidden',
         )}
       >
@@ -863,6 +864,7 @@ export function Sidebar({
             </div>
           </>
         )}
+      </div>
       </div>
 
       <div className="border-t-2 border-ink px-3 pb-2 pt-2">
