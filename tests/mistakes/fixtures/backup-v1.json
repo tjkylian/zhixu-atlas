@@ -1,0 +1,44 @@
+{
+  "format": "zhixu-atlas-backup",
+  "version": 1,
+  "app": "知序 ATLAS",
+  "exportedAt": "2026-01-01T00:00:00.000Z",
+  "data": {
+    "courses": [
+      {
+        "id": "v1-course-1",
+        "title": "旧版备份课程",
+        "source": "user",
+        "createdAt": 1796276261525,
+        "updatedAt": 1796276261525
+      }
+    ],
+    "notes": [
+      {
+        "id": "v1-note-1",
+        "courseId": "v1-course-1",
+        "title": "旧版备份笔记",
+        "content": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "旧版备份正文"
+                }
+              ]
+            }
+          ]
+        },
+        "text": "旧版备份正文",
+        "source": "user",
+        "createdAt": 1796276261525,
+        "updatedAt": 1796276261525
+      }
+    ],
+    "concepts": [],
+    "relations": []
+  }
+}

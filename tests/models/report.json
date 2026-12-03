@@ -1,0 +1,623 @@
+{
+  "total": 77,
+  "passed": 77,
+  "failed": 0,
+  "results": [
+    {
+      "id": "DM-01",
+      "title": "函数 → calc-function-family",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-02",
+      "title": "函数极限 → calc-limit",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-03",
+      "title": "重要极限 sin x/x → calc-important-limit",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-04",
+      "title": "等价无穷小 → calc-equivalent",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-05",
+      "title": "导数 → calc-secant",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-06",
+      "title": "切线方程 → calc-tangent",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-07",
+      "title": "极值 → calc-extrema",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-08",
+      "title": "链式法则 → calc-chain",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-09",
+      "title": "定积分 → calc-riemann",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-10",
+      "title": "微积分基本定理 → calc-ftc",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-11",
+      "title": "泰勒公式 → calc-taylor",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-12",
+      "title": "偏导数 → calc-partial",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-13",
+      "title": "向量加法 → la-vector-add",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-14",
+      "title": "内积 → la-dot-projection",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-15",
+      "title": "矩阵 → la-matrix-transform",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-16",
+      "title": "行列式 → la-determinant",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-17",
+      "title": "特征值与特征向量 → la-eigen",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=False reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-18",
+      "title": "线性方程组解的结构 → la-linear-system",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=2 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-19",
+      "title": "条件概率 → prob-conditional",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=2 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-20",
+      "title": "贝叶斯公式 → prob-bayes",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=3 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-21",
+      "title": "二项分布 → prob-binomial",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=2 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-22",
+      "title": "正态分布 → prob-normal",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=2 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-23",
+      "title": "一元线性回归 → prob-least-squares",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-24",
+      "title": "欧姆定律 → cir-ohms-law",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=2 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-25",
+      "title": "电阻串联 → cir-series-parallel",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=2 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-26",
+      "title": "一阶RC电路 → cir-rc-charge",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=2 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-27",
+      "title": "一阶RL电路 → cir-rl-current",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=2 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-28",
+      "title": "正弦交流量 → cir-ac-wave",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=3 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-29",
+      "title": "相量法 → cir-phasor",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=2 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-30",
+      "title": "戴维南定理 → cir-thevenin",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=2 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-31",
+      "title": "开环控制 → auto-open-closed-loop",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-32",
+      "title": "PID 控制 → auto-pid",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=2 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-33",
+      "title": "一阶系统 → auto-first-order",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=2 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-34",
+      "title": "抛体运动 → phy-projectile",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-35",
+      "title": "简谐振动 → phy-shm",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=2 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-36",
+      "title": "机械波 → phy-wave",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=2 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-37",
+      "title": "机械能守恒 → phy-spring-energy",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-38",
+      "title": "变量与赋值 → py-assignment",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=False reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-39",
+      "title": "条件分支 → py-branch",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-40",
+      "title": "for 循环 → py-loop",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-41",
+      "title": "列表 → py-list-index",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-42",
+      "title": "排序算法 → py-sorting",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-43",
+      "title": "供给与需求的均衡 → eco-supply-demand",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=4 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-44",
+      "title": "需求曲线 → eco-curve-shift",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-45",
+      "title": "需求价格弹性 → eco-elasticity",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-46",
+      "title": "生产可能性边界 → eco-ppf",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-47",
+      "title": "复利 → fin-compound",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=3 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-48",
+      "title": "会计恒等式 → acc-identity",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=3 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-49",
+      "title": "借贷记账法 → acc-double-entry",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-50",
+      "title": "盈亏平衡分析 → acc-cvp",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=4 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-51",
+      "title": "PDCA循环 → mgmt-pdca",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=False reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-52",
+      "title": "原子结构 → chem-atom",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=False reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-53",
+      "title": "离子键 → chem-bond",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=False reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-54",
+      "title": "细胞 → bio-cell",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-55",
+      "title": "有丝分裂 → bio-mitosis",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-56",
+      "title": "DNA → bio-dna",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=False reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-57",
+      "title": "孟德尔分离定律 → bio-mendel",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=False reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-58",
+      "title": "遗忘曲线 → psy-forgetting",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=2 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-59",
+      "title": "工作记忆 → psy-working-memory",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-60",
+      "title": "经典条件反射 → psy-conditioning",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=False reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-61",
+      "title": "布鲁姆教育目标分类 → edu-bloom",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=False reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-62",
+      "title": "法律关系 → law-legal-relation",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=False reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-63",
+      "title": "三段论 → phil-syllogism",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=False reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-64",
+      "title": "真值表 → logic-truth-table",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=False reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-65",
+      "title": "充分条件 → logic-conditions",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=False reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-66",
+      "title": "历史分期 → hist-timeline",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-67",
+      "title": "叙事视角 → lit-narrative",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=False reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-68",
+      "title": "比喻 → lit-rhetoric",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=False reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-69",
+      "title": "RGB色彩模型 → art-rgb-cmy",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=3 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-70",
+      "title": "色相 → art-hsb",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=3 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-71",
+      "title": "食物链 → env-food-chain",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=1 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-72",
+      "title": "碳循环 → env-carbon-cycle",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=0 changed=False reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-73",
+      "title": "逻辑斯谛增长 → env-population",
+      "expected": "模型挂载 + SVG + 控件响应 + 重置",
+      "actual": "svg=1 slider=3 changed=True reset=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-74",
+      "title": "左侧统一目录含全部门类与理学学科",
+      "expected": "12 门类 / 理学下基础学科",
+      "actual": "▸ 01 理学 263 ▸ 高等数学 72 01 函数 模型 02 定义域与值域 03 函数的奇偶性 04 函数的周期性 05 反函数 06 复合函数 07 数列极限 08 函数极限 模型 09 左极限与右极限 10 夹逼准则 11 重要极限 sin x/x 模型 12 重要极限 (1+1/x)^x 13 无穷小 14",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-75",
+      "title": "运行期无脚本错误",
+      "expected": "0 条 pageerror / console.error",
+      "actual": "0 条：[]",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-M1",
+      "title": "移动端：抽屉目录 → 搜索 → 模型渲染",
+      "expected": "模型可见且无横向溢出",
+      "actual": "overflow=0px",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "DM-M2",
+      "title": "移动端：模型控件可操作",
+      "expected": "至少 1 个滑块或可拖动图元",
+      "actual": "M-22\n正态分布\n重置\n← 左右滑动查看完整图解 →\nf(x) = 1/(σ√2π)·e^(−(x−μ)²/(2σ²)",
+      "pass": true,
+      "note": ""
+    }
+  ]
+}

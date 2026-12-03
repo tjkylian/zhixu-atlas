@@ -1,0 +1,335 @@
+{
+  "summary": {
+    "total": 33,
+    "passed": 33,
+    "failed": 0,
+    "generatedAt": "2026-12-03 14:22:05"
+  },
+  "timings": {
+    "immediateReloadMs": 23
+  },
+  "environment": {
+    "appUrl": "http://127.0.0.1:5180",
+    "browser": "153.0.8010.12",
+    "headless": true
+  },
+  "results": [
+    {
+      "id": "AT01-imm-draft",
+      "category": "AT-01",
+      "title": "输入后立即刷新前，草稿已同步写入本地",
+      "expected": "存在草稿且状态为保存中/已保存",
+      "actual": "status=保存中, draft=yes",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT01-imm-restore",
+      "category": "AT-01",
+      "title": "立即刷新后重新打开，正文完整恢复",
+      "expected": "立即刷新也不能丢这段文字",
+      "actual": "立即刷新也不能丢这段文字",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT01-250ms-restore",
+      "category": "AT-01",
+      "title": "约 250ms 后刷新，两段输入都在",
+      "expected": "立即刷新…｜二百五十毫秒刷新",
+      "actual": "｜二百五十毫秒刷新立即刷新也不能丢这段文字",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT01-fast-switch",
+      "category": "AT-01",
+      "title": "快速切换笔记后切回，内容仍在",
+      "expected": "B笔记切换前的内容",
+      "actual": "B笔记切换前的内容",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT01-close-reopen",
+      "category": "AT-01",
+      "title": "关闭页面后重新打开，未保存内容被恢复",
+      "expected": "关闭重开保留",
+      "actual": "｜关闭重开保留B笔记切换前的内容",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT01-long-text",
+      "category": "AT-01",
+      "title": "4500+ 字符长文刷新后不丢失",
+      "expected": ">= 4907 字符且包含结尾标记",
+      "actual": "chars=4923",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT01-no-newer-overwrite",
+      "category": "AT-01",
+      "title": "分叉草稿不会自动覆盖较新的已保存版本",
+      "expected": "正文为已保存版本，并出现恢复提示",
+      "actual": "text='这是数据库中较新的已保存版本', prompt=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT01-ignore-keeps-db",
+      "category": "AT-01",
+      "title": "忽略草稿后数据库内容保持不变",
+      "expected": "这是数据库中较新的已保存版本",
+      "actual": "这是数据库中较新的已保存版本",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT01-undo",
+      "category": "AT-01",
+      "title": "自动保存改造后撤销仍正常工作",
+      "expected": "撤销后不再包含「撤销测试」",
+      "actual": "enabled=True, text='这是数据库中较新的已保存版本'",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT01-no-page-errors",
+      "category": "AT-01",
+      "title": "整个流程没有未捕获的页面错误",
+      "expected": "0 个错误",
+      "actual": 0,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT02-keep-approx",
+      "category": "AT-02",
+      "title": "公式命令 \\approx 的反斜杠保留",
+      "expected": "\\approx",
+      "actual": "\\approx",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT02-keep-frac",
+      "category": "AT-02",
+      "title": "公式命令 \\frac 的反斜杠保留",
+      "expected": "\\frac",
+      "actual": "\\frac",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT02-keep-lim",
+      "category": "AT-02",
+      "title": "公式命令 \\lim 的反斜杠保留",
+      "expected": "\\lim",
+      "actual": "\\lim",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT02-python-block",
+      "category": "AT-02",
+      "title": "Python 代码块原样保留（含正则与转义）",
+      "expected": "r\"\\d+\" 与 print(...)",
+      "actual": "import re\npattern = re.compile(r\"\\d+\")\nprint(\"第一行\\n第二行\")\ndef square(x):\n    retu",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT02-headings",
+      "category": "AT-02",
+      "title": "多级标题结构识别",
+      "expected": "h1>=1, h2>=2, h3>=2",
+      "actual": "h1=1, h2=2, h3=2",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT02-chinese-section",
+      "category": "AT-02",
+      "title": "中文章节与列表完整保留",
+      "expected": "包含「第一章 极限与近似」与至少 2 个列表项",
+      "actual": "ul=2, quote=1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT02-long-4500",
+      "category": "AT-02",
+      "title": "4500+ 字符长文完整导入",
+      "expected": ">= 4500 字符（原文去空白 13276 字符）",
+      "actual": 13286,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT02-raw-preserved",
+      "category": "AT-02",
+      "title": "数据库中保存的原始 Markdown 与粘贴内容完全一致",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT02-raw-button",
+      "category": "AT-02",
+      "title": "编辑器提供查看原文入口",
+      "expected": "可见",
+      "actual": 1,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT02-raw-dialog",
+      "category": "AT-02",
+      "title": "原文弹窗展示完整粘贴内容",
+      "expected": "与粘贴内容完全一致",
+      "actual": "len=13857",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT02-raw-copy",
+      "category": "AT-02",
+      "title": "复制原文得到与粘贴内容一致的文本",
+      "expected": "完全一致",
+      "actual": "len=13857",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT02-no-page-errors",
+      "category": "AT-02",
+      "title": "导入流程没有未捕获的页面错误",
+      "expected": "0 个错误",
+      "actual": 0,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT03-entry-secondary",
+      "category": "AT-03",
+      "title": "备份入口在侧栏次级菜单，首页不出现",
+      "expected": "首页 0 个，侧栏 1 个",
+      "actual": "home=0, sidebar=1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT03-cloud-notice",
+      "category": "AT-03",
+      "title": "明确说明本地存储不等于云同步",
+      "expected": "可见",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT03-export-format",
+      "category": "AT-03",
+      "title": "导出文件带明确格式与版本号",
+      "expected": "zhixu-atlas-backup / 1",
+      "actual": "zhixu-atlas-backup / 1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT03-export-scope",
+      "category": "AT-03",
+      "title": "导出包含课程、笔记、概念及关联",
+      "expected": "courses=1, notes=3, concepts=2, relations=1",
+      "actual": "courses=1, notes=3, concepts=2, relations=1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT03-restore-preview",
+      "category": "AT-03",
+      "title": "恢复前展示文件内容摘要",
+      "expected": "可见",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT03-restore-counts",
+      "category": "AT-03",
+      "title": "全新浏览器中恢复且示例数据不重复生成",
+      "expected": "示例课程标题唯一、示例笔记标题唯一、notes>=3, concepts>=2, relations>=1",
+      "actual": "courses=1, notes=3, sampleCourses=1, uniqueSampleNotes=3/3, concepts=2, relations=1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT03-restore-content",
+      "category": "AT-03",
+      "title": "恢复后的笔记标题与正文可用",
+      "expected": "示例笔记标题存在",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT03-reject-wrong-format",
+      "category": "AT-03",
+      "title": "拒绝非本应用的备份文件并提示原因",
+      "expected": "出现格式错误提示",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT03-reject-broken",
+      "category": "AT-03",
+      "title": "拒绝损坏的 JSON 文件并提示原因",
+      "expected": "出现损坏提示",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT03-bad-file-no-damage",
+      "category": "AT-03",
+      "title": "错误文件不会删除或破坏现有数据",
+      "expected": [
+        1,
+        3,
+        2,
+        1
+      ],
+      "actual": [
+        1,
+        3,
+        2,
+        1
+      ],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "AT03-idempotent",
+      "category": "AT-03",
+      "title": "重复恢复同一备份不会产生重复数据",
+      "expected": [
+        1,
+        3,
+        2,
+        1
+      ],
+      "actual": [
+        1,
+        3,
+        2,
+        1
+      ],
+      "pass": true,
+      "note": ""
+    }
+  ]
+}

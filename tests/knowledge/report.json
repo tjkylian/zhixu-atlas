@@ -1,0 +1,559 @@
+{
+  "generatedAt": "2026-12-03 16:42:04",
+  "environment": {
+    "appUrl": "http://127.0.0.1:5180",
+    "browser": "153.0.8010.12",
+    "viewport": "1440x900",
+    "headless": true,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36"
+  },
+  "summary": {
+    "total": 43,
+    "passed": 43,
+    "failed": 0
+  },
+  "timings": {
+    "reloadAndOpenMs": 256,
+    "pasteToMarksMs": 220,
+    "reloadToMarksMs": 284,
+    "typeChars": 34,
+    "typeTotalMs": 151,
+    "typePerCharMs": 4.44
+  },
+  "details": {
+    "note": {
+      "id": "24655a9f-f95e-49d6-b4b6-34f19dc98de0",
+      "courseId": "1afc6df3-35ae-4592-a35d-94bdae43fa23"
+    },
+    "marks": {
+      "expected": {
+        "函数极限": 4,
+        "极限": 22,
+        "导数": 15,
+        "矩阵": 15,
+        "向量": 12,
+        "梯度下降": 6,
+        "反馈控制": 6,
+        "传感器": 6,
+        "Python": 8,
+        "None": 5,
+        "matrix": 4,
+        "learn": 0,
+        "PID": 3,
+        "AI": 4
+      },
+      "actual": {
+        "Python": 8,
+        "极限": 22,
+        "函数极限": 4,
+        "导数": 15,
+        "向量": 12,
+        "矩阵": 15,
+        "matrix": 4,
+        "None": 5,
+        "AI": 4,
+        "梯度下降": 6,
+        "传感器": 6,
+        "反馈控制": 6,
+        "PID": 3
+      },
+      "totalExpected": 110,
+      "totalActual": 110
+    },
+    "paste": {
+      "longTasks": [],
+      "mutations": {
+        "childList": 421,
+        "added": 193,
+        "removed": 1
+      },
+      "ms": 220
+    },
+    "candidates": {
+      "names": [
+        "机器学习",
+        "神经网络",
+        "数列极限",
+        "神经元",
+        "函数值"
+      ],
+      "counts": [
+        8,
+        6,
+        2,
+        2,
+        2
+      ]
+    },
+    "afterCandidateTotalMarks": 118,
+    "typing": {
+      "longTasks": [],
+      "mutations": {
+        "childList": 8,
+        "added": 4,
+        "removed": 0
+      }
+    },
+    "timings": {
+      "reloadAndOpenMs": 256,
+      "pasteToMarksMs": 220,
+      "reloadToMarksMs": 284,
+      "typeChars": 34,
+      "typeTotalMs": 151,
+      "typePerCharMs": 4.44
+    }
+  },
+  "results": [
+    {
+      "id": "A-函数极限",
+      "category": "识别准确率",
+      "title": "概念「函数极限」标记数量",
+      "expected": 4,
+      "actual": 4,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-极限",
+      "category": "识别准确率",
+      "title": "概念「极限」标记数量",
+      "expected": 22,
+      "actual": 22,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-导数",
+      "category": "识别准确率",
+      "title": "概念「导数」标记数量",
+      "expected": 15,
+      "actual": 15,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-矩阵",
+      "category": "识别准确率",
+      "title": "概念「矩阵」标记数量",
+      "expected": 15,
+      "actual": 15,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-向量",
+      "category": "识别准确率",
+      "title": "概念「向量」标记数量",
+      "expected": 12,
+      "actual": 12,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-梯度下降",
+      "category": "识别准确率",
+      "title": "概念「梯度下降」标记数量",
+      "expected": 6,
+      "actual": 6,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-反馈控制",
+      "category": "识别准确率",
+      "title": "概念「反馈控制」标记数量",
+      "expected": 6,
+      "actual": 6,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-传感器",
+      "category": "识别准确率",
+      "title": "概念「传感器」标记数量",
+      "expected": 6,
+      "actual": 6,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-Python",
+      "category": "识别准确率",
+      "title": "概念「Python」标记数量",
+      "expected": 8,
+      "actual": 8,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-None",
+      "category": "识别准确率",
+      "title": "概念「None」标记数量",
+      "expected": 5,
+      "actual": 5,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-matrix",
+      "category": "识别准确率",
+      "title": "概念「matrix」标记数量",
+      "expected": 4,
+      "actual": 4,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-learn",
+      "category": "识别准确率",
+      "title": "概念「learn」标记数量",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-PID",
+      "category": "识别准确率",
+      "title": "概念「PID」标记数量",
+      "expected": 3,
+      "actual": 3,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-AI",
+      "category": "识别准确率",
+      "title": "概念「AI」标记数量",
+      "expected": 4,
+      "actual": 4,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-total",
+      "category": "识别准确率",
+      "title": "正文标记总数",
+      "expected": 110,
+      "actual": 110,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-text",
+      "category": "正文完整性",
+      "title": "识别前后正文纯文本一致（忽略空白）",
+      "expected": 3442,
+      "actual": 3442,
+      "pass": true,
+      "note": "装饰不改写文档内容"
+    },
+    {
+      "id": "A-negative",
+      "category": "误报检查",
+      "title": "未收录术语不被标记",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-spot-AIGC 指",
+      "category": "人工标注位置",
+      "title": "段落「AIGC 指生成式内容」标记",
+      "expected": {},
+      "actual": {},
+      "pass": true,
+      "note": "AI 不应命中 AIGC"
+    },
+    {
+      "id": "A-spot-英文资料里，",
+      "category": "人工标注位置",
+      "title": "段落「英文资料里，matrix」标记",
+      "expected": {
+        "matrix": 3,
+        "Matrix": 1,
+        "矩阵": 1
+      },
+      "actual": {
+        "matrix": 3,
+        "矩阵": 1,
+        "Matrix": 1
+      },
+      "pass": true,
+      "note": "大小写不敏感命中 Matrix；matrices 不应命中 matrix"
+    },
+    {
+      "id": "A-spot-初学最容易混",
+      "category": "人工标注位置",
+      "title": "段落「初学最容易混淆的是函数极限与数列极限」标记",
+      "expected": {
+        "极限": 3,
+        "函数极限": 3
+      },
+      "actual": {
+        "极限": 3,
+        "函数极限": 3
+      },
+      "pass": true,
+      "note": "长名称优先：函数极限整体占用，不重复标记内部极限"
+    },
+    {
+      "id": "A-spot-训练神经网络",
+      "category": "人工标注位置",
+      "title": "段落「训练神经网络的核心是梯度下降」标记",
+      "expected": {
+        "梯度下降": 2
+      },
+      "actual": {
+        "梯度下降": 2
+      },
+      "pass": true,
+      "note": "learning rate / learner's pace 不应命中 learn"
+    },
+    {
+      "id": "A-boundary",
+      "category": "相似术语",
+      "title": "长名称优先与英文边界（极限 22 / 函数极限 4 / learn 0 / AI 4）",
+      "expected": "极限22,函数极限4,learn0,AI4",
+      "actual": "极限22,函数极限4,learn0,AI4",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-click",
+      "category": "交互",
+      "title": "点击正文标记打开概念速览",
+      "expected": "函数极限",
+      "actual": "函数极限",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "C-paste",
+      "category": "大段粘贴",
+      "title": "清空后重新粘贴，标记数量恢复",
+      "expected": 110,
+      "actual": 110,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "C-paste-per",
+      "category": "大段粘贴",
+      "title": "粘贴后各概念标记与预期一致",
+      "expected": {
+        "函数极限": 4,
+        "极限": 22,
+        "导数": 15,
+        "矩阵": 15,
+        "向量": 12,
+        "梯度下降": 6,
+        "反馈控制": 6,
+        "传感器": 6,
+        "Python": 8,
+        "None": 5,
+        "matrix": 4,
+        "learn": 0,
+        "PID": 3,
+        "AI": 4
+      },
+      "actual": {
+        "Python": 8,
+        "极限": 22,
+        "函数极限": 4,
+        "导数": 15,
+        "向量": 12,
+        "矩阵": 15,
+        "matrix": 4,
+        "None": 5,
+        "AI": 4,
+        "梯度下降": 6,
+        "传感器": 6,
+        "反馈控制": 6,
+        "PID": 3
+      },
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "C-autosave",
+      "category": "自动保存",
+      "title": "大段粘贴后正文已自动保存",
+      "expected": 3442,
+      "actual": 3442,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-delete",
+      "category": "删除更新",
+      "title": "删除末尾文字后标记减少",
+      "expected": "<110",
+      "actual": 108,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-undo",
+      "category": "撤销",
+      "title": "撤销后标记恢复",
+      "expected": 110,
+      "actual": 110,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-redo",
+      "category": "重做",
+      "title": "重做后标记再次减少",
+      "expected": "<110",
+      "actual": 108,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-undo2",
+      "category": "撤销",
+      "title": "再次撤销后恢复完整标记",
+      "expected": 110,
+      "actual": 110,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "E-reload",
+      "category": "刷新",
+      "title": "刷新后正文与概念关联保留",
+      "expected": 110,
+      "actual": 110,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "E-duplicate",
+      "category": "数据完整性",
+      "title": "重复粘贴不产生重复概念/关系",
+      "expected": {
+        "concepts": 14,
+        "relations": 0,
+        "uniqueNames": 14
+      },
+      "actual": {
+        "concepts": 14,
+        "relations": 0,
+        "uniqueNames": 14
+      },
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-candidates",
+      "category": "候选推荐",
+      "title": "候选区出现且不超过 5 条",
+      "expected": "1..5",
+      "actual": 5,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-must",
+      "category": "候选推荐",
+      "title": "包含明确术语（机器学习、神经网络）",
+      "expected": [
+        "机器学习",
+        "神经网络"
+      ],
+      "actual": [
+        "机器学习",
+        "神经网络",
+        "数列极限",
+        "神经元",
+        "函数值"
+      ],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-forbid",
+      "category": "候选推荐",
+      "title": "不把通用高频词当概念",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-no-auto",
+      "category": "候选推荐",
+      "title": "点击前不创建任何概念",
+      "expected": 14,
+      "actual": 14,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-create",
+      "category": "候选推荐",
+      "title": "点击「设为概念」后只新增一条概念",
+      "expected": 15,
+      "actual": 15,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-mark-new",
+      "category": "候选推荐",
+      "title": "确认后正文立即出现该概念标记",
+      "expected": ">0（原文出现 8 次）",
+      "actual": 8,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-type",
+      "category": "输入性能",
+      "title": "输入 34 字后新增 4 个标记",
+      "expected": 122,
+      "actual": 122,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-dom",
+      "category": "输入性能",
+      "title": "输入时没有整篇重建（新增元素节点少）",
+      "expected": "<20",
+      "actual": 4,
+      "pass": true,
+      "note": "装饰采用映射更新，仅局部 DOM 变化"
+    },
+    {
+      "id": "G-longtask",
+      "category": "输入性能",
+      "title": "逐字输入期间无超过 200ms 的长任务",
+      "expected": "[]",
+      "actual": [],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-text",
+      "category": "输入性能",
+      "title": "输入内容确实写入正文",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-undo",
+      "category": "撤销",
+      "title": "撤销输入后标记回到输入前（装饰不进入历史）",
+      "expected": 118,
+      "actual": 118,
+      "pass": true,
+      "note": ""
+    }
+  ]
+}

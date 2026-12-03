@@ -1,0 +1,691 @@
+{
+  "label": "final",
+  "generatedAt": "2026-11-28 19:25:02",
+  "summary": {
+    "runs": 3,
+    "fcp": 2328,
+    "lcp": 2328,
+    "cls": 0.0,
+    "tbt": 0,
+    "homeReady": 2229.5,
+    "domContentLoaded": 2218.5,
+    "loadEventEnd": 2218.6,
+    "wallLoadMs": 4144,
+    "longestTask": 0,
+    "initialRequestCount": 2,
+    "initialTransferBytes": 380312,
+    "initialDecodedBytes": 1263614,
+    "initialByType": {
+      "script": {
+        "count": 1,
+        "transfer": 358307
+      },
+      "link": {
+        "count": 1,
+        "transfer": 22005
+      }
+    },
+    "initialJs": [
+      {
+        "name": "index-CRaI7Osj.js",
+        "initiator": "script",
+        "transfer": 358307,
+        "encoded": 358007,
+        "decoded": 1165307,
+        "duration": 1991,
+        "start": 177
+      }
+    ],
+    "initialCss": [
+      {
+        "name": "index-LKD61_cW.css",
+        "initiator": "link",
+        "transfer": 22005,
+        "encoded": 21705,
+        "decoded": 98307,
+        "duration": 386,
+        "start": 177
+      }
+    ],
+    "moduleMedians": {
+      "knowledgeOpenMs": 360,
+      "modelMs": 464,
+      "englishFirstPaintMs": 362,
+      "englishSettledMs": 366
+    },
+    "duplicates": [
+      {},
+      {},
+      {}
+    ],
+    "errors": [],
+    "englishResources": [
+      {
+        "name": "words.basic-w1hngRvy.js",
+        "transfer": 14401,
+        "duration": 268
+      }
+    ],
+    "modelResources": [
+      {
+        "name": "calculus-Dy5y_Mhi.js",
+        "transfer": 6713,
+        "duration": 276
+      }
+    ],
+    "knowledgeNewResources": [
+      {
+        "name": "KnowledgeMap-BnUYaROl.js",
+        "transfer": 11440,
+        "duration": 226
+      }
+    ]
+  },
+  "runs": [
+    {
+      "profile": "normal",
+      "run": 1,
+      "home": {
+        "fcp": 316,
+        "lcp": 316,
+        "cls": 0.0002475033355838477,
+        "tbt": 0,
+        "homeReady": 216,
+        "domContentLoaded": 204.80000001192093,
+        "loadEventEnd": 204.80000001192093,
+        "responseEnd": 95.90000000596046,
+        "longtaskCount": 0,
+        "longestTask": 0,
+        "nodes": 380,
+        "resources": [
+          {
+            "name": "index-CRaI7Osj.js",
+            "initiator": "script",
+            "transfer": 358307,
+            "encoded": 358007,
+            "decoded": 1165307,
+            "duration": 65,
+            "start": 101
+          },
+          {
+            "name": "index-LKD61_cW.css",
+            "initiator": "link",
+            "transfer": 22005,
+            "encoded": 21705,
+            "decoded": 98307,
+            "duration": 49,
+            "start": 101
+          }
+        ],
+        "wallLoadMs": 2148
+      },
+      "errors": [],
+      "modules": {
+        "knowledgeOpenMs": 124,
+        "knowledgeNewResources": [
+          {
+            "name": "KnowledgeMap-BnUYaROl.js",
+            "initiator": "script",
+            "transfer": 11440,
+            "encoded": 11140,
+            "decoded": 35855,
+            "duration": 6,
+            "start": 2180
+          },
+          {
+            "name": "calculus-Dy5y_Mhi.js",
+            "initiator": "script",
+            "transfer": 6713,
+            "encoded": 6413,
+            "decoded": 23638,
+            "duration": 5,
+            "start": 2208
+          },
+          {
+            "name": "ui-l9ArWPIK.js",
+            "initiator": "script",
+            "transfer": 4047,
+            "encoded": 3747,
+            "decoded": 8849,
+            "duration": 6,
+            "start": 2208
+          },
+          {
+            "name": "KaTeX_Math-Italic-t53AETM-.woff2",
+            "initiator": "css",
+            "transfer": 16740,
+            "encoded": 16440,
+            "decoded": 16440,
+            "duration": 6,
+            "start": 2212
+          },
+          {
+            "name": "KaTeX_Main-Regular-B22Nviop.woff2",
+            "initiator": "css",
+            "transfer": 26572,
+            "encoded": 26272,
+            "decoded": 26272,
+            "duration": 5,
+            "start": 2212
+          }
+        ],
+        "modelMs": 469,
+        "modelResource": [
+          {
+            "name": "calculus-Dy5y_Mhi.js",
+            "transfer": 6713,
+            "duration": 5
+          }
+        ],
+        "englishFirstPaintMs": 88,
+        "englishSettledMs": 99,
+        "englishResources": [
+          {
+            "name": "words.basic-w1hngRvy.js",
+            "transfer": 14401,
+            "duration": 10
+          },
+          {
+            "name": "words.college-D97Oj7Bv.js",
+            "transfer": 17147,
+            "duration": 5
+          },
+          {
+            "name": "words.cet-DMCQLQJb.js",
+            "transfer": 19253,
+            "duration": 5
+          },
+          {
+            "name": "words.extra-CuZS2_D5.js",
+            "transfer": 10529,
+            "duration": 7
+          }
+        ],
+        "duplicateResources": {}
+      },
+      "errorsAll": []
+    },
+    {
+      "profile": "normal",
+      "run": 2,
+      "home": {
+        "fcp": 184,
+        "lcp": 184,
+        "cls": 0.0002475033355838477,
+        "tbt": 0,
+        "homeReady": 93.40000000596046,
+        "domContentLoaded": 83.90000000596046,
+        "loadEventEnd": 83.90000000596046,
+        "responseEnd": 4,
+        "longtaskCount": 0,
+        "longestTask": 0,
+        "nodes": 380,
+        "resources": [
+          {
+            "name": "index-CRaI7Osj.js",
+            "initiator": "script",
+            "transfer": 358307,
+            "encoded": 358007,
+            "decoded": 1165307,
+            "duration": 35,
+            "start": 7
+          },
+          {
+            "name": "index-LKD61_cW.css",
+            "initiator": "link",
+            "transfer": 22005,
+            "encoded": 21705,
+            "decoded": 98307,
+            "duration": 35,
+            "start": 7
+          }
+        ],
+        "wallLoadMs": 2004
+      },
+      "errors": [],
+      "modules": {
+        "knowledgeOpenMs": 108,
+        "knowledgeNewResources": [
+          {
+            "name": "KnowledgeMap-BnUYaROl.js",
+            "initiator": "script",
+            "transfer": 11440,
+            "encoded": 11140,
+            "decoded": 35855,
+            "duration": 5,
+            "start": 2031
+          },
+          {
+            "name": "calculus-Dy5y_Mhi.js",
+            "initiator": "script",
+            "transfer": 6713,
+            "encoded": 6413,
+            "decoded": 23638,
+            "duration": 3,
+            "start": 2061
+          },
+          {
+            "name": "ui-l9ArWPIK.js",
+            "initiator": "script",
+            "transfer": 4047,
+            "encoded": 3747,
+            "decoded": 8849,
+            "duration": 4,
+            "start": 2061
+          },
+          {
+            "name": "KaTeX_Math-Italic-t53AETM-.woff2",
+            "initiator": "css",
+            "transfer": 16740,
+            "encoded": 16440,
+            "decoded": 16440,
+            "duration": 3,
+            "start": 2065
+          },
+          {
+            "name": "KaTeX_Main-Regular-B22Nviop.woff2",
+            "initiator": "css",
+            "transfer": 26572,
+            "encoded": 26272,
+            "decoded": 26272,
+            "duration": 4,
+            "start": 2066
+          }
+        ],
+        "modelMs": 533,
+        "modelResource": [
+          {
+            "name": "calculus-Dy5y_Mhi.js",
+            "transfer": 6713,
+            "duration": 3
+          }
+        ],
+        "englishFirstPaintMs": 98,
+        "englishSettledMs": 103,
+        "englishResources": [
+          {
+            "name": "words.basic-w1hngRvy.js",
+            "transfer": 14401,
+            "duration": 8
+          },
+          {
+            "name": "words.college-D97Oj7Bv.js",
+            "transfer": 17147,
+            "duration": 5
+          },
+          {
+            "name": "words.cet-DMCQLQJb.js",
+            "transfer": 19253,
+            "duration": 4
+          },
+          {
+            "name": "words.extra-CuZS2_D5.js",
+            "transfer": 10529,
+            "duration": 6
+          },
+          {
+            "name": "cet6-Cj3KyBI4.js",
+            "transfer": 25822,
+            "duration": 6
+          },
+          {
+            "name": "cet6b-WUu38lSm.js",
+            "transfer": 29026,
+            "duration": 11
+          }
+        ],
+        "duplicateResources": {}
+      },
+      "errorsAll": []
+    },
+    {
+      "profile": "normal",
+      "run": 3,
+      "home": {
+        "fcp": 184,
+        "lcp": 184,
+        "cls": 0.0002475033355838477,
+        "tbt": 0,
+        "homeReady": 103.09999999403954,
+        "domContentLoaded": 91.80000001192093,
+        "loadEventEnd": 91.80000001192093,
+        "responseEnd": 4.699999988079071,
+        "longtaskCount": 0,
+        "longestTask": 0,
+        "nodes": 380,
+        "resources": [
+          {
+            "name": "index-CRaI7Osj.js",
+            "initiator": "script",
+            "transfer": 358307,
+            "encoded": 358007,
+            "decoded": 1165307,
+            "duration": 40,
+            "start": 8
+          },
+          {
+            "name": "index-LKD61_cW.css",
+            "initiator": "link",
+            "transfer": 22005,
+            "encoded": 21705,
+            "decoded": 98307,
+            "duration": 40,
+            "start": 9
+          }
+        ],
+        "wallLoadMs": 2014
+      },
+      "errors": [],
+      "modules": {
+        "knowledgeOpenMs": 108,
+        "knowledgeNewResources": [
+          {
+            "name": "KnowledgeMap-BnUYaROl.js",
+            "initiator": "script",
+            "transfer": 11440,
+            "encoded": 11140,
+            "decoded": 35855,
+            "duration": 5,
+            "start": 2040
+          },
+          {
+            "name": "calculus-Dy5y_Mhi.js",
+            "initiator": "script",
+            "transfer": 6713,
+            "encoded": 6413,
+            "decoded": 23638,
+            "duration": 5,
+            "start": 2068
+          },
+          {
+            "name": "ui-l9ArWPIK.js",
+            "initiator": "script",
+            "transfer": 4047,
+            "encoded": 3747,
+            "decoded": 8849,
+            "duration": 5,
+            "start": 2068
+          },
+          {
+            "name": "KaTeX_Math-Italic-t53AETM-.woff2",
+            "initiator": "css",
+            "transfer": 16740,
+            "encoded": 16440,
+            "decoded": 16440,
+            "duration": 4,
+            "start": 2071
+          },
+          {
+            "name": "KaTeX_Main-Regular-B22Nviop.woff2",
+            "initiator": "css",
+            "transfer": 26572,
+            "encoded": 26272,
+            "decoded": 26272,
+            "duration": 5,
+            "start": 2071
+          }
+        ],
+        "modelMs": 486,
+        "modelResource": [
+          {
+            "name": "calculus-Dy5y_Mhi.js",
+            "transfer": 6713,
+            "duration": 5
+          }
+        ],
+        "englishFirstPaintMs": 95,
+        "englishSettledMs": 100,
+        "englishResources": [
+          {
+            "name": "words.basic-w1hngRvy.js",
+            "transfer": 14401,
+            "duration": 5
+          },
+          {
+            "name": "words.college-D97Oj7Bv.js",
+            "transfer": 17147,
+            "duration": 4
+          },
+          {
+            "name": "words.cet-DMCQLQJb.js",
+            "transfer": 19253,
+            "duration": 4
+          },
+          {
+            "name": "words.extra-CuZS2_D5.js",
+            "transfer": 10529,
+            "duration": 5
+          },
+          {
+            "name": "cet6-Cj3KyBI4.js",
+            "transfer": 25822,
+            "duration": 5
+          },
+          {
+            "name": "cet6b-WUu38lSm.js",
+            "transfer": 29026,
+            "duration": 10
+          }
+        ],
+        "duplicateResources": {}
+      },
+      "errorsAll": []
+    },
+    {
+      "profile": "fast3g",
+      "run": 1,
+      "home": {
+        "fcp": 2320,
+        "lcp": 2320,
+        "cls": 0.0002475033355838477,
+        "tbt": 0,
+        "homeReady": 2215.2000000178814,
+        "domContentLoaded": 2203.9000000059605,
+        "loadEventEnd": 2203.9000000059605,
+        "responseEnd": 173.90000000596046,
+        "longtaskCount": 0,
+        "longestTask": 0,
+        "nodes": 380,
+        "resources": [
+          {
+            "name": "index-CRaI7Osj.js",
+            "initiator": "script",
+            "transfer": 358307,
+            "encoded": 358007,
+            "decoded": 1165307,
+            "duration": 1991,
+            "start": 177
+          },
+          {
+            "name": "index-LKD61_cW.css",
+            "initiator": "link",
+            "transfer": 22005,
+            "encoded": 21705,
+            "decoded": 98307,
+            "duration": 386,
+            "start": 177
+          }
+        ],
+        "wallLoadMs": 4140
+      },
+      "errors": [],
+      "modules": {
+        "knowledgeOpenMs": 360,
+        "knowledgeNewResources": [
+          {
+            "name": "KnowledgeMap-BnUYaROl.js",
+            "initiator": "script",
+            "transfer": 11440,
+            "encoded": 11140,
+            "decoded": 35855,
+            "duration": 226,
+            "start": 4176
+          }
+        ],
+        "modelMs": 464,
+        "modelResource": [
+          {
+            "name": "calculus-Dy5y_Mhi.js",
+            "transfer": 6713,
+            "duration": 276
+          }
+        ],
+        "englishFirstPaintMs": 362,
+        "englishSettledMs": 366,
+        "englishResources": [
+          {
+            "name": "words.basic-w1hngRvy.js",
+            "transfer": 14401,
+            "duration": 268
+          }
+        ],
+        "duplicateResources": {}
+      },
+      "errorsAll": []
+    },
+    {
+      "profile": "fast3g",
+      "run": 2,
+      "home": {
+        "fcp": 2332,
+        "lcp": 2332,
+        "cls": 0.0002475033355838477,
+        "tbt": 0,
+        "homeReady": 2244,
+        "domContentLoaded": 2233.899999976158,
+        "loadEventEnd": 2233.899999976158,
+        "responseEnd": 176.59999999403954,
+        "longtaskCount": 0,
+        "longestTask": 0,
+        "nodes": 380,
+        "resources": [
+          {
+            "name": "index-CRaI7Osj.js",
+            "initiator": "script",
+            "transfer": 358307,
+            "encoded": 358007,
+            "decoded": 1165307,
+            "duration": 2013,
+            "start": 187
+          },
+          {
+            "name": "index-LKD61_cW.css",
+            "initiator": "link",
+            "transfer": 22005,
+            "encoded": 21705,
+            "decoded": 98307,
+            "duration": 390,
+            "start": 187
+          }
+        ],
+        "wallLoadMs": 4149
+      },
+      "errors": [],
+      "modules": {
+        "knowledgeOpenMs": 360,
+        "knowledgeNewResources": [
+          {
+            "name": "KnowledgeMap-BnUYaROl.js",
+            "initiator": "script",
+            "transfer": 11440,
+            "encoded": 11140,
+            "decoded": 35855,
+            "duration": 223,
+            "start": 4184
+          }
+        ],
+        "modelMs": 460,
+        "modelResource": [
+          {
+            "name": "calculus-Dy5y_Mhi.js",
+            "transfer": 6713,
+            "duration": 264
+          }
+        ],
+        "englishFirstPaintMs": 354,
+        "englishSettledMs": 360,
+        "englishResources": [
+          {
+            "name": "words.basic-w1hngRvy.js",
+            "transfer": 14401,
+            "duration": 266
+          }
+        ],
+        "duplicateResources": {}
+      },
+      "errorsAll": []
+    },
+    {
+      "profile": "fast3g",
+      "run": 3,
+      "home": {
+        "fcp": 2328,
+        "lcp": 2328,
+        "cls": 0.0002475033355838477,
+        "tbt": 0,
+        "homeReady": 2229.5,
+        "domContentLoaded": 2218.5,
+        "loadEventEnd": 2218.600000023842,
+        "responseEnd": 177.80000001192093,
+        "longtaskCount": 0,
+        "longestTask": 0,
+        "nodes": 380,
+        "resources": [
+          {
+            "name": "index-CRaI7Osj.js",
+            "initiator": "script",
+            "transfer": 358307,
+            "encoded": 358007,
+            "decoded": 1165307,
+            "duration": 2004,
+            "start": 181
+          },
+          {
+            "name": "index-LKD61_cW.css",
+            "initiator": "link",
+            "transfer": 22005,
+            "encoded": 21705,
+            "decoded": 98307,
+            "duration": 385,
+            "start": 181
+          }
+        ],
+        "wallLoadMs": 4144
+      },
+      "errors": [],
+      "modules": {
+        "knowledgeOpenMs": 345,
+        "knowledgeNewResources": [
+          {
+            "name": "KnowledgeMap-BnUYaROl.js",
+            "initiator": "script",
+            "transfer": 11440,
+            "encoded": 11140,
+            "decoded": 35855,
+            "duration": 214,
+            "start": 4174
+          }
+        ],
+        "modelMs": 472,
+        "modelResource": [
+          {
+            "name": "calculus-Dy5y_Mhi.js",
+            "transfer": 6713,
+            "duration": 273
+          }
+        ],
+        "englishFirstPaintMs": 364,
+        "englishSettledMs": 368,
+        "englishResources": [
+          {
+            "name": "words.basic-w1hngRvy.js",
+            "transfer": 14401,
+            "duration": 268
+          }
+        ],
+        "duplicateResources": {}
+      },
+      "errorsAll": []
+    }
+  ]
+}

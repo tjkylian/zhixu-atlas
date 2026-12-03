@@ -1,0 +1,476 @@
+{
+  "generatedAt": "2026-12-03 13:38:04",
+  "environment": {
+    "appUrl": "http://127.0.0.1:5180",
+    "browser": "153.0.8010.12",
+    "viewport": "1440x900",
+    "headless": true,
+    "sourceChars": {
+      "math": 3013,
+      "electrical": 1281,
+      "python": 2131
+    }
+  },
+  "summary": {
+    "total": 44,
+    "passed": 44,
+    "failed": 0
+  },
+  "timings": {
+    "mathImportMs": 334
+  },
+  "details": {
+    "environment": {
+      "appUrl": "http://127.0.0.1:5180",
+      "browser": "153.0.8010.12",
+      "viewport": "1440x900",
+      "headless": true,
+      "sourceChars": {
+        "math": 3013,
+        "electrical": 1281,
+        "python": 2131
+      }
+    },
+    "timings": {
+      "mathImportMs": 334
+    },
+    "storedChars": {
+      "math": 2898,
+      "python": 1915,
+      "electrical": 1212
+    },
+    "connectionTitles": [
+      "极限：从「接近」理解变化",
+      "旧笔记：极限的 ε–δ 定义"
+    ],
+    "sourceChars": {
+      "math": 3013,
+      "electrical": 1281,
+      "python": 2131
+    },
+    "uncaughtErrors": []
+  },
+  "results": [
+    {
+      "id": "A-home-quick",
+      "category": "首页",
+      "title": "首页提供「随手记」入口",
+      "expected": "可见",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-home-import",
+      "category": "首页",
+      "title": "首页提供「导入并整理」入口",
+      "expected": "可见",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "A-sidebar-home",
+      "category": "首页",
+      "title": "侧栏保留「首页」次级入口并标记当前位置",
+      "expected": "page",
+      "actual": "page",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-quick-open",
+      "category": "随手记",
+      "title": "点击随手记直接打开空白笔记，无需先创建课程",
+      "expected": "所属课程=随手记",
+      "actual": "随手记",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-quick-autosave",
+      "category": "随手记",
+      "title": "随手记内容自动保存到 IndexedDB",
+      "expected": "正文包含输入内容",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-quick-persist-home",
+      "category": "随手记",
+      "title": "刷新后首页「最近的笔记」保留随手记",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-quick-persist-content",
+      "category": "随手记",
+      "title": "刷新后重新打开，随手记正文完整",
+      "expected": "随手记下今天课堂的两个关键词，明天补充例子。",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-math-title",
+      "category": "导入整理",
+      "title": "高等数学笔记自动生成标题",
+      "expected": "高等数学 · 极限与连续",
+      "actual": "高等数学 · 极限与连续",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-math-course",
+      "category": "导入整理",
+      "title": "高等数学笔记匹配现有课程",
+      "expected": "高等数学",
+      "actual": "高等数学",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-math-headings",
+      "category": "格式兼容",
+      "title": "Markdown 标题层级被识别",
+      "expected": "h1>=1 且 h2>=8 且 h3>=4",
+      "actual": "h1=1 h2=12 h3=14",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-math-lists",
+      "category": "格式兼容",
+      "title": "有序列表与无序列表被识别",
+      "expected": "ul>=10 且 ol>=6",
+      "actual": "ul=17 ol=10",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-math-quote-bold",
+      "category": "格式兼容",
+      "title": "引用与粗体被识别",
+      "expected": "quote>=2 且 strong>=1",
+      "actual": "quote=3 strong=1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-math-fidelity",
+      "category": "内容完整性",
+      "title": "公式 / 表格 / 链接 / 不等式原文完整保留",
+      "expected": [
+        "极限研究的是「无限接近」",
+        "先判断趋势，再计算数值",
+        "任意给定的 ε > 0",
+        "左极限与右极限都存在且相等时",
+        "| 概念 | 含义 | 典型写法 |",
+        "当 a < b 且 b > 0 时",
+        "[课程讲义](https://example.com/calculus)",
+        "无穷小的比较",
+        "课后延伸"
+      ],
+      "actual": [],
+      "pass": true,
+      "note": "未找到：[]"
+    },
+    {
+      "id": "D-math-formula",
+      "category": "内容完整性",
+      "title": "$$...$$ 转为真实 KaTeX 公式节点，原文可核对",
+      "expected": "katex>=1 且 LaTeX 源码命中",
+      "actual": "katex=2 latex=\\lim_{x \\to 0}\\frac{\\sin x}{x} = 1\n\\lim_{x \\to \\infty}\\left(1 + \\frac{1}{x}\\right)^{x} = e",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-math-no-escape",
+      "category": "内容完整性",
+      "title": "Markdown 没有被重复转义",
+      "expected": "不含 &amp; / &lt;",
+      "actual": "不含",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-math-long",
+      "category": "长文",
+      "title": "3000～5000 字长文可正常导入（原文 3000 字以上）",
+      "expected": "原文 3013 字，落库 2898 字",
+      "actual": "原文 3013 字，落库 2898 字",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-math-import-speed",
+      "category": "长文",
+      "title": "长文导入耗时在可接受范围",
+      "expected": "< 8000 ms",
+      "actual": "334 ms",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-math-one-note",
+      "category": "数据安全",
+      "title": "一次导入只新增一篇笔记",
+      "expected": 6,
+      "actual": 6,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-math-course-untouched",
+      "category": "数据安全",
+      "title": "匹配课程时不修改原有课程数据",
+      "expected": 1796276262371,
+      "actual": 1796276262371,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-math-spotlight",
+      "category": "知识联系",
+      "title": "导入后自动识别已有概念",
+      "expected": "含「极限」",
+      "actual": "概念选项 /  / 这篇笔记 / 已识别 / 01 / 01 / 极限 / 65× / 可能的新概念 / 点击才创建 / 右极限 8× 创建 / 左极限 6× 创建 / 数列极限 5× 创建 / 函数值 5× 创建 / 完整概念面板 / → / 知识脉络 / ATLAS →",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-math-connections",
+      "category": "知识联系",
+      "title": "导入后自动推荐相关旧笔记",
+      "expected": "旧笔记：极限的 ε–δ 定义",
+      "actual": [
+        "极限：从「接近」理解变化",
+        "旧笔记：极限的 ε–δ 定义"
+      ],
+      "pass": true,
+      "note": "推荐卡片：极限：从「接近」理解变化、旧笔记：极限的 ε–δ 定义"
+    },
+    {
+      "id": "D-math-connection-excerpt",
+      "category": "知识联系",
+      "title": "推荐旧笔记时展示可核对摘录",
+      "expected": "含「趋于」或原文片段",
+      "actual": "01\n极限：从「接近」理解变化\n回看 →\n\n也记录过极限\n\n极限不关心「最终到达哪里」，而关心「无限接近哪里」。它是整个微积分的第一块地基。、02\n旧笔记：极限的 ε–δ 定义\n回看 →\n\n也记录过极限\n\n数列极限的 ε–δ 定义：对任意 ε > 0，存在 N，当 n > N 时，|aₙ − L| < ε。极限存在时，",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-math-concept-linked",
+      "category": "知识联系",
+      "title": "导入后把新笔记挂到已有概念上（不新建概念）",
+      "expected": "noteIds 增加 1 且概念总数仍为 1",
+      "actual": "noteIds=2 概念数=1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "E-elec-title",
+      "category": "导入整理",
+      "title": "电工电子笔记自动生成标题",
+      "expected": "电工电子 · 直流电路分析",
+      "actual": "电工电子 · 直流电路分析",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "E-elec-course",
+      "category": "归档",
+      "title": "无法可靠判断课程时放入「未分类」",
+      "expected": "未分类",
+      "actual": "未分类",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "E-elec-structure",
+      "category": "格式兼容",
+      "title": "结构化笔记的标题 / 列表 / 引用 / 分隔线被识别",
+      "expected": "h2>=5 且 ol>=5 且 quote>=1 且 hr>=1",
+      "actual": "h2=7 ol=5 quote=1 hr=1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "E-elec-fidelity",
+      "category": "内容完整性",
+      "title": "电工电子笔记表格与公式原文保留",
+      "expected": [
+        "电流是电荷定向移动形成的",
+        "U = I · R",
+        "| 方法 | 适用场景 | 注意事项 |",
+        "戴维南定理",
+        "功率平衡"
+      ],
+      "actual": [],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-python-title",
+      "category": "导入整理",
+      "title": "Python 笔记自动生成标题",
+      "expected": "Python 基础：变量与数据类型",
+      "actual": "Python 基础：变量与数据类型",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-python-course",
+      "category": "归档",
+      "title": "Python 笔记同样归档到「未分类」",
+      "expected": "未分类",
+      "actual": "未分类",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-python-codeblock",
+      "category": "格式兼容",
+      "title": "常见代码块被识别并保留缩进",
+      "expected": "pre>=6 且含 def normalize_scores",
+      "actual": "pre=6",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-python-inline",
+      "category": "格式兼容",
+      "title": "行内代码被识别",
+      "expected": ">=6",
+      "actual": 42,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-python-fidelity",
+      "category": "内容完整性",
+      "title": "中英文混排与代码内容完整保留",
+      "expected": [
+        "Dynamic typing does not mean no types",
+        "user_name",
+        "平均分：{average:.1f}",
+        "默认参数在函数定义时求值",
+        "| 错误 | 现象 | 修正方式 |"
+      ],
+      "actual": [],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-uncategorized-single",
+      "category": "归档",
+      "title": "多次无法判断时不重复创建「未分类」",
+      "expected": "1",
+      "actual": 1,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-duplicate-no-new-note",
+      "category": "可靠性",
+      "title": "重复点击 / 重复粘贴不会重复导入",
+      "expected": 8,
+      "actual": 8,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-duplicate-opens-existing",
+      "category": "可靠性",
+      "title": "重复导入时直接打开原笔记并提示",
+      "expected": "提示已导入",
+      "actual": "这篇笔记之前已经导入过，已为你打开",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "H-draft-kept",
+      "category": "可靠性",
+      "title": "关闭弹窗后重新打开，粘贴内容仍保留",
+      "expected": "临时内容：幂级数的收敛半径，不应在关闭后丢失。",
+      "actual": "临时内容：幂级数的收敛半径，不应在关闭后丢失。",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "H-empty-disabled",
+      "category": "可靠性",
+      "title": "空白内容不能提交整理",
+      "expected": "disabled",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "I-persist-高等数学 ·",
+      "category": "持久化",
+      "title": "刷新后《高等数学 · 极限与连续》内容仍完整",
+      "expected": "无穷小的比较",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "I-persist-电工电子 ·",
+      "category": "持久化",
+      "title": "刷新后《电工电子 · 直流电路分析》内容仍完整",
+      "expected": "戴维南定理",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "I-persist-Python",
+      "category": "持久化",
+      "title": "刷新后《Python 基础：变量与数据类型》内容仍完整",
+      "expected": "def normalize_scores",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "I-sample-untouched",
+      "category": "数据安全",
+      "title": "导入不覆盖示例笔记",
+      "expected": "示例正文仍在",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "I-no-auto-relation",
+      "category": "数据安全",
+      "title": "导入不自动创建正式概念关系",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "I-no-auto-concept",
+      "category": "数据安全",
+      "title": "导入不自动生成新概念",
+      "expected": 1,
+      "actual": 1,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "J-page-errors",
+      "category": "稳定性",
+      "title": "测试期间无页面脚本异常",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "note": ""
+    }
+  ]
+}

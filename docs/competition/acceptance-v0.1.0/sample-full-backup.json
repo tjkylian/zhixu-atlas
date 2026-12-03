@@ -1,0 +1,614 @@
+{
+  "format": "zhixu-atlas-backup",
+  "version": 1,
+  "app": "知序 ATLAS",
+  "exportedAt": "2026-11-27T17:58:03.776Z",
+  "data": {
+    "courses": [
+      {
+        "id": "cf25cb15-f9a8-4a7c-a200-f3047a022df5",
+        "title": "随手记",
+        "source": "user",
+        "createdAt": 1795802270445,
+        "updatedAt": 1795802270445
+      },
+      {
+        "id": "sample-course-calculus",
+        "title": "高等数学",
+        "source": "sample",
+        "createdAt": 1795802270037,
+        "updatedAt": 1795802270037
+      }
+    ],
+    "notes": [
+      {
+        "id": "18c8c785-c72c-4d5d-ac39-aae6a39ec361",
+        "courseId": "cf25cb15-f9a8-4a7c-a200-f3047a022df5",
+        "title": "QA备份验收-1795802270",
+        "content": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "QA独立概念1128"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "第二段：备份恢复必须保留中文、English 与符号 ≤。"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "备份窗口草稿-1128"
+                }
+              ]
+            }
+          ]
+        },
+        "text": "QA独立概念1128\n\n第二段：备份恢复必须保留中文、English 与符号 ≤。\n\n备份窗口草稿-1128",
+        "source": "user",
+        "createdAt": 1795802270445,
+        "updatedAt": 1795802283772,
+        "revision": 3
+      },
+      {
+        "id": "sample-note-derivative",
+        "courseId": "sample-course-calculus",
+        "title": "导数：变化率与切线",
+        "content": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "heading",
+              "attrs": {
+                "level": 2
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "直观意义"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "导数描述某一瞬间的变化速度；几何上，它是曲线在该点处切线的斜率。"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "attrs": {
+                "level": 2
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "两个基本工具"
+                }
+              ]
+            },
+            {
+              "type": "orderedList",
+              "content": [
+                {
+                  "type": "listItem",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "先熟记基本求导公式"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listItem",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "处理复合结构时使用链式法则"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listItem",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "最后再代入具体点求值"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "blockquote",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "先看结构，再代公式。"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "attrs": {
+                "level": 2
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "做题顺序"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "识别复合结构 → 由外向内求导 → 化简"
+                },
+                {
+                  "type": "text",
+                  "text": "，比一上来硬算更稳。"
+                }
+              ]
+            }
+          ]
+        },
+        "text": "直观意义\n导数描述某一瞬间的变化速度；几何上，它是曲线在该点处切线的斜率。\n两个基本工具\n先熟记基本求导公式\n处理复合结构时使用链式法则\n最后再代入具体点求值\n先看结构，再代公式。\n做题顺序\n识别复合结构 → 由外向内求导 → 化简，比一上来硬算更稳。",
+        "source": "sample",
+        "createdAt": 1795802270038,
+        "updatedAt": 1795802270038
+      },
+      {
+        "id": "sample-note-formulas",
+        "courseId": "sample-course-calculus",
+        "title": "常用公式速记",
+        "content": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "heading",
+              "attrs": {
+                "level": 2
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "基本求导公式"
+                }
+              ]
+            },
+            {
+              "type": "bulletList",
+              "content": [
+                {
+                  "type": "listItem",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "(xⁿ)′ = n·xⁿ⁻¹"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listItem",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "(sin x)′ = cos x"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listItem",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "(eˣ)′ = eˣ"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "attrs": {
+                "level": 2
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "常用等价无穷小（x → 0）"
+                }
+              ]
+            },
+            {
+              "type": "bulletList",
+              "content": [
+                {
+                  "type": "listItem",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "sin x ~ x"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listItem",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "1 − cos x ~ x² / 2"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listItem",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "ln(1 + x) ~ x"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "复习时先默写公式，再补上每个公式的适用条件。"
+                }
+              ]
+            }
+          ]
+        },
+        "text": "基本求导公式\n(xⁿ)′ = n·xⁿ⁻¹\n(sin x)′ = cos x\n(eˣ)′ = eˣ\n常用等价无穷小（x → 0）\nsin x ~ x\n1 − cos x ~ x² / 2\nln(1 + x) ~ x\n复习时先默写公式，再补上每个公式的适用条件。",
+        "source": "sample",
+        "createdAt": 1795802270039,
+        "updatedAt": 1795802270039
+      },
+      {
+        "id": "sample-note-limit",
+        "courseId": "sample-course-calculus",
+        "title": "极限：从「接近」理解变化",
+        "content": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "heading",
+              "attrs": {
+                "level": 2
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "这一节在讲什么"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "极限不关心「最终到达哪里」，而关心「无限接近哪里」。"
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "它是整个微积分的第一块地基。"
+                }
+              ]
+            },
+            {
+              "type": "bulletList",
+              "content": [
+                {
+                  "type": "listItem",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "数列极限：用 ε–N 语言描述「越来越近」"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listItem",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "函数极限：用 ε–δ 语言描述「靠近某一点时的趋势」"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listItem",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "左极限与右极限：从两侧分别观察"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "blockquote",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "左极限与右极限都存在且相等时，函数在该点的极限才存在。"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "attrs": {
+                "level": 2
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "一个容易忽略的前提"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "极限是否存在，与函数在该点是否有定义没有关系。"
+                }
+              ]
+            }
+          ]
+        },
+        "text": "这一节在讲什么\n极限不关心「最终到达哪里」，而关心「无限接近哪里」。它是整个微积分的第一块地基。\n数列极限：用 ε–N 语言描述「越来越近」\n函数极限：用 ε–δ 语言描述「靠近某一点时的趋势」\n左极限与右极限：从两侧分别观察\n左极限与右极限都存在且相等时，函数在该点的极限才存在。\n一个容易忽略的前提\n极限是否存在，与函数在该点是否有定义没有关系。",
+        "source": "sample",
+        "createdAt": 1795802270037,
+        "updatedAt": 1795802270037
+      }
+    ],
+    "concepts": [
+      {
+        "id": "ef47fe73-2545-4839-a10c-689e0e95f580",
+        "courseId": "cf25cb15-f9a8-4a7c-a200-f3047a022df5",
+        "name": "QA独立概念1128",
+        "summary": "",
+        "noteIds": [
+          "18c8c785-c72c-4d5d-ac39-aae6a39ec361"
+        ],
+        "createdAt": 1795802271841,
+        "updatedAt": 1795802271841
+      }
+    ],
+    "relations": [],
+    "mistakes": [
+      {
+        "id": "dff663f5-d1da-49fa-bb0f-de0ff3aabd02",
+        "courseId": "cf25cb15-f9a8-4a7c-a200-f3047a022df5",
+        "sourceNoteId": null,
+        "sourceNoteTitle": null,
+        "title": "求函数 f(x)=x^2 在 x=1 处的导数。",
+        "question": "求函数 f(x)=x^2 在 x=1 处的导数。",
+        "questionImages": [],
+        "wrongAnswer": "",
+        "answer": "2",
+        "analysis": "",
+        "reason": "",
+        "rawText": "",
+        "knowledge": [
+          {
+            "key": "derivative",
+            "name": "导数",
+            "source": "question",
+            "plateId": "derivative",
+            "reason": "术语命中"
+          },
+          {
+            "key": "limit",
+            "name": "极限",
+            "source": "recommended",
+            "reason": "由「导数」的相关知识推荐"
+          },
+          {
+            "key": "differential",
+            "name": "微分",
+            "source": "recommended",
+            "reason": "由「导数」的相关知识推荐"
+          },
+          {
+            "key": "integral",
+            "name": "积分",
+            "source": "recommended",
+            "reason": "由「导数」的相关知识推荐"
+          }
+        ],
+        "status": "review",
+        "createdAt": 1795802274708,
+        "updatedAt": 1795802274708,
+        "revision": 1
+      }
+    ],
+    "mistakeImages": [],
+    "englishItems": [
+      {
+        "id": "en:u:77671f8f-778a-4e04-aebc-e274928d8d2f",
+        "term": "qaacceptword",
+        "kind": "word",
+        "category": "custom",
+        "source": "user",
+        "phonetic": "/ˈkw/",
+        "pos": "n.",
+        "meaning": "独立验收词条",
+        "createdAt": 1795802277708
+      }
+    ],
+    "englishRecords": [
+      {
+        "itemId": "en:w:accept",
+        "exposures": 1,
+        "correctCount": 0,
+        "wrongCount": 0,
+        "spellingErrors": 0,
+        "familiarity": "unknown",
+        "lastStudiedAt": 1795802280287,
+        "lastResult": "rating",
+        "dueAt": 1795802880287,
+        "intervalDays": 0.006944444444444444,
+        "ease": 2.05,
+        "packId": "basic"
+      },
+      {
+        "itemId": "en:w:across",
+        "exposures": 1,
+        "correctCount": 0,
+        "wrongCount": 0,
+        "spellingErrors": 0,
+        "familiarity": "unknown",
+        "lastStudiedAt": 1795802281054,
+        "lastResult": "rating",
+        "dueAt": 1795802881054,
+        "intervalDays": 0.006944444444444444,
+        "ease": 2.05,
+        "packId": "basic"
+      }
+    ],
+    "favorites": [
+      {
+        "key": "note:18c8c785-c72c-4d5d-ac39-aae6a39ec361",
+        "type": "note",
+        "targetId": "18c8c785-c72c-4d5d-ac39-aae6a39ec361",
+        "label": "QA备份验收-1795802270",
+        "sub": "随手记",
+        "createdAt": 1795802272788
+      }
+    ],
+    "recentVisits": [
+      {
+        "kind": "english",
+        "targetId": "pack:basic",
+        "subId": "flow",
+        "label": "基础英语 · 快速判断 · 第 3 条",
+        "payload": "{\"mode\":\"flow\",\"scope\":\"pack:basic\",\"itemIds\":[\"en:w:accept\",\"en:w:across\",\"en:w:advise\",\"en:w:agree\",\"en:w:air\",\"en:w:allow\",\"en:w:almost\",\"en:w:already\",\"en:w:although\",\"en:w:always\"],\"currentItemId\":\"en:w:advise\",\"completedIds\":[],\"keystrokes\":0,\"errors\":0,\"counts\":{\"unknown\":2,\"fuzzy\":0,\"known\":0},\"weakIds\":[\"en:w:accept\",\"en:w:across\"],\"done\":false}",
+        "updatedAt": 1795802281058
+      },
+      {
+        "kind": "note",
+        "targetId": "18c8c785-c72c-4d5d-ac39-aae6a39ec361",
+        "subId": "cf25cb15-f9a8-4a7c-a200-f3047a022df5",
+        "label": "QA备份验收-1795802270",
+        "updatedAt": 1795802282476
+      }
+    ],
+    "learningEvents": [
+      {
+        "id": "106f0bbf-679f-413d-a41e-1c879b9864ee",
+        "type": "note_opened",
+        "entityType": "note",
+        "entityId": "18c8c785-c72c-4d5d-ac39-aae6a39ec361",
+        "createdAt": 1795802270490
+      }
+    ]
+  }
+}

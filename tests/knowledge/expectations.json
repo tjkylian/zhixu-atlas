@@ -1,0 +1,71 @@
+{
+  "noteFile": "tests/knowledge/long-note.md",
+  "noteTitle": "从高等数学到 Python：大学生理解人工智能的基础知识",
+  "sourceStats": {
+    "blocks": 68,
+    "plainChars": 3599,
+    "hanChars": 2816
+  },
+  "concepts": [
+    { "name": "函数极限", "expectedMarks": 4 },
+    { "name": "极限", "expectedMarks": 22 },
+    { "name": "导数", "expectedMarks": 15 },
+    { "name": "矩阵", "expectedMarks": 15 },
+    { "name": "向量", "expectedMarks": 12 },
+    { "name": "梯度下降", "expectedMarks": 6 },
+    { "name": "反馈控制", "expectedMarks": 6 },
+    { "name": "传感器", "expectedMarks": 6 },
+    { "name": "Python", "expectedMarks": 8 },
+    { "name": "None", "expectedMarks": 5 },
+    { "name": "matrix", "expectedMarks": 4 },
+    { "name": "learn", "expectedMarks": 0 },
+    { "name": "PID", "expectedMarks": 3 },
+    { "name": "AI", "expectedMarks": 4 }
+  ],
+  "totalMarks": 110,
+  "boundaryNotes": {
+    "极限": "原文出现 26 次，其中 4 次位于「函数极限」内部，被更长名称优先占用，因此独立标记 22 次。",
+    "Python": "原文出现 9 次，其中 1 次是 Markdown 代码围栏的语言标记 ```python，编辑器正文中不存在，因此标记 8 次。",
+    "AI": "原文出现 5 次，其中 1 次位于「AIGC」内部，英文单词边界规则将其排除，因此标记 4 次。",
+    "learn": "原文只出现 learning / learner 形态，词边界规则不允许 learn 命中，因此标记 0 次。"
+  },
+  "negativeTerms": [
+    "量子隧穿",
+    "连续性",
+    "数列极限",
+    "机器学习",
+    "神经网络",
+    "learning",
+    "learner",
+    "matrices",
+    "AIGC",
+    "布尔值"
+  ],
+  "spotChecks": [
+    {
+      "contains": "AIGC 指生成式内容",
+      "expected": {},
+      "note": "AI 不应命中 AIGC"
+    },
+    {
+      "contains": "英文资料里，matrix",
+      "expected": { "matrix": 3, "Matrix": 1, "矩阵": 1 },
+      "note": "大小写不敏感命中 Matrix；matrices 不应命中 matrix"
+    },
+    {
+      "contains": "初学最容易混淆的是函数极限与数列极限",
+      "expected": { "极限": 3, "函数极限": 3 },
+      "note": "长名称优先：函数极限整体占用，不重复标记内部极限"
+    },
+    {
+      "contains": "训练神经网络的核心是梯度下降",
+      "expected": { "梯度下降": 2 },
+      "note": "learning rate / learner's pace 不应命中 learn"
+    }
+  ],
+  "candidateExpectations": {
+    "mustInclude": ["机器学习", "神经网络"],
+    "maxCount": 5,
+    "forbid": ["数据", "方法", "系统", "类型", "学习", "网络", "矩阵", "极限"]
+  }
+}

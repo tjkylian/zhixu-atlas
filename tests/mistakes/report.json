@@ -1,0 +1,281 @@
+{
+  "generatedAt": "2026-12-03T13:38:02",
+  "appUrl": "http://127.0.0.1:5180",
+  "total": 34,
+  "passed": 34,
+  "failed": 0,
+  "results": [
+    {
+      "id": "M-01a",
+      "category": "入口",
+      "title": "首页提供克制的错题本入口",
+      "expected": "入口存在",
+      "actual": "存在",
+      "pass": true
+    },
+    {
+      "id": "M-01b",
+      "category": "入口",
+      "title": "空错题本显示明确空态",
+      "expected": "包含空态引导",
+      "actual": "包含",
+      "pass": true
+    },
+    {
+      "id": "M-02a",
+      "category": "收录",
+      "title": "粘贴内容被拆分为题目",
+      "expected": "题目包含 sin 3x",
+      "actual": "当 $x \\to 0$ 时，求 $\\lim_{x\\to 0}\\frac{\\sin 3x}{x}$ 的值。",
+      "pass": true
+    },
+    {
+      "id": "M-02b",
+      "category": "识别",
+      "title": "解析中的明确术语命中知识点",
+      "expected": "包含 重要极限",
+      "actual": "重要极限\n解析 极限\n解析 等价无穷小\n推荐 导数\n推荐 级数\n推荐",
+      "pass": true
+    },
+    {
+      "id": "M-02c",
+      "category": "收录",
+      "title": "保存后错题出现在列表",
+      "expected": "1 行",
+      "actual": "1 行",
+      "pass": true
+    },
+    {
+      "id": "M-02d",
+      "category": "渲染",
+      "title": "错题题目中的 LaTeX 正常渲染",
+      "expected": "KaTeX > 0",
+      "actual": "3",
+      "pass": true
+    },
+    {
+      "id": "M-08a",
+      "category": "复习",
+      "title": "答案与解析默认折叠",
+      "expected": "折叠且不显示正确答案",
+      "actual": "折叠按钮 True",
+      "pass": true
+    },
+    {
+      "id": "M-08b",
+      "category": "复习",
+      "title": "展开后显示答案与解析",
+      "expected": "包含 正确答案 或 3",
+      "actual": "包含",
+      "pass": true
+    },
+    {
+      "id": "M-08c",
+      "category": "复习",
+      "title": "已掌握状态写入数据库",
+      "expected": "1 条已掌握",
+      "actual": "1 条",
+      "pass": true
+    },
+    {
+      "id": "M-08d",
+      "category": "复习",
+      "title": "可重新进入待复习状态",
+      "expected": "1 条待复习",
+      "actual": "1 条",
+      "pass": true
+    },
+    {
+      "id": "M-08e",
+      "category": "知识",
+      "title": "详情知识卡复用术语定义",
+      "expected": "展示 重要极限 定义",
+      "actual": "展示",
+      "pass": true
+    },
+    {
+      "id": "M-08f",
+      "category": "复习",
+      "title": "详情提供连续浏览入口",
+      "expected": "上一题 / 下一题存在",
+      "actual": "存在",
+      "pass": true
+    },
+    {
+      "id": "M-04a",
+      "category": "识别",
+      "title": "无术语但公式特征匹配重要极限",
+      "expected": "列表出现第二道错题",
+      "actual": "2 行",
+      "pass": true
+    },
+    {
+      "id": "M-04b",
+      "category": "识别",
+      "title": "公式特征推荐知识点并标注来源",
+      "expected": "包含 重要极限",
+      "actual": "1 个匹配",
+      "pass": true
+    },
+    {
+      "id": "M-05a",
+      "category": "识别",
+      "title": "无法识别时明确说明且不生成推断",
+      "expected": "提示未识别到可靠知识点",
+      "actual": "暂未识别到可靠知识点；不会生成虚假关联。可手动搜索添加。",
+      "pass": true
+    },
+    {
+      "id": "M-05b",
+      "category": "识别",
+      "title": "无法识别时数据库知识关联为空",
+      "expected": "至少 1 条空关联",
+      "actual": "1 条",
+      "pass": true
+    },
+    {
+      "id": "M-06a",
+      "category": "笔记联动",
+      "title": "编辑器浮动工具栏提供收录错题",
+      "expected": "按钮存在",
+      "actual": "1",
+      "pass": true
+    },
+    {
+      "id": "M-06b",
+      "category": "笔记联动",
+      "title": "收录界面继承所选文字",
+      "expected": "任一字段包含 欧姆定律",
+      "actual": "欧姆定律：U = IR，电流与电压成正比。 欧姆定律：U = IR，电流与电压成正比。    ",
+      "pass": true
+    },
+    {
+      "id": "M-06c",
+      "category": "笔记联动",
+      "title": "收录结果保留来源笔记与课程",
+      "expected": "1 条带来源",
+      "actual": "1 条",
+      "pass": true
+    },
+    {
+      "id": "M-07a",
+      "category": "图片",
+      "title": "图片错题写入 IndexedDB Blob",
+      "expected": "1 张且大小 > 0",
+      "actual": "1 张 / 81",
+      "pass": true
+    },
+    {
+      "id": "M-07b",
+      "category": "图片",
+      "title": "刷新后图片缩略图仍可访问",
+      "expected": "缩略图存在且使用 blob 地址",
+      "actual": "blob:http://127.0.0.1:5180/9f5",
+      "pass": true
+    },
+    {
+      "id": "M-07c",
+      "category": "图片",
+      "title": "刷新后图片资源仍然完整",
+      "expected": "1 张且大小一致",
+      "actual": "1 张 / 81",
+      "pass": true
+    },
+    {
+      "id": "M-09a",
+      "category": "图鉴联动",
+      "title": "图鉴展示真实相关错题数量",
+      "expected": "相关错题与真实数量",
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "M-09b",
+      "category": "图鉴联动",
+      "title": "从图鉴打开错题并可返回",
+      "expected": "返回知识图鉴按钮存在",
+      "actual": "1",
+      "pass": true
+    },
+    {
+      "id": "M-09c",
+      "category": "图鉴联动",
+      "title": "返回后图鉴仍保持打开",
+      "expected": "知识图鉴可见",
+      "actual": "可见",
+      "pass": true
+    },
+    {
+      "id": "M-09d",
+      "category": "图鉴联动",
+      "title": "从错题进入完整图鉴时保留返回入口",
+      "expected": "返回错题 按钮存在",
+      "actual": "1",
+      "pass": true
+    },
+    {
+      "id": "M-09e",
+      "category": "图鉴联动",
+      "title": "返回错题后保留浏览的知识点",
+      "expected": "仍展开 重要极限",
+      "actual": "保留",
+      "pass": true
+    },
+    {
+      "id": "M-10a",
+      "category": "备份",
+      "title": "导出文件包含错题与图片 dataURL",
+      "expected": "version 1 且图片有 dataUrl",
+      "actual": "v1 / 1 张",
+      "pass": true
+    },
+    {
+      "id": "M-10b",
+      "category": "备份",
+      "title": "新环境完整恢复错题与图片",
+      "expected": "错题 >= 4 且图片 1",
+      "actual": "5 道 / 1 张",
+      "pass": true
+    },
+    {
+      "id": "M-10c",
+      "category": "备份",
+      "title": "恢复后错题本可见真实数据",
+      "expected": "列表行数 >= 4",
+      "actual": "5 行",
+      "pass": true
+    },
+    {
+      "id": "M-10d",
+      "category": "备份",
+      "title": "删除错题同时清理图片资源",
+      "expected": "图片 0 张且错题减少",
+      "actual": "0 张 / 4 道",
+      "pass": true
+    },
+    {
+      "id": "M-11",
+      "category": "兼容",
+      "title": "旧版 v1 备份仍可导入",
+      "expected": "旧课程与笔记存在",
+      "actual": "2 课程 / 4 笔记",
+      "pass": true
+    },
+    {
+      "id": "M-12a",
+      "category": "移动端",
+      "title": "移动端错题本可用且无横向溢出",
+      "expected": "溢出 <= 1px",
+      "actual": "0px",
+      "pass": true
+    },
+    {
+      "id": "M-12b",
+      "category": "移动端",
+      "title": "移动端可打开统一收录界面",
+      "expected": "收录界面可见",
+      "actual": "可见",
+      "pass": true
+    }
+  ]
+}

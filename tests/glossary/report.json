@@ -1,0 +1,218 @@
+{
+  "app": "http://127.0.0.1:5180",
+  "generatedAt": "2026-12-03 13:36:14",
+  "summary": {
+    "total": 23,
+    "passed": 23,
+    "failed": 0
+  },
+  "results": [
+    {
+      "id": "G-01a",
+      "category": "自动识别",
+      "title": "识别戴维南定理",
+      "expected": "出现 data-glossary-key=thevenin-theorem 的标记",
+      "actual": "thevenin-theorem",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-01b",
+      "category": "自动识别",
+      "title": "识别勾股定理",
+      "expected": "出现 data-glossary-key=pythagorean-theorem 的标记",
+      "actual": "pythagorean-theorem",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-01c",
+      "category": "自动识别",
+      "title": "普通词语不被标记",
+      "expected": "普通词命中数为 0",
+      "actual": "0 个：[]",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-02a",
+      "category": "知识卡片",
+      "title": "卡片标题正确",
+      "expected": "戴维南定理",
+      "actual": "戴维南定理",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-02b",
+      "category": "知识卡片",
+      "title": "展示简明定义",
+      "expected": "包含「等效为一个理想电压源」",
+      "actual": "含独立源的线性二端网络对外可等效为一个理想电压源与一个电阻串联。",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-02c",
+      "category": "知识卡片",
+      "title": "展示核心公式",
+      "expected": "KaTeX 公式包含 R_eq 与 U_oc",
+      "actual": "U_eq = U_oc，R_eq = U_oc / I_sc",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-02d",
+      "category": "知识卡片",
+      "title": "保留来源链接",
+      "expected": "指向 zh.wikipedia.org 的戴维南定理条目",
+      "actual": "https://zh.wikipedia.org/wiki/%E6%88%B4%E7%BB%B4%E5%8D%97%E5%AE%9A%E7%90%86",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-03a",
+      "category": "插入笔记",
+      "title": "点击后定义写入正文",
+      "expected": "正文出现「戴维南定理：」与「来源：」",
+      "actual": "公式：U_eq = U_oc，R_eq = U_oc / I_sc\n\n来源：中文维基百科 https://zh.wikipedia.org/wiki/%E6%88%B4%E7%BB%B4%E5%8D%97%E5%AE%9A%E7%90%86",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-03b",
+      "category": "插入笔记",
+      "title": "未点击前不改动原文",
+      "expected": "原句「本节课复习戴维南定理」仍在",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-03c",
+      "category": "插入笔记",
+      "title": "插入内容正常保存",
+      "expected": "IndexedDB 笔记正文包含插入的定义",
+      "actual": "包含",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-03d",
+      "category": "插入笔记",
+      "title": "撤销可整体回退插入",
+      "expected": "正文不再包含「来源：中文维基百科」",
+      "actual": "已回退",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-04a",
+      "category": "编辑器回归",
+      "title": "刷新后插入内容仍在",
+      "expected": "正文包含插入的定义",
+      "actual": "包含",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-04b",
+      "category": "编辑器回归",
+      "title": "刷新后仍可继续输入",
+      "expected": "正文包含「继续记录。」",
+      "actual": "包含",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-05",
+      "category": "联网查询",
+      "title": "本地无定义时联网查询百科",
+      "expected": "卡片出现来自公开百科的定义",
+      "actual": "變壓器（英語：transformer），粤语亦称「火牛」，是應用法拉第電磁感應定律變換（升高或降低）交流电压，但不改变电",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-05b",
+      "category": "联网查询",
+      "title": "联网结果保留来源",
+      "expected": "来源链接指向 zh.wikipedia.org",
+      "actual": "https://zh.wikipedia.org/wiki/%E5%8F%98%E5%8E%8B%E5%99%A8",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-06",
+      "category": "缓存",
+      "title": "查询成功后写入 IndexedDB",
+      "expected": "glossaryCache 中存在 transformer",
+      "actual": "1 条",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-07a",
+      "category": "离线缓存",
+      "title": "断网时读取已缓存定义",
+      "expected": "卡片展示缓存中的定义",
+      "actual": "知识卡片\n高等数学\n\n傅里叶级数\n\n傅里叶级数把周期函数分解为一系列正弦、余弦函数的和，是频域分析的基础。\n\n相关概念\n",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-07b",
+      "category": "离线缓存",
+      "title": "提示已缓存",
+      "expected": "卡片包含「已缓存到本地」",
+      "actual": "包含",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-07c",
+      "category": "离线缓存",
+      "title": "离线时直接读缓存、不发请求",
+      "expected": "不出现联网错误提示",
+      "actual": "无错误",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-08a",
+      "category": "异常处理",
+      "title": "断网且无缓存时友好提示",
+      "expected": "出现「无法连接公开百科」或「查询超时」",
+      "actual": "知识卡片\n电气自动化\n\n限位开关\n\n无法连接公开百科，请检查网络后重试\n\n本地词库暂未收录这个词条的定义，可以稍后重试。\n\n重试查询\n插入笔记\n\n点击插入前不会",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-08b",
+      "category": "异常处理",
+      "title": "失败时提供重试且禁用插入",
+      "expected": "显示「重试查询」，插入按钮禁用",
+      "actual": "重试有",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-09a",
+      "category": "识别范围",
+      "title": "代码块内部不标记术语",
+      "expected": "pre 内 glossary-hit 数量为 0",
+      "actual": "0 个",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-09b",
+      "category": "识别范围",
+      "title": "代码块外仍正常识别",
+      "expected": "正文存在勾股定理标记",
+      "actual": "1 个命中",
+      "pass": true,
+      "note": ""
+    }
+  ]
+}

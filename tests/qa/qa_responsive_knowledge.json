@@ -1,0 +1,217 @@
+{
+  "results": [
+    {
+      "id": "R-320-overflow",
+      "title": "320px 知识图鉴无横向溢出",
+      "expected": "scrollWidth <= innerWidth + 1",
+      "actual": {
+        "scroll": 320,
+        "inner": 320
+      },
+      "pass": true
+    },
+    {
+      "id": "R-320-dir",
+      "title": "320px 目录按钮可见且可打开抽屉",
+      "expected": "按钮可见，点击后统一目录可见",
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "R-320-zone",
+      "title": "320px 统一知识目录可见",
+      "expected": "目录含学科门类",
+      "actual": "▸\n01\n理学\n263\n▸\n02\n工学\n227\n▸\n03\n经济学\n82\n▸\n04\n管理学\n76\n▸\n05\n法学\n66\n▸",
+      "pass": true
+    },
+    {
+      "id": "R-320-header",
+      "title": "320px 顶部返回按钮完整可见",
+      "expected": "按钮左边界 >= 0，右边界 <= 320",
+      "actual": {
+        "x": 12,
+        "y": 12,
+        "width": 111,
+        "height": 44
+      },
+      "pass": true
+    },
+    {
+      "id": "R-375-overflow",
+      "title": "375px 知识图鉴无横向溢出",
+      "expected": "scrollWidth <= innerWidth + 1",
+      "actual": {
+        "scroll": 375,
+        "inner": 375
+      },
+      "pass": true
+    },
+    {
+      "id": "R-375-dir",
+      "title": "375px 目录按钮可见且可打开抽屉",
+      "expected": "按钮可见，点击后统一目录可见",
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "R-375-zone",
+      "title": "375px 统一知识目录可见",
+      "expected": "目录含学科门类",
+      "actual": "▸\n01\n理学\n263\n▸\n02\n工学\n227\n▸\n03\n经济学\n82\n▸\n04\n管理学\n76\n▸\n05\n法学\n66\n▸",
+      "pass": true
+    },
+    {
+      "id": "R-390-overflow",
+      "title": "390px 知识图鉴无横向溢出",
+      "expected": "scrollWidth <= innerWidth + 1",
+      "actual": {
+        "scroll": 390,
+        "inner": 390
+      },
+      "pass": true
+    },
+    {
+      "id": "R-390-dir",
+      "title": "390px 目录按钮可见且可打开抽屉",
+      "expected": "按钮可见，点击后统一目录可见",
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "R-390-zone",
+      "title": "390px 统一知识目录可见",
+      "expected": "目录含学科门类",
+      "actual": "▸\n01\n理学\n263\n▸\n02\n工学\n227\n▸\n03\n经济学\n82\n▸\n04\n管理学\n76\n▸\n05\n法学\n66\n▸",
+      "pass": true
+    },
+    {
+      "id": "R-768-overflow",
+      "title": "768px 知识图鉴无横向溢出",
+      "expected": "scrollWidth <= innerWidth + 1",
+      "actual": {
+        "scroll": 768,
+        "inner": 768
+      },
+      "pass": true
+    },
+    {
+      "id": "R-768-dir",
+      "title": "768px 桌面端目录常驻",
+      "expected": "目录可见且包含学科门类",
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "R-1366-overflow",
+      "title": "1366px 知识图鉴无横向溢出",
+      "expected": "scrollWidth <= innerWidth + 1",
+      "actual": {
+        "scroll": 1366,
+        "inner": 1366
+      },
+      "pass": true
+    },
+    {
+      "id": "R-1366-dir",
+      "title": "1366px 桌面端目录常驻",
+      "expected": "目录可见且包含学科门类",
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "R-1440-overflow",
+      "title": "1440px 知识图鉴无横向溢出",
+      "expected": "scrollWidth <= innerWidth + 1",
+      "actual": {
+        "scroll": 1440,
+        "inner": 1440
+      },
+      "pass": true
+    },
+    {
+      "id": "R-1440-dir",
+      "title": "1440px 桌面端目录常驻",
+      "expected": "目录可见且包含学科门类",
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "R-1920-overflow",
+      "title": "1920px 知识图鉴无横向溢出",
+      "expected": "scrollWidth <= innerWidth + 1",
+      "actual": {
+        "scroll": 1920,
+        "inner": 1920
+      },
+      "pass": true
+    },
+    {
+      "id": "R-1920-dir",
+      "title": "1920px 桌面端目录常驻",
+      "expected": "目录可见且包含学科门类",
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "R-lazy-first-screen",
+      "title": "首屏不请求任何学科内容分片",
+      "expected": "0 个 subjects/* 请求",
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "R-lazy-before-expand",
+      "title": "打开图鉴后、展开前仍不加载学科内容",
+      "expected": "0 个 subjects/* 请求",
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "R-default-collapsed",
+      "title": "统一目录默认折叠门类",
+      "expected": "可见 12 门类，学科行不展开",
+      "actual": "▸\n01\n理学\n263\n▸\n02\n工学\n227\n▸\n03\n经济学\n82\n▸\n04\n管理学\n76\n▸\n05\n法学\n66\n▸\n06\n医学与健康\n72\n▸\n07\n文学",
+      "pass": true
+    },
+    {
+      "id": "R-lazy-on-expand",
+      "title": "展开学科后才加载对应门类分片",
+      "expected": "至少 1 个 science 请求，且未加载其他门类分片",
+      "actual": [
+        "http://127.0.0.1:5180/src/data/knowledge/subjects/science.ts",
+        "http://127.0.0.1:5180/src/data/knowledge/subjects/history.ts"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R-ambiguous-search",
+      "title": "跨学科同名术语显示学科路径而非强行归属",
+      "expected": "至少 2 条，包含艺术史与世界历史",
+      "actual": {
+        "count": 2,
+        "text": "文艺复兴\n历史学 · 世界历史 文艺复兴\n艺术与设计 · 艺术史",
+        "first": "文艺复兴\n历史学 · 世界历史"
+      },
+      "pass": true
+    },
+    {
+      "id": "R-lazy-on-open",
+      "title": "打开概念后才显示完整定义与来源",
+      "expected": "含参考来源与已加载定义",
+      "actual": "返回首页\n‹ 上一个概念\n知识脉络 · ATLAS PLATES\n知识图鉴 · 全部学科\n\n内置 1156 条知识 · 50 个学科 · 73 个动态模型 · 00 条关联 · 00 处笔记引用\n\n关系织线 0\n专注阅读\n知识目录\n内置 1",
+      "pass": true
+    },
+    {
+      "id": "R-1440-overflow-detail",
+      "title": "1440px 概念详情无横向溢出",
+      "expected": "scrollWidth <= innerWidth + 1",
+      "actual": {
+        "scroll": 1440,
+        "inner": 1440
+      },
+      "pass": true
+    }
+  ],
+  "passed": 25,
+  "total": 25
+}

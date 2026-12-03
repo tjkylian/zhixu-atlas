@@ -1,0 +1,294 @@
+{
+  "summary": {
+    "total": 31,
+    "passed": 31,
+    "failed": 0,
+    "generatedAt": "2026-11-25 17:13:37"
+  },
+  "environment": {
+    "appUrl": "http://127.0.0.1:5180",
+    "browser": "153.0.8010.12",
+    "headless": true
+  },
+  "results": [
+    {
+      "id": "R2-01-conflict-detect",
+      "category": "R2-01",
+      "title": "旧标签页保存不会覆盖另一标签页已保存正文",
+      "expected": "数据库保留 A 更新并出现冲突提示",
+      "actual": "db='基线内容｜A更新', rev=3",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-01-load-baseline",
+      "category": "R2-01",
+      "title": "第二个标签页从数据库基线加载",
+      "expected": "基线内容",
+      "actual": "基线内容",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-01-both-sides-kept",
+      "category": "R2-01",
+      "title": "冲突时同时保留本地未提交内容与数据库较新内容",
+      "expected": "local 含 B更新，remote 含 A更新",
+      "actual": "local=1, remote=1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-01-keep-mine",
+      "category": "R2-01",
+      "title": "保留我的修改会写入本地内容，并保存对方版本为副本",
+      "expected": "数据库含 B更新，副本仍含 A更新",
+      "actual": "db='基线内容｜B更新', rev=4",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-01-second-conflict",
+      "category": "R2-01",
+      "title": "A/B/A 交替编辑时后续保存仍能检测冲突",
+      "expected": "A 出现冲突且数据库未被 A 二次覆盖",
+      "actual": "db='基线内容｜B更新'",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-01-use-saved",
+      "category": "R2-01",
+      "title": "选择使用已保存版本后正文切换为较新内容，本地内容保留为副本",
+      "expected": "编辑器含 B更新，本地副本含 A二次",
+      "actual": "text='基线内容｜B更新'",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-reg-undo",
+      "category": "回归",
+      "title": "并发改造后撤销仍正常工作",
+      "expected": "撤销后不再包含「撤销检查」",
+      "actual": "enabled=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-reg-search",
+      "category": "回归",
+      "title": "搜索仍可按标题与正文命中",
+      "expected": "出现搜索结果",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-01-simultaneous",
+      "category": "R2-01",
+      "title": "两个标签页近乎同时保存时只有一个成功，另一个冲突且内容可找回",
+      "expected": "数据库只含一方内容，另一方在副本中",
+      "actual": "db='起点｜AAA', rev=3, snaps=2",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-01-close-draft",
+      "category": "R2-01",
+      "title": "页面关闭后草稿保留，重开可恢复",
+      "expected": "草稿存在或正文已恢复「关闭前的未保存输入」",
+      "actual": "draft=True, text='关闭前的未保存输入'",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-02-idb-ok-ls-fail",
+      "category": "R2-02",
+      "title": "IndexedDB 成功、localStorage 失败时提示以真实结果为准",
+      "expected": "显示已保存且数据库包含 LS失败",
+      "actual": "db='基线｜LS失败', statusSaved=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-02-idb-fail-ls-ok",
+      "category": "R2-02",
+      "title": "IndexedDB 失败、localStorage 成功时明确提示草稿已保留",
+      "expected": "出现草稿已保留提示且草稿包含输入",
+      "actual": "draft=yes",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-02-retry-after-idb",
+      "category": "R2-02",
+      "title": "存储恢复后重试保存成功并核对数据库",
+      "expected": "数据库包含 IDB失败，出现核对提示",
+      "actual": "db='基线｜LS失败｜IDB失败'",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-02-both-fail",
+      "category": "R2-02",
+      "title": "双存储同时失败时明确显示内容尚未保存且不清空编辑器",
+      "expected": "提示内容尚未保存、编辑器保留输入、不承诺草稿已保留",
+      "actual": "text='线｜LS失败｜IDB失败｜双失败', draftAbsent=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-02-retry-both-recovered",
+      "category": "R2-02",
+      "title": "双存储恢复后允许重新保存并核对数据库内容",
+      "expected": "数据库包含双失败",
+      "actual": "db='基线｜LS失败｜IDB失败｜双失败'",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-02-copy-current",
+      "category": "R2-02",
+      "title": "双存储失败时提供复制当前内容且复制到完整正文",
+      "expected": "复制内容包含「复制内容」",
+      "actual": "copied='\\n\\n基线｜LS失败｜IDB失败｜双失败｜复制内容'",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-03-sample-course-dedupe",
+      "category": "R2-03",
+      "title": "恢复完整备份不会重复生成示例课程",
+      "expected": "示例课程 1 门，用户同名课程保留 1 门",
+      "actual": "sample=1, user=1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-03-sample-note-dedupe",
+      "category": "R2-03",
+      "title": "恢复完整备份不会重复生成示例笔记，也不误删用户同名笔记",
+      "expected": "示例笔记 1 篇，用户同名笔记仍在且正文不变",
+      "actual": "sample=1, userNote=yes, text='用户自己的同名笔记'",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-03-existing-counts-stable",
+      "category": "R2-03",
+      "title": "示例去重后现有课程与笔记数量不增加",
+      "expected": "courses=2, notes=5",
+      "actual": "courses=2, notes=5",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-03-references-valid",
+      "category": "R2-03",
+      "title": "示例与其他记录的引用在恢复后仍然有效",
+      "expected": "概念引用的笔记存在、关联的概念存在",
+      "actual": "concepts=2, relations=1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-04-preview-visible",
+      "category": "R2-04",
+      "title": "恢复前展示新增/更新/冲突/跳过数量",
+      "expected": "预览包含四类计数",
+      "actual": "恢复预览：新增 3 · 更新 0 · 冲突 0 · 跳过 4 |  | 课程：新增 0 · 更新 0 · 跳过 1 |  | 笔记：新增 0 · 更新 0 · 跳过 3 |  | 概念：新增 2 · 更新 0 · 跳过 0 |  | 关联：",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-04-result-visible",
+      "category": "R2-04",
+      "title": "恢复后展示实际处理结果而非笼统成功",
+      "expected": "结果包含课程/笔记等实际计数",
+      "actual": "恢复完成：新增 3、更新 0、 冲突 0、跳过 4。 |  | 课程：新增 0 · 更新 0 · 跳过 1 |  | 笔记：新增 0 · 更新 0 · 跳过 3 |  | 概念：新增 2 · 更新 0 · 跳过 0 |  | 关联：新增 1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-05-preview-confirm",
+      "category": "R2-05",
+      "title": "从旧备份取回单篇笔记前提供预览与确认",
+      "expected": "显示恢复副本预览与确认按钮",
+      "actual": "target=yes, confirm=1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-05-note-copy-created",
+      "category": "R2-05",
+      "title": "旧备份中的笔记恢复为新的独立副本，原笔记保持不变",
+      "expected": "新 ID、标题标记恢复副本、正文一致、原笔记不变",
+      "actual": "id=ae7e2542-730a-4b99-a001-4b42bf92ab13, title=常用公式速记（恢复副本）",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-05-course-assignment",
+      "category": "R2-05",
+      "title": "恢复副本正确归属原课程",
+      "expected": "副本与源笔记同课程",
+      "actual": "copy=sample-course-calculus, src=sample-course-calculus",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-05-no-concept-links",
+      "category": "R2-05",
+      "title": "恢复副本不复制概念关联",
+      "expected": "没有概念引用副本",
+      "actual": "refs=0",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-05-open-copy",
+      "category": "R2-05",
+      "title": "可打开恢复出的副本",
+      "expected": "编辑器标题含恢复副本",
+      "actual": "常用公式速记（恢复副本）",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-04-preview-skip-reasons",
+      "category": "R2-04",
+      "title": "恢复预览明确列出跳过数量与原因",
+      "expected": "预览含「缺少所属课程」与「关联的概念缺失」",
+      "actual": "恢复预览：新增 3 · 更新 0 · 冲突 0 · 跳过 2 |  | 课程：新增 1 · 更新 0 · 跳过 0 |  | 笔记：新增 1 · 更新 0 · 跳过 1 |  | 概念：新增 1 · 更新 0 · 跳过 0 |  | 关联：新增 0 · 更新 0 · 跳过 1 |  | 错题：无变化 |  | 错题图片",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-04-partial-not-full",
+      "category": "R2-04",
+      "title": "部分跳过时明确说明是部分恢复",
+      "expected": "结果含「部分恢复」且不宣称全部成功",
+      "actual": "恢复完成：新增 3、更新 0、 冲突 0、跳过 2。 |  | 课程：新增 1 · 更新 0 · 跳过 0 |  | 笔记：新增 1 · 更新 0 · 跳过 1 |  | 概念：新增 1 · 更新 0 · 跳过 0 |  | 关联：新增 0 · 更新 0 · 跳过 1 |  | 错题：无变化 |  | 错题图片：无变化",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-04-orphan-skipped",
+      "category": "R2-04",
+      "title": "缺少所属课程的笔记确实被跳过，可恢复笔记正常导入",
+      "expected": "孤儿笔记不存在，可恢复笔记存在",
+      "actual": "orphan=False, ok=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R2-06-friendly-message",
+      "category": "R2-06",
+      "title": "底层数据库错误转换为中文提示，不暴露英文堆栈",
+      "expected": "包含中文原因，不含 AbortError",
+      "actual": "写入被中断，内容还没有保存完成，请重试。 恢复已中止，现有数据没有变化。",
+      "pass": true,
+      "note": ""
+    }
+  ]
+}

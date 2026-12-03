@@ -1,0 +1,195 @@
+{
+  "app": "http://127.0.0.1:5180",
+  "generatedAt": "2026-12-03 13:14:39",
+  "summary": {
+    "total": 23,
+    "passed": 23,
+    "failed": 0
+  },
+  "results": [
+    {
+      "id": "F-01a",
+      "category": "公式库",
+      "title": "编辑器工具栏可打开公式库",
+      "expected": "弹窗出现",
+      "actual": "已打开",
+      "pass": true
+    },
+    {
+      "id": "F-01b",
+      "category": "公式库",
+      "title": "中文搜索命中",
+      "expected": "搜索结果包含勾股定理",
+      "actual": "1 条",
+      "pass": true
+    },
+    {
+      "id": "F-01c",
+      "category": "公式库",
+      "title": "展示排版预览与符号说明",
+      "expected": "预览包含 KaTeX 且名称正确",
+      "actual": "勾股定理",
+      "pass": true
+    },
+    {
+      "id": "F-02a",
+      "category": "插入公式",
+      "title": "插入勾股定理公式节点",
+      "expected": "存在 latex=a^2+b^2=c^2 的节点",
+      "actual": "['a^2+b^2=c^2']",
+      "pass": true
+    },
+    {
+      "id": "F-02b",
+      "category": "插入公式",
+      "title": "公式由 KaTeX 排版",
+      "expected": "节点内存在 .katex",
+      "actual": "1 个",
+      "pass": true
+    },
+    {
+      "id": "F-02c",
+      "category": "插入公式",
+      "title": "原光标位置前后文本保留",
+      "expected": "正文包含「勾股定理：」",
+      "actual": "勾股定理：\n𝑎\n2\n+\n𝑏\n2\n=\n𝑐\n2\na\n2\n+b\n2\n=c\n2\n$a^2",
+      "pass": true
+    },
+    {
+      "id": "F-02d",
+      "category": "插入公式",
+      "title": "LaTeX 随笔记保存",
+      "expected": "数据库 content 中保存 formula 节点",
+      "actual": "[{'latex': 'a^2+b^2=c^2'}]",
+      "pass": true
+    },
+    {
+      "id": "F-03",
+      "category": "插入公式",
+      "title": "插入戴维南定理公式",
+      "expected": "节点包含 U_{eq} 与 R_{eq}",
+      "actual": "['a^2+b^2=c^2', 'U_{eq}=U_{oc},\\\\qquad R_{eq}=\\\\frac{U_{oc}}{I_{sc}}']",
+      "pass": true
+    },
+    {
+      "id": "F-04a",
+      "category": "排版",
+      "title": "分式正确渲染",
+      "expected": "公式节点中存在 .mfrac",
+      "actual": "4 个",
+      "pass": true
+    },
+    {
+      "id": "F-04b",
+      "category": "排版",
+      "title": "上下标正确渲染",
+      "expected": "公式节点中存在 .msupsub",
+      "actual": "16 个",
+      "pass": true
+    },
+    {
+      "id": "F-04c",
+      "category": "排版",
+      "title": "求和符号正确渲染",
+      "expected": "泰勒公式节点包含 ∑",
+      "actual": "𝑥\n=\n−\n𝑏\n±\n𝑏\n2\n−\n4\n𝑎\n",
+      "pass": true
+    },
+    {
+      "id": "F-05",
+      "category": "编辑公式",
+      "title": "点击公式可编辑并保存 LaTeX",
+      "expected": "首个节点 latex 变为 E=mc^2",
+      "actual": "E=mc^2",
+      "pass": true
+    },
+    {
+      "id": "F-06a",
+      "category": "撤销重做",
+      "title": "撤销可移除插入的公式",
+      "expected": "节点数回到插入前",
+      "actual": "5 -> 6 -> 5",
+      "pass": true
+    },
+    {
+      "id": "F-06b",
+      "category": "撤销重做",
+      "title": "重做可恢复公式",
+      "expected": "节点数回到插入后",
+      "actual": "6",
+      "pass": true
+    },
+    {
+      "id": "F-08",
+      "category": "混合编辑",
+      "title": "公式与普通正文混合输入",
+      "expected": "正文包含「公式之后继续记录。」且公式仍在",
+      "actual": "𝑈\n𝑅\nI=\nR\nU\n\t​\n\n$I=\\frac{U}{R}$\n公式之后继续记录。",
+      "pass": true
+    },
+    {
+      "id": "F-07a",
+      "category": "持久化",
+      "title": "刷新后公式节点恢复",
+      "expected": "节点数量与刷新前一致且含 E=mc^2",
+      "actual": "['E=mc^2', 'U_{eq}=U_{oc},\\\\qquad R_{eq}=\\\\frac{U_{oc}}{I_{sc}}', 'x=\\\\frac{-b\\\\pm\\\\sqrt{b^2-4ac}}{2a}', 'f(x)=\\\\sum_{n=0}^{\\\\infty}\\\\frac{f^{(n)}(x_0)}{n!}(x-x_0)^n', '\\\\sum_{n=0}^{\\\\infty}aq^n=\\\\frac{a}{1-q}', 'I=\\\\frac{U}{R}']",
+      "pass": true
+    },
+    {
+      "id": "F-07b",
+      "category": "持久化",
+      "title": "刷新后公式正常排版",
+      "expected": "所有节点内均有 .katex",
+      "actual": "{'count': 6, 'katex': 6, 'frac': 5, 'script': 14}",
+      "pass": true
+    },
+    {
+      "id": "F-09a",
+      "category": "概念联动",
+      "title": "知识卡片提供相关公式入口",
+      "expected": "显示「查看相关公式」",
+      "actual": "显示",
+      "pass": true
+    },
+    {
+      "id": "F-09b",
+      "category": "概念联动",
+      "title": "公式库按概念预筛选",
+      "expected": "出现概念筛选且包含戴维南公式",
+      "actual": "预筛选正常",
+      "pass": true
+    },
+    {
+      "id": "F-09c",
+      "category": "概念联动",
+      "title": "插入相关公式后概念识别仍存在",
+      "expected": "正文同时存在公式节点与术语标记",
+      "actual": "公式 1 个，术语标记 1 个",
+      "pass": true
+    },
+    {
+      "id": "F-10a",
+      "category": "移动端",
+      "title": "公式库在移动端自适应宽度",
+      "expected": "弹窗宽度不超过视口",
+      "actual": "{'x': 0, 'y': 101.28125, 'width': 390, 'height': 742.71875}",
+      "pass": true
+    },
+    {
+      "id": "F-10b",
+      "category": "移动端",
+      "title": "移动端可完成搜索与插入",
+      "expected": "出现欧姆定律公式节点",
+      "actual": "['I=\\\\frac{U}{R}']",
+      "pass": true
+    },
+    {
+      "id": "F-11",
+      "category": "兼容性",
+      "title": "代码块内仍可正常输入且不插入公式",
+      "expected": "代码块包含「y = 2」，无公式节点",
+      "actual": "x = 1; y = 2",
+      "pass": true
+    }
+  ]
+}

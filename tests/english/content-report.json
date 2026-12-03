@@ -1,0 +1,1137 @@
+{
+  "generatedAt": "2026-11-26T14:43:03.641Z",
+  "uniqueWords": 6565,
+  "uniqueSentences": 3654,
+  "sumOfPackWords": 6565,
+  "packCounts": {
+    "basic": {
+      "words": 219,
+      "sentences": 0
+    },
+    "college": {
+      "words": 210,
+      "sentences": 0
+    },
+    "cet": {
+      "words": 259,
+      "sentences": 0
+    },
+    "cet6": {
+      "words": 413,
+      "sentences": 0
+    },
+    "postgrad": {
+      "words": 464,
+      "sentences": 0
+    },
+    "cs": {
+      "words": 184,
+      "sentences": 120
+    },
+    "ee": {
+      "words": 189,
+      "sentences": 120
+    },
+    "mech": {
+      "words": 375,
+      "sentences": 110
+    },
+    "civil": {
+      "words": 346,
+      "sentences": 100
+    },
+    "med": {
+      "words": 405,
+      "sentences": 110
+    },
+    "econ": {
+      "words": 372,
+      "sentences": 100
+    },
+    "mgmt": {
+      "words": 135,
+      "sentences": 100
+    },
+    "law": {
+      "words": 227,
+      "sentences": 100
+    },
+    "art": {
+      "words": 211,
+      "sentences": 100
+    },
+    "chem": {
+      "words": 197,
+      "sentences": 100
+    },
+    "agri": {
+      "words": 209,
+      "sentences": 100
+    },
+    "edu": {
+      "words": 159,
+      "sentences": 100
+    },
+    "logistics": {
+      "words": 269,
+      "sentences": 100
+    },
+    "media": {
+      "words": 193,
+      "sentences": 100
+    },
+    "aviation": {
+      "words": 275,
+      "sentences": 100
+    },
+    "mathphys": {
+      "words": 158,
+      "sentences": 100
+    },
+    "daily": {
+      "words": 518,
+      "sentences": 0
+    },
+    "business": {
+      "words": 212,
+      "sentences": 0
+    },
+    "travel": {
+      "words": 169,
+      "sentences": 0
+    },
+    "academic": {
+      "words": 197,
+      "sentences": 0
+    },
+    "phrase": {
+      "words": 0,
+      "sentences": 210
+    },
+    "sent-daily": {
+      "words": 0,
+      "sentences": 360
+    },
+    "sent-campus": {
+      "words": 0,
+      "sentences": 360
+    },
+    "sent-academic": {
+      "words": 0,
+      "sentences": 360
+    },
+    "sent-business": {
+      "words": 0,
+      "sentences": 360
+    },
+    "sent-travel": {
+      "words": 0,
+      "sentences": 359
+    }
+  },
+  "issueCount": 0,
+  "issues": [],
+  "duplicateCount": 3428,
+  "duplicates": [
+    {
+      "file": "words.cet.ts",
+      "term": "adequate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "advocate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "anticipate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "apparent",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "assess",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "compensate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "convince",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "cope",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "crucial",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "cultivate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "deliberate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "demonstrate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "derive",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "detect",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "distribute",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "diverse",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "dominate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "eliminate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "emerge",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "emphasize",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "enable",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "encounter",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "endure",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "enhance",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "enormous",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "ensure",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "essential",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "establish",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "estimate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "evaluate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "evolve",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "exceed",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "exploit",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "facilitate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "generate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "genuine",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "gradual",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "guarantee",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "illustrate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "imply",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "impose",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "indicate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "inevitable",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "innovate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "insight",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "intense",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "interpret",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "justify",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "maintain",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "mechanism",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "modify",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "monitor",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "motivate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "mutual",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "obtain",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "occupy",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "occur",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "outcome",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "participate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "perceive",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "phenomenon",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "potential",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "precise",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "predict",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "preserve",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "principle",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "priority",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "prohibit",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "promote",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "propose",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "pursue",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "recommend",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "reflect",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "regulate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "reject",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "reliable",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "rely",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "resist",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "reveal",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "significant",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "words.cet.ts",
+      "term": "strategy",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "abandon",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "absolute",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "absorb",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "accelerate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "accommodate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "accompany",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "accomplish",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "accumulate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "accurate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "accuse",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "acquire",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "adapt",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "adequate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "adopt",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "advocate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "affection",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "aggressive",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "agenda",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "allocate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "alter",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "alternative",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "ambiguous",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "anticipate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "apparent",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "appeal",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "appreciate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "approach",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "appropriate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "arbitrary",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "articulate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "assert",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "assess",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "assign",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "assume",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "attain",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "attribute",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "authentic",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "authority",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "bargain",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "barrier",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "beneficial",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "bias",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "boundary",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "budget",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "calculate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "campaign",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "candidate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "capable",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "capacity",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "capture",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "career",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "category",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "cease",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "challenge",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "charity",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "civil",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "clarify",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "classify",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "climate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "clue",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "coherent",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "coincide",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "collaborate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "collapse",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "commence",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "commit",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "compensate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "comprehensive",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "compromise",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "conceive",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "concentrate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "concept",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "conclude",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "condemn",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "conduct",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "confidence",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "confine",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "confirm",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "conflict",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "conform",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "consensus",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "consequence",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "considerable",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "constant",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "constitute",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "constrain",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "construct",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "consume",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "contemporary",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "context",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "contradict",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "contrast",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "contribute",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "controversial",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "conventional",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "convey",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "convince",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "cooperate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "cope",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "crucial",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "cultivate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6.ts",
+      "term": "concise",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "deliberate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "derive",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "descend",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "deteriorate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "devise",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "diminish",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "discard",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "diverse",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "dominate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "eager",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "elaborate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "eliminate",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "embrace",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "emerge",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "empirical",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "endure",
+      "scope": "跨包共享"
+    },
+    {
+      "file": "exam/cet6b.ts",
+      "term": "enhance",
+      "scope": "跨包共享"
+    }
+  ]
+}

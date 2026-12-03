@@ -1,0 +1,780 @@
+{
+  "generatedAt": "2026-12-03 14:22:15",
+  "environment": {
+    "appUrl": "http://127.0.0.1:5180",
+    "browser": "153.0.8010.12",
+    "viewport": "1440x900",
+    "headless": true,
+    "longNoteChars": 3442
+  },
+  "summary": {
+    "total": 56,
+    "passed": 56,
+    "failed": 0
+  },
+  "timings": {
+    "longNoteInputMs": 1360
+  },
+  "details": {
+    "environment": {
+      "appUrl": "http://127.0.0.1:5180",
+      "browser": "153.0.8010.12",
+      "viewport": "1440x900",
+      "headless": true,
+      "longNoteChars": 3442
+    },
+    "cases": {
+      "mathLimit": {
+        "title": "函数的极限",
+        "cards": [
+          {
+            "title": "从高等数学到 Python：大学生理解人工智能的基础知识",
+            "reason": "也记录过导数、极限、函数、变量、连续性",
+            "text": "01\n从高等数学到 Python：大学生理解人工智能的基础知识\n回看 →\n\n也记录过导数、极限、函数、变量、连续性\n\n回头再看，这条路线其实很朴素：函数与极限提供语言，导数与微分描述变化，向量与矩阵组织数据，Python 把步骤写成程序，机器学习从数据中找规律，神经网络用梯度下降调整参数，电气自动化把结果落到真…",
+            "chips": [
+              "导数",
+              "极限",
+              "函数",
+              "变量",
+              "连续性"
+            ]
+          },
+          {
+            "title": "导数与连续性",
+            "reason": "也记录过导数、极限、函数、连续性、变量",
+            "text": "02\n导数与连续性\n回看 →\n\n也记录过导数、极限、函数、连续性、变量\n\n导数的定义本身就是一个极限：Δy / Δx 在 Δx 趋于 0 时的极限。也就是说，极限没学明白，导数的定义就只是背公式。",
+            "chips": [
+              "导数",
+              "极限",
+              "函数",
+              "连续性",
+              "变量"
+            ]
+          },
+          {
+            "title": "极限：从「接近」理解变化",
+            "reason": "也记录过极限、函数",
+            "text": "03\n极限：从「接近」理解变化\n回看 →\n\n也记录过极限、函数\n\n极限不关心「最终到达哪里」，而关心「无限接近哪里」。它是整个微积分的第一块地基。",
+            "chips": [
+              "极限",
+              "函数"
+            ]
+          }
+        ]
+      },
+      "pyVars": {
+        "title": "Python 变量与数据类型",
+        "cards": [
+          {
+            "title": "从高等数学到 Python：大学生理解人工智能的基础知识",
+            "reason": "也记录过None、变量、布尔值、数据类型",
+            "text": "01\n从高等数学到 Python：大学生理解人工智能的基础知识\n回看 →\n\n也记录过None、变量、布尔值、数据类型\n\n…相加，字符串相加则是拼接；布尔值只有 True 和 False 两种，常用来做条件判断。把 None 和 False 混为一谈，是初学者最常见的错误之一。",
+            "chips": [
+              "None",
+              "变量",
+              "布尔值",
+              "数据类型"
+            ]
+          },
+          {
+            "title": "Python 学习小结：从变量到函数",
+            "reason": "也记录过数据类型、变量、布尔值、None",
+            "text": "02\nPython 学习小结：从变量到函数\n回看 →\n\n也记录过数据类型、变量、布尔值、None\n\n变量是名字，数据类型决定这个对象能做什么。整数和浮点数可以运算，字符串有自己的方法，布尔值通常来自比较，None 表示空。类型转换要显式写出来，不要指望 Pyt…",
+            "chips": [
+              "数据类型",
+              "变量",
+              "布尔值",
+              "None"
+            ]
+          },
+          {
+            "title": "Python 函数与作用域",
+            "reason": "也记录过变量、数据类型、None",
+            "text": "03\nPython 函数与作用域\n回看 →\n\n也记录过变量、数据类型、None\n\n…个小函数：计算平均值、判断是否为偶数、把列表里的字符串转成整数。第三个函数让我第一次意识到，变量和数据类型的基础不牢，函数写起来就会一直调试。我顺便统计了每个函数运行的数据，发现调试时间比写代码还长。",
+            "chips": [
+              "变量",
+              "数据类型",
+              "None"
+            ]
+          }
+        ]
+      },
+      "eeBasic": {
+        "title": "电压、电流与电阻",
+        "cards": [
+          {
+            "title": "欧姆定律实验记录",
+            "reason": "也记录过电阻、电压、电流",
+            "text": "01\n欧姆定律实验记录\n回看 →\n\n也记录过电阻、电压、电流\n\n… 5.0 V，电流 0.050 A；第二组电压 5.0 V，电流 0.025 A。计算得到的电阻和电阻箱示数基本一致。",
+            "chips": [
+              "电阻",
+              "电压",
+              "电流"
+            ]
+          },
+          {
+            "title": "传感器与反馈控制",
+            "reason": "也记录过电压、电流",
+            "text": "02\n传感器与反馈控制\n回看 →\n\n也记录过电压、电流\n\n…测量的物理量转换成电信号。温度传感器、压力传感器、光电传感器的工作对象不同，但输出形式无非是电压、电流或数字信号。",
+            "chips": [
+              "电压",
+              "电流"
+            ]
+          }
+        ]
+      },
+      "autoControl": {
+        "title": "传感器与反馈控制",
+        "cards": [
+          {
+            "title": "从高等数学到 Python：大学生理解人工智能的基础知识",
+            "reason": "也记录过传感器、反馈控制、反馈",
+            "text": "01\n从高等数学到 Python：大学生理解人工智能的基础知识\n回看 →\n\n也记录过传感器、反馈控制、反馈\n\n电气自动化关注的是让设备稳定运行。传感器把温度、压力、位置等物理量转换成电信号，控制器根据信号做出判断，执行器再去改变设备状态。没有传感器，控制系统就是闭着眼睛开车。",
+            "chips": [
+              "传感器",
+              "反馈控制",
+              "反馈"
+            ]
+          },
+          {
+            "title": "PLC 与现场调试笔记",
+            "reason": "也记录过传感器、反馈、反馈控制",
+            "text": "02\nPLC 与现场调试笔记\n回看 →\n\n也记录过传感器、反馈、反馈控制\n\n调试时遇到一个问题：传感器有信号，但执行机构不动作。排查顺序是电源、接线、输入指示灯、程序地址，最后才怀疑程序逻辑。结果是输入端子接错，反馈信号根本没有进到 PLC。",
+            "chips": [
+              "传感器",
+              "反馈",
+              "反馈控制"
+            ]
+          },
+          {
+            "title": "欧姆定律实验记录",
+            "reason": "也记录过电压、电流",
+            "text": "03\n欧姆定律实验记录\n回看 →\n\n也记录过电压、电流\n\n数据记录：第一组电压 5.0 V，电流 0.050 A；第二组电压 5.0 V，电流 0.025 A。计算得到的电阻和电阻箱示数基本一致。",
+            "chips": [
+              "电压",
+              "电流"
+            ]
+          }
+        ]
+      },
+      "miscLife": {
+        "title": "这周的复盘",
+        "cards": null
+      },
+      "englishReading": {
+        "title": "阅读摘记：耐心",
+        "cards": [
+          {
+            "title": "极限：从「接近」理解变化",
+            "reason": "也记录过极限",
+            "text": "01\n极限：从「接近」理解变化\n回看 →\n\n也记录过极限\n\n极限不关心「最终到达哪里」，而关心「无限接近哪里」。它是整个微积分的第一块地基。",
+            "chips": [
+              "极限"
+            ]
+          },
+          {
+            "title": "从高等数学到 Python：大学生理解人工智能的基础知识",
+            "reason": "也记录过极限",
+            "text": "02\n从高等数学到 Python：大学生理解人工智能的基础知识\n回看 →\n\n也记录过极限\n\n用符号写，lim(x→a) f(x)=L 表示当 x 趋近 a 时，f(x) 的极限是 L。初学最容易混淆的是函数极限与数列极限：数列极限只研究整数下标趋向无穷的情形，函数极限却要考虑从左右两侧靠近同一个点。把函数极限单独拿…",
+            "chips": [
+              "极限"
+            ]
+          },
+          {
+            "title": "导数与连续性",
+            "reason": "也记录过极限",
+            "text": "03\n导数与连续性\n回看 →\n\n也记录过极限\n\n导数的定义本身就是一个极限：Δy / Δx 在 Δx 趋于 0 时的极限。也就是说，极限没学明白，导数的定义就只是背公式。",
+            "chips": [
+              "极限"
+            ]
+          }
+        ]
+      }
+    },
+    "timings": {
+      "longNoteInputMs": 1360
+    },
+    "longTaskDurations": []
+  },
+  "results": [
+    {
+      "id": "B-mathLimit-hit",
+      "category": "交叉发现",
+      "title": "《函数的极限》应发现相关旧笔记",
+      "expected": [
+        "导数与连续性"
+      ],
+      "actual": [
+        "从高等数学到 Python：大学生理解人工智能的基础知识",
+        "导数与连续性",
+        "极限：从「接近」理解变化"
+      ],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-mathLimit-forbid",
+      "category": "负例",
+      "title": "《函数的极限》不应推荐无关笔记",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-mathLimit-basis",
+      "category": "匹配依据",
+      "title": "《函数的极限》推荐中展示匹配概念",
+      "expected": [
+        "导数",
+        "连续性",
+        "极限"
+      ],
+      "actual": [
+        "函数",
+        "变量",
+        "导数",
+        "极限",
+        "连续性"
+      ],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-mathLimit-limit",
+      "category": "展示规则",
+      "title": "《函数的极限》推荐数量 1～3 条",
+      "expected": "1..3",
+      "actual": 3,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-mathLimit-unique",
+      "category": "展示规则",
+      "title": "《函数的极限》推荐不重复",
+      "expected": 3,
+      "actual": 3,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-mathLimit-reason",
+      "category": "可解释性",
+      "title": "《函数的极限》推荐理由只陈述共同出现，不编造语义",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "note": "理由文本：也记录过导数、极限、函数、变量、连续性 也记录过导数、极限、函数、连续性、变量 也记录过极限、函数"
+    },
+    {
+      "id": "B-pyVars-hit",
+      "category": "交叉发现",
+      "title": "《Python 变量与数据类型》应发现相关旧笔记",
+      "expected": [
+        "Python 函数与作用域",
+        "Python 学习小结：从变量到函数"
+      ],
+      "actual": [
+        "从高等数学到 Python：大学生理解人工智能的基础知识",
+        "Python 学习小结：从变量到函数",
+        "Python 函数与作用域"
+      ],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-pyVars-forbid",
+      "category": "负例",
+      "title": "《Python 变量与数据类型》不应推荐无关笔记",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-pyVars-basis",
+      "category": "匹配依据",
+      "title": "《Python 变量与数据类型》推荐中展示匹配概念",
+      "expected": [
+        "变量",
+        "数据类型"
+      ],
+      "actual": [
+        "None",
+        "变量",
+        "布尔值",
+        "数据类型"
+      ],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-pyVars-limit",
+      "category": "展示规则",
+      "title": "《Python 变量与数据类型》推荐数量 1～3 条",
+      "expected": "1..3",
+      "actual": 3,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-pyVars-unique",
+      "category": "展示规则",
+      "title": "《Python 变量与数据类型》推荐不重复",
+      "expected": 3,
+      "actual": 3,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-pyVars-reason",
+      "category": "可解释性",
+      "title": "《Python 变量与数据类型》推荐理由只陈述共同出现，不编造语义",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "note": "理由文本：也记录过None、变量、布尔值、数据类型 也记录过数据类型、变量、布尔值、None 也记录过变量、数据类型、None"
+    },
+    {
+      "id": "B-eeBasic-hit",
+      "category": "交叉发现",
+      "title": "《电压、电流与电阻》应发现相关旧笔记",
+      "expected": [
+        "欧姆定律实验记录"
+      ],
+      "actual": [
+        "欧姆定律实验记录",
+        "传感器与反馈控制"
+      ],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-eeBasic-forbid",
+      "category": "负例",
+      "title": "《电压、电流与电阻》不应推荐无关笔记",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-eeBasic-basis",
+      "category": "匹配依据",
+      "title": "《电压、电流与电阻》推荐中展示匹配概念",
+      "expected": [
+        "电压",
+        "电流",
+        "电阻"
+      ],
+      "actual": [
+        "电压",
+        "电流",
+        "电阻"
+      ],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-eeBasic-limit",
+      "category": "展示规则",
+      "title": "《电压、电流与电阻》推荐数量 1～3 条",
+      "expected": "1..3",
+      "actual": 2,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-eeBasic-unique",
+      "category": "展示规则",
+      "title": "《电压、电流与电阻》推荐不重复",
+      "expected": 2,
+      "actual": 2,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-eeBasic-reason",
+      "category": "可解释性",
+      "title": "《电压、电流与电阻》推荐理由只陈述共同出现，不编造语义",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "note": "理由文本：也记录过电阻、电压、电流 也记录过电压、电流"
+    },
+    {
+      "id": "B-autoControl-hit",
+      "category": "交叉发现",
+      "title": "《传感器与反馈控制》应发现相关旧笔记",
+      "expected": [
+        "PLC 与现场调试笔记"
+      ],
+      "actual": [
+        "从高等数学到 Python：大学生理解人工智能的基础知识",
+        "PLC 与现场调试笔记",
+        "欧姆定律实验记录"
+      ],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-autoControl-forbid",
+      "category": "负例",
+      "title": "《传感器与反馈控制》不应推荐无关笔记",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-autoControl-basis",
+      "category": "匹配依据",
+      "title": "《传感器与反馈控制》推荐中展示匹配概念",
+      "expected": [
+        "传感器",
+        "反馈控制"
+      ],
+      "actual": [
+        "传感器",
+        "反馈",
+        "反馈控制",
+        "电压",
+        "电流"
+      ],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-autoControl-limit",
+      "category": "展示规则",
+      "title": "《传感器与反馈控制》推荐数量 1～3 条",
+      "expected": "1..3",
+      "actual": 3,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-autoControl-unique",
+      "category": "展示规则",
+      "title": "《传感器与反馈控制》推荐不重复",
+      "expected": 3,
+      "actual": 3,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-autoControl-reason",
+      "category": "可解释性",
+      "title": "《传感器与反馈控制》推荐理由只陈述共同出现，不编造语义",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "note": "理由文本：也记录过传感器、反馈控制、反馈 也记录过传感器、反馈、反馈控制 也记录过电压、电流"
+    },
+    {
+      "id": "B-miscLife-none",
+      "category": "负例",
+      "title": "《这周的复盘》只有高频词时不应推荐",
+      "expected": null,
+      "actual": null,
+      "pass": true,
+      "note": "没有相关内容时整块不渲染"
+    },
+    {
+      "id": "B-miscLife-forbid",
+      "category": "负例",
+      "title": "《这周的复盘》不应推荐无关笔记",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-englishReading-hit",
+      "category": "交叉发现",
+      "title": "《阅读摘记：耐心》应发现相关旧笔记",
+      "expected": [
+        "导数与连续性"
+      ],
+      "actual": [
+        "极限：从「接近」理解变化",
+        "从高等数学到 Python：大学生理解人工智能的基础知识",
+        "导数与连续性"
+      ],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-englishReading-forbid",
+      "category": "负例",
+      "title": "《阅读摘记：耐心》不应推荐无关笔记",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-englishReading-basis",
+      "category": "匹配依据",
+      "title": "《阅读摘记：耐心》推荐中展示匹配概念",
+      "expected": [
+        "极限"
+      ],
+      "actual": [
+        "极限"
+      ],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-englishReading-limit",
+      "category": "展示规则",
+      "title": "《阅读摘记：耐心》推荐数量 1～3 条",
+      "expected": "1..3",
+      "actual": 3,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-englishReading-unique",
+      "category": "展示规则",
+      "title": "《阅读摘记：耐心》推荐不重复",
+      "expected": 3,
+      "actual": 3,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-englishReading-reason",
+      "category": "可解释性",
+      "title": "《阅读摘记：耐心》推荐理由只陈述共同出现，不编造语义",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "note": "理由文本：也记录过极限 也记录过极限 也记录过极限"
+    },
+    {
+      "id": "B-englishReading-excerpt",
+      "category": "可核对摘录",
+      "title": "《阅读摘记：耐心》同词异义案例展示旧笔记原文摘录",
+      "expected": "趋于 0",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "B-englishReading-excerpt-source",
+      "category": "可核对摘录",
+      "title": "《阅读摘记：耐心》摘录来自旧笔记而非当前正文",
+      "expected": "不含「耐心也有极限」",
+      "actual": false,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "C-jump",
+      "category": "交互",
+      "title": "点击推荐打开正确的旧笔记",
+      "expected": "从高等数学到 Python：大学生理解人工智能的基础知识",
+      "actual": "从高等数学到 Python：大学生理解人工智能的基础知识",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-ignore",
+      "category": "交互",
+      "title": "点击忽略后该推荐立即隐藏",
+      "expected": "不含《极限：从「接近」理解变化》",
+      "actual": [
+        "从高等数学到 Python：大学生理解人工智能的基础知识",
+        "导数与连续性"
+      ],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-ignore-persist",
+      "category": "交互",
+      "title": "刷新后不再重复推荐已忽略的笔记",
+      "expected": "不含《极限：从「接近」理解变化》",
+      "actual": [
+        "从高等数学到 Python：大学生理解人工智能的基础知识",
+        "导数与连续性"
+      ],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-ignore-keeps-editing",
+      "category": "交互",
+      "title": "忽略推荐后正文仍可继续编辑",
+      "expected": "正文变长",
+      "actual": "347 -> 351",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "E-popover-occurrences",
+      "category": "概念浮层",
+      "title": "点击正文概念优先展示其他笔记与摘录",
+      "expected": "含「还出现在」",
+      "actual": "概念 /  / 变量 /  / 还出现在 5 篇其他笔记 /  / Python 函数与作用域 / 回看 → / …个小函数：计算平均值、判断是否为偶数、把列表里的字符串转成整数。第三个函数让我第一次意识到，变量和数据类型的基础不牢，函数写起来就会一直调试。我顺便统计了每个函数运行的数据，发现调试时间比写代码还长。 / 从高等数学到 Python：大学生理解人工智能的基础知识 / 回看 → / Python 适合初学者，不是因为语法简单，而是因为反馈快。变量是给数据起的名字，赋值就是让名字指向一个对象。写 Python 时，先想清楚数据是什么类型，再想操作步骤，比一上来堆代码更稳。 / Python 学习小结：从变量到函数 / 回看 → / 变量是名字，数据类型决定这个对象能做什么。整数和浮点数可以运算，字符串有自己的方法，布尔值通常来自比较，None 表示空。类型转换要显式写出来，… /  / 另有 2 篇笔记也提到过它 /  / 完整详情 → / 关闭",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "E-popover-no-management",
+      "category": "概念浮层",
+      "title": "浮层不先展示关系数量与管理按钮",
+      "expected": "不含 已关联 / 删除概念",
+      "actual": "概念 /  / 变量 /  / 还出现在 5 篇其他笔记 /  / Python 函数与作用域 / 回看 → / …个小函数：计算平均值、判断是否为偶数、把列表里的字符串转成整数。第三个函数让我第一次意识到，变量和数据类型的基础不牢，函数写起来就会一直调试。我顺便统计了每个函数运行的数据，发现调试时间比写代码还长。 / 从高等数学到 Python：大学生理解人工智能的基础知识 / 回看 → / Python 适合初学者，不是因为语法简单，而是因为反馈快。变量是给数据起的名字，赋值就是让名字指向一个对象。写 Python 时，先想清楚数据是什么类型，再想操作步骤，比一上来堆代码更稳。 / Python 学习小结：从变量到函数 / 回看 → / 变量是名字，数据类型决定这个对象能做什么。整数和浮点数可以运算，字符串有自己的方法，布尔值通常来自比较，None 表示空。类型转换要显式写出来，… /  / 另有 2 篇笔记也提到过它 /  / 完整详情 → / 关闭",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "E-popover-jump",
+      "category": "概念浮层",
+      "title": "浮层内点击摘录可回看旧笔记",
+      "expected": "Python 函数与作用域",
+      "actual": "Python 函数与作用域",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-long-input",
+      "category": "性能",
+      "title": "3000～5000 字长文输入仍可完成（含防抖计算）",
+      "expected": "< 5000 ms",
+      "actual": "1360 ms",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-long-not-rebuilt",
+      "category": "性能",
+      "title": "输入与发现联系计算不重建编辑器实例",
+      "expected": "同一 ProseMirror 元素",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-long-longtask",
+      "category": "性能",
+      "title": "输入期间无超过 500ms 的长任务",
+      "expected": "[]",
+      "actual": [],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-long-text",
+      "category": "性能",
+      "title": "补充输入后正文完整",
+      "expected": "包含补充文字",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-undo-redo",
+      "category": "编辑可靠性",
+      "title": "撤销 / 重做正常",
+      "expected": "undo < 3691 且 redo > undo",
+      "actual": "undo=3670, redo=3691",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "F-autosave",
+      "category": "编辑可靠性",
+      "title": "长文自动保存落库",
+      "expected": "包含补充文字",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-no-auto-concept",
+      "category": "数据安全",
+      "title": "发现联系不创建新概念",
+      "expected": 17,
+      "actual": 17,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-no-auto-relation",
+      "category": "数据安全",
+      "title": "发现联系不自动创建正式概念关系",
+      "expected": 0,
+      "actual": 0,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-existing-notes",
+      "category": "数据安全",
+      "title": "既有笔记未被覆盖（示例课程仍在）",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "G-page-errors",
+      "category": "稳定性",
+      "title": "测试期间无页面脚本异常",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "H-spotlight-open",
+      "category": "概念选项",
+      "title": "打开笔记后右侧自动出现概念选项",
+      "expected": "可见且含已识别概念",
+      "actual": "概念选项 /  / 这篇笔记 / 已识别 / 06 / 01 / 极限 / 10× / 02 / 函数 / 7× / 03 / 变量 / 1× / 04 / 连续性 / 1× / 05 / 导数 / 1× / 06 / 数据 / 1× / 可能的新概念 / 点击才创建 / 右极限 2× 创建 / 函数值 2× 创建 / 完整概念面板 / → / 知识脉络 / ATLAS →",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "H-spotlight-create",
+      "category": "概念选项",
+      "title": "点击候选的「创建」才新增概念",
+      "expected": "概念数 18",
+      "actual": 18,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "H-spotlight-recognized",
+      "category": "概念选项",
+      "title": "创建后的候选立即进入已识别",
+      "expected": "含「右极限」",
+      "actual": "概念选项 /  / 这篇笔记 / 已识别 / 07 / 01 / 极限 / 8× / 02 / 函数 / 7× / 03 / 变量 / 1× / 04 / 右极限 / 2× / 05 / 连续性 / 1× / 06 / 导数 / 1× /  / 另有 1 个 /  / 可能的新概念 / 点击才创建 / 函数值 2× 创建 / 完整概念面板 / → / 知识脉络 / ATLAS →",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "H-spotlight-close",
+      "category": "概念选项",
+      "title": "概念选项可关闭且不遮挡写作",
+      "expected": false,
+      "actual": false,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "H-spotlight-reload",
+      "category": "概念选项",
+      "title": "重新打开应用后概念选项恢复自动出现",
+      "expected": true,
+      "actual": true,
+      "pass": true,
+      "note": ""
+    }
+  ]
+}

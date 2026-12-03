@@ -1,0 +1,14 @@
+# 依赖与构建产物
+node_modules/
+dist/
+
+# 本地截图与临时文件
+.screenshots/
+*.tmp.mjs
+*.log
+
+# 环境与系统文件
+.env
+.env.*
+.DS_Store
+Thumbs.db

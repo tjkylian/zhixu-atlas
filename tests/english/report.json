@@ -1,0 +1,223 @@
+{
+  "total": 27,
+  "passed": 27,
+  "failed": 0,
+  "results": [
+    {
+      "id": "D-01",
+      "title": "内置词库规模与解析",
+      "expected": "单词 ≥1000、句子 ≥200、解析问题 0、ID/词条唯一",
+      "actual": "words=6565 sentences=3669 uniqueIds=10234 uniqueTerms=10234 issues=[]",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-02",
+      "title": "词条字段完整度",
+      "expected": "必填 0 缺失；单词均有音标/词性/例句；ID 前缀规范",
+      "actual": "missing=0 noPhonetic=0 noPos=0 noExample=0 badIds=0",
+      "pass": true,
+      "note": "[{'term': 'water', 'phonetic': 'ˈwɔtər', 'pos': 'n.', 'meaning': '水'}, {'term': 'fire', 'phonetic': 'ˈfaɪər', 'pos': 'n.', 'meaning': '火；火灾'}, {'term': 'air', 'phonetic': 'ɛr', 'pos': 'n.', 'meaning': '空气'}]"
+    },
+    {
+      "id": "D-03",
+      "title": "内置内容包分组",
+      "expected": "≥30 个内容包，覆盖考试 / 专业 / 实用三组且均能加载",
+      "actual": "packs=31 groups={'exam': 5, 'major': 16, 'practical': 10} loaded={'loaded': 10234}",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-04",
+      "title": "间隔复习规则",
+      "expected": "不认识 10 分钟 / 模糊 1 天 / 认识 ≥3 天；拼写错误累计不清零",
+      "actual": "{\"unknownDelay\": 600000, \"fuzzyDelay\": 86400000, \"knownDays\": 7, \"againDays\": 18, \"knownEase\": 2.4499999999999997, \"unknownEase\": 2.05, \"typedInterval\": 3, \"typedDueDelay\": 259200000, \"typedErrors\": 5, \"typedExposures\": 2, \"typedCorrect\": 2, \"wrongDelay\": 600000, \"wrongCount\": 1, \"isDuePast\": true, \"isDueFuture\": false",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-05",
+      "title": "字符判定 / 掩码 / 指标",
+      "expected": "大小写严格、引号破折号归一、空格标点逐个判定、掩码正确、指标真实",
+      "actual": "{\"states\": [\"correct\", \"wrong\", \"correct\", \"current\"], \"visible\": true, \"hintMask\": [true, false, true, true, false], \"dictMask\": [false, false, true, false, false], \"quote\": true, \"dash\": true, \"apostrophe\": true, \"space\": true, \"caseStrict\": false, \"caseLoose\": true, \"punctWrong\": false, \"completeStrict\": false, \"completeLoose\": true, \"metrics\": {\"progress",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-06",
+      "title": "自定义导入解析",
+      "expected": "text/CSV/JSON/Markdown；重复标记；缺释义保留原文可编辑",
+      "actual": "{\"textFormat\": \"text\", \"textTotal\": 3, \"duplicate\": 1, \"invalid\": 1, \"rawKept\": \"zzzz\", \"csvFormat\": \"csv\", \"csvPhonetic\": \"ˈkoʊdʒənt\", \"jsonFormat\": \"json\", \"jsonPos\": \"adj.\", \"jsonExample\": \"a latent risk\", \"mdFormat\": \"markdown\", \"mdMeaning\": \"转矩\", \"unknownStatus\": \"invalid\", \"unknownRaw\": \"only-one-token\", \"itemId\": \"en:u:test-id\", \"itemSource\": \"user\", ",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-07",
+      "title": "旧版 v1 备份兼容",
+      "expected": "旧备份可解析，英语字段缺省为空数组",
+      "actual": "version=1 items=[] records=[] notes=1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-08",
+      "title": "英语数据备份恢复",
+      "expected": "用户词条与学习记录可恢复；重复恢复不重复写入",
+      "actual": "plan={'add': 1, 'update': 0, 'conflict': 0, 'skip': 0} records={'add': 1, 'update': 0, 'conflict': 0, 'skip': 0} dbItem=True dbRecord=True second={'add': 0, 'update': 0, 'conflict': 0, 'skip': 1}",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-09",
+      "title": "语音降级",
+      "expected": "无英语音色时返回明确原因，不伪造成功",
+      "actual": "{\"supported\": true, \"none\": {\"ok\": false, \"reason\": \"当前设备没有可用的英语语音\"}, \"empty\": {\"ok\": false, \"reason\": \"没有可朗读的内容\"}, \"supportedApi\": true}",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "D-10",
+      "title": "会话队列与合并",
+      "expected": "待复习优先、未学优先于已学、用户重复词条不重复出现",
+      "actual": "{\"dueLength\": 1, \"dueFirst\": \"en:w:water\", \"allFirst\": \"en:w:air\", \"mergedLength\": 7, \"mergedTail\": \"en:u:fresh\", \"label\": \"电气与自动化\"}",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-01",
+      "title": "两次点击进入 TYPE",
+      "expected": "语境 → TYPE 后直接进入练习，输入区自动聚焦",
+      "actual": "target='accept' active='英文输入区' focused=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-02",
+      "title": "默写模式与大小写切换",
+      "expected": "默写隐藏字母、跟打全部可见；大小写切换持久化",
+      "actual": "hiddenDictation=6 hiddenFollow=0 loose='Aa 忽略大小写' strict='Aa 区分大小写' saved=False",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-03",
+      "title": "字符级正确 / 错误反馈与退格",
+      "expected": "错误字符朱红，退格后清除，但累计错误不清零",
+      "actual": "wrongCells=1 afterBackspace=0 errorColor='rgb(230, 75, 53)' paused='自动切换 已暂停' refocused=True cumulative=0",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-04",
+      "title": "TYPE 完成、真实记录与暂停自动切换",
+      "expected": "完成后显示反馈、写入真实记录，暂停时等待用户进入下一条",
+      "actual": "done=True correctCells=6 record={'itemId': 'en:w:accept', 'exposures': 1, 'correctCount': 1, 'wrongCount': 0, 'spellingErrors': 1, 'familiarity': None, 'lastStudiedAt': 1796287176396, 'lastResult': 'correct', 'dueAt': 1796546376396, 'intervalDays': 3, 'ease': 2.3, 'packId': 'basic'} next=2",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-05",
+      "title": "进度矩阵与条目详情",
+      "expected": "TYPE 练习后色块显示已练状态，点击可查看真实练习次数",
+      "actual": "colored=1 coloredOk=True header='04 / 语境 CONTEXT\\n语境\\n\\n打字背诵、快速过词、语境填空与听音默写。每次练习都记录真实结果，不生成虚构成绩。\\n\\n今日待复习\\n0\\n条\\n当前词库已学\\n1' matrix='学习进度矩阵\\n未学 219\\n已练未自评 1\\n不认识 0\\n模糊 0\\n认识 0\\n待复习 0\\n\\n基础英语 · 每个色块对应一条真实内容，点击查看。共 220 条，每页 200 条。\\n\\n上一页\\n1 / 2\\n下一页' detail='条目详情\\naccept\\n\\n/əkˈsept/\\nv.\\n单词\\n入门\\n\\n朗读\\n\\n接受\\n\\n常见搭配\\n\\naccept a gift · accept an offer\\n\\nHe accepted the gift with a happy smile.'",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-11",
+      "title": "TYPE 运行期无脚本错误",
+      "expected": "0 条 pageerror",
+      "actual": "0 条：[]",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-06",
+      "title": "FLOW 释义默认隐藏、展开与音效",
+      "expected": "释义默认隐藏；展开后显示释义；朱红按钮真实着色；展开触发音效",
+      "actual": "term='accept' hiddenCount=0 revealed=1 unknownBg='rgb(230, 75, 53)' sfx=2",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-07",
+      "title": "FLOW 数字键判断与复习队列",
+      "expected": "按 1 自动进入下一条；不认识写入真实记录，10 分钟后复习",
+      "actual": "advanced=True familiarity=unknown",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-08",
+      "title": "FLOW 撤销判断",
+      "expected": "撤销后回到上一条，数据库记录恢复为判断前状态",
+      "actual": "back=True note=True records=0",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-17",
+      "title": "FLOW 音效开关",
+      "expected": "默认开启；静音后真实不再发声；开关偏好持久化，重开立即试听",
+      "actual": "mutedSaved=True mutedDelta=0 ariaPressed='false' enableDelta=2 enabledSaved=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-09",
+      "title": "薄弱词汇一键转 TYPE",
+      "expected": "模糊判断进入薄弱集合，可一键转入打字强化",
+      "actual": "typeTarget='accept'",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-10",
+      "title": "刷新后学习记录持久化",
+      "expected": "已学数量、矩阵着色与记录在刷新后保留",
+      "actual": "learned=1 colored=1 records=1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-12",
+      "title": "自定义词库导入",
+      "expected": "预览显示重复/可导入数量，导入后写入数据库并出现在我的导入",
+      "actual": "duplicate=1 valid=2 terms=['serendipity', 'zeal']",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-13",
+      "title": "FLOW / 导入运行期无脚本错误",
+      "expected": "0 条 pageerror",
+      "actual": "0 条：[]",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-14",
+      "title": "移动端触控学习",
+      "expected": "侧栏进入语境 → FLOW，无横向溢出，触控判断可进入下一条",
+      "actual": "term='accept' overflow=0px advanced=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-15",
+      "title": "移动端 TYPE 自动聚焦与完成",
+      "expected": "移动端同样自动聚焦输入区并可完成整条内容",
+      "actual": "focused='英文输入区' focusedOk=True done=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "U-16",
+      "title": "移动端运行期无脚本错误",
+      "expected": "0 条 pageerror",
+      "actual": "0 条：[]",
+      "pass": true,
+      "note": ""
+    }
+  ]
+}

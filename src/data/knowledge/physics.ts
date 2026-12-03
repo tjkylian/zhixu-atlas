@@ -1,0 +1,640 @@
+import type { KnowledgeConcept } from './types'
+
+/**
+ * 大学物理内置概念
+ * ----------------
+ * 覆盖力学、振动与波动、热学、电磁学、光学与近代物理。
+ * 来源仅取 OpenStax《University Physics》第 1–3 卷。
+ */
+
+const VOL1 = {
+  sourceName: 'OpenStax, University Physics Volume 1',
+  sourceUrl: 'https://openstax.org/details/books/university-physics-volume-1',
+} as const
+
+const VOL2 = {
+  sourceName: 'OpenStax, University Physics Volume 2',
+  sourceUrl: 'https://openstax.org/details/books/university-physics-volume-2',
+} as const
+
+const VOL3 = {
+  sourceName: 'OpenStax, University Physics Volume 3',
+  sourceUrl: 'https://openstax.org/details/books/university-physics-volume-3',
+} as const
+
+export const PHYSICS_CONCEPTS: KnowledgeConcept[] = [
+  {
+    key: 'phy-kinematics',
+    name: '质点运动学',
+    english: 'Kinematics of a Particle',
+    aliases: ['运动学'],
+    subject: '大学物理',
+    definition:
+      '研究质点位置随时间变化的规律，用位移、速度、加速度描述运动，不涉及受力原因。',
+    formula: 'v = dr/dt,  a = dv/dt',
+    related: ['抛体运动', '牛顿第一定律', '牛顿第二定律'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-projectile-motion',
+    name: '抛体运动',
+    english: 'Projectile Motion',
+    subject: '大学物理',
+    definition:
+      '仅在重力作用下的二维运动，水平方向匀速、竖直方向匀加速，轨迹为抛物线。',
+    formula: 'x = v₀cosθ·t,  y = v₀sinθ·t − ½gt²',
+    conditions: '忽略空气阻力，重力加速度 g 视为常量。',
+    pitfalls: '最高点竖直速度为零但水平速度不为零，两方向运动相互独立。',
+    related: ['质点运动学', '牛顿第二定律', '机械能守恒'],
+    modelId: 'phy-projectile',
+    ...VOL1,
+  },
+  {
+    key: 'phy-newton-first',
+    name: '牛顿第一定律',
+    english: "Newton's First Law",
+    aliases: ['惯性定律'],
+    subject: '大学物理',
+    definition:
+      '物体在不受外力或合外力为零时保持静止或匀速直线运动状态，因此又称惯性定律。',
+    pitfalls: '惯性是物体固有属性，与速度大小无关。',
+    related: ['牛顿第二定律', '牛顿第三定律', '动量守恒'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-newton-second',
+    name: '牛顿第二定律',
+    english: "Newton's Second Law",
+    subject: '大学物理',
+    definition:
+      '物体动量的变化率等于所受合外力，质量恒定时表现为合外力等于质量与加速度的乘积。',
+    formula: 'F = ma = dp/dt',
+    conditions: '惯性参考系；质量可变时须用 F = dp/dt 形式。',
+    related: ['牛顿第一定律', '牛顿第三定律', '动量定理'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-newton-third',
+    name: '牛顿第三定律',
+    english: "Newton's Third Law",
+    subject: '大学物理',
+    definition:
+      '两物体间的作用力与反作用力大小相等、方向相反、共线，并分别作用在两个物体上。',
+    pitfalls: '作用力与反作用力不作用于同一物体，不能相互抵消。',
+    related: ['牛顿第二定律', '动量守恒', '牛顿第一定律'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-momentum-theorem',
+    name: '动量定理',
+    english: 'Impulse–Momentum Theorem',
+    subject: '大学物理',
+    definition:
+      '合外力的冲量等于物体动量的增量，把力对时间的累积效应与动量变化联系起来。',
+    formula: 'I = ∫F dt = Δp = mv₂ − mv₁',
+    related: ['动量守恒', '牛顿第二定律', '功'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-momentum-conservation',
+    name: '动量守恒',
+    english: 'Conservation of Momentum',
+    subject: '大学物理',
+    definition:
+      '系统所受合外力为零时，系统总动量保持不变。',
+    formula: 'Σmᵢvᵢ = 常量',
+    conditions: '合外力为零，或内力远大于外力（碰撞、爆炸等短时过程）。',
+    pitfalls: '动量是矢量，应分方向列守恒方程。',
+    related: ['动量定理', '牛顿第三定律', '机械能守恒'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-work',
+    name: '功',
+    english: 'Work',
+    subject: '大学物理',
+    definition:
+      '力沿位移方向的分量与位移的乘积，是能量转移或转化的量度。',
+    formula: 'W = ∫F·dr = Fs cosθ',
+    related: ['动能定理', '势能', '机械能守恒'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-work-energy-theorem',
+    name: '动能定理',
+    english: 'Work–Energy Theorem',
+    subject: '大学物理',
+    definition:
+      '合外力对物体做的总功等于物体动能的增量。',
+    formula: 'W_net = ½mv₂² − ½mv₁²',
+    related: ['功', '势能', '机械能守恒'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-potential-energy',
+    name: '势能',
+    english: 'Potential Energy',
+    subject: '大学物理',
+    definition:
+      '由相互作用物体间相对位置决定的能量，保守力做功等于势能的减少量。',
+    formula: 'W_保 = −ΔE_p,  E_p = mgh,  E_p = ½kx²',
+    conditions: '只对保守力（重力、弹力、静电力等）定义势能。',
+    related: ['机械能守恒', '功', '动能定理'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-mechanical-energy',
+    name: '机械能守恒',
+    english: 'Conservation of Mechanical Energy',
+    subject: '大学物理',
+    definition:
+      '只有保守力做功时，系统的动能与势能之和保持不变。',
+    formula: 'E_k + E_p = 常量',
+    conditions: '无摩擦等非保守力做功，或非保守力做功为零。',
+    related: ['势能', '动能定理', '简谐振动'],
+    modelId: 'phy-spring-energy',
+    ...VOL1,
+  },
+  {
+    key: 'phy-rigid-body-rotation',
+    name: '刚体定轴转动',
+    english: 'Rotation About a Fixed Axis',
+    aliases: ['刚体转动'],
+    subject: '大学物理',
+    definition:
+      '刚体绕固定轴转动时各点角速度相同，可用角位移、角速度和角加速度描述。',
+    formula: 'ω = dθ/dt,  α = dω/dt,  M = Iα',
+    related: ['转动惯量', '角动量', '牛顿第二定律'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-moment-of-inertia',
+    name: '转动惯量',
+    english: 'Moment of Inertia',
+    subject: '大学物理',
+    definition:
+      '刚体转动惯性的量度，取决于质量大小及其相对转轴的分布。',
+    formula: 'I = Σmᵢrᵢ² = ∫r²dm',
+    related: ['刚体定轴转动', '角动量', '动能定理'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-angular-momentum',
+    name: '角动量',
+    english: 'Angular Momentum',
+    subject: '大学物理',
+    definition:
+      '描述转动状态的物理量，等于位置矢量与动量的叉积；合外力矩为零时角动量守恒。',
+    formula: 'L = r × p = Iω',
+    conditions: '对固定参考点或定轴而言；合外力矩为零时守恒。',
+    related: ['转动惯量', '刚体定轴转动', '动量守恒'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-simple-harmonic-motion',
+    name: '简谐振动',
+    english: 'Simple Harmonic Motion',
+    aliases: ['简谐运动'],
+    subject: '大学物理',
+    definition:
+      '回复力与位移成正比且方向相反的振动，位移随时间按正弦或余弦规律变化。',
+    formula: 'x = A cos(ωt + φ),  ω = √(k/m)',
+    conditions: '无阻尼，回复力满足 F = −kx。',
+    related: ['阻尼振动', '受迫振动与共振', '机械能守恒'],
+    modelId: 'phy-shm',
+    ...VOL1,
+  },
+  {
+    key: 'phy-damped-oscillation',
+    name: '阻尼振动',
+    english: 'Damped Oscillation',
+    subject: '大学物理',
+    definition:
+      '存在阻力时振幅随时间逐渐衰减的振动，按阻尼大小分为欠阻尼、临界阻尼和过阻尼。',
+    formula: 'x = A₀e^(−βt)cos(ω′t + φ)',
+    conditions: '欠阻尼情形 0<β<ω₀，ω′=√(ω₀²−β²)；阻力与速度成正比。',
+    related: ['简谐振动', '受迫振动与共振', '机械能守恒'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-forced-oscillation',
+    name: '受迫振动与共振',
+    english: 'Forced Oscillation and Resonance',
+    aliases: ['共振'],
+    subject: '大学物理',
+    definition:
+      '系统在周期性外力驱动下的振动；驱动频率接近固有频率时振幅急剧增大，称为共振。',
+    formula: 'ω_res = √(ω₀² − 2β²)',
+    conditions: '线性阻尼系统，0<β<ω₀/√2（位移共振）；驱动频率可调。',
+    pitfalls: '有阻尼时共振频率略低于无阻尼固有频率。',
+    related: ['简谐振动', '阻尼振动', '机械波'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-mechanical-wave',
+    name: '机械波',
+    english: 'Mechanical Wave',
+    subject: '大学物理',
+    definition:
+      '机械振动在弹性介质中由近及远传播形成波，传播的是振动状态和能量，介质不随波迁移。',
+    formula: 'y(x,t) = A cos(kx − ωt + φ)',
+    related: ['波的叠加', '波速、波长与频率', '干涉', '驻波'],
+    modelId: 'phy-wave',
+    ...VOL1,
+  },
+  {
+    key: 'phy-wave-parameters',
+    name: '波速、波长与频率',
+    english: 'Wave Speed, Wavelength and Frequency',
+    subject: '大学物理',
+    definition:
+      '波速由介质性质决定，波长、频率与波速满足 v = λf；频率由波源决定，跨介质时不变。',
+    formula: 'v = λf = λ/T',
+    pitfalls: '波进入另一介质时频率不变，波速与波长都会改变。',
+    related: ['机械波', '驻波', '多普勒效应'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-wave-superposition',
+    name: '波的叠加',
+    english: 'Superposition of Waves',
+    aliases: ['波叠加原理'],
+    subject: '大学物理',
+    definition:
+      '几列波在同一介质中相遇时，任一点的振动为各波单独引起振动的矢量和。',
+    formula: 'y = y₁ + y₂',
+    conditions: '线性介质，波的振幅不过大。',
+    related: ['机械波', '干涉', '驻波'],
+    modelId: 'phy-wave',
+    ...VOL1,
+  },
+  {
+    key: 'phy-interference',
+    name: '干涉',
+    english: 'Interference',
+    aliases: ['波的干涉'],
+    subject: '大学物理',
+    definition:
+      '频率相同、振动方向相同且相位差恒定的两列相干波叠加，使某些位置始终加强、某些始终减弱。',
+    formula: 'Δφ = 2πΔr/λ + Δφ₀',
+    conditions: '相干条件：同频率、同振动方向、恒定相位差。',
+    related: ['波的叠加', '驻波', '机械波', '光的干涉'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-standing-wave',
+    name: '驻波',
+    english: 'Standing Wave',
+    subject: '大学物理',
+    definition:
+      '两列振幅相同、传播方向相反的相干波叠加形成的波形不移动的波，波节与波腹位置固定。',
+    formula: 'y = 2A cos(kx)cos(ωt)',
+    conditions: '两列相干波振幅相同、方向相反。',
+    pitfalls: '相邻波节间距为 λ/2，波节处质点始终静止。',
+    related: ['干涉', '波的叠加', '机械波', '波速、波长与频率'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-doppler-effect',
+    name: '多普勒效应',
+    english: 'Doppler Effect',
+    subject: '大学物理',
+    definition:
+      '波源与观察者相对运动时，接收频率偏离波源频率的现象；相互接近时接收频率升高。',
+    formula: 'f′ = f(v ± v_o)/(v ∓ v_s)',
+    conditions: '波源与观察者沿连线运动，介质静止。',
+    related: ['机械波', '波速、波长与频率', '干涉'],
+    ...VOL1,
+  },
+  {
+    key: 'phy-ideal-gas',
+    name: '理想气体',
+    english: 'Ideal Gas',
+    subject: '大学物理',
+    definition:
+      '分子本身体积与分子间作用力可忽略、只发生弹性碰撞的气体模型，满足状态方程 pV = nRT。',
+    formula: 'pV = nRT = Nk_BT',
+    conditions: '低压、高温，远离液化区域。',
+    related: ['热力学第一定律', '等温过程', '等容过程', '等压过程'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-first-law-thermodynamics',
+    name: '热力学第一定律',
+    english: 'First Law of Thermodynamics',
+    subject: '大学物理',
+    definition:
+      '系统内能的增量等于系统吸收的热量与系统对外做功之差，是能量守恒在热过程中的表述。',
+    formula: 'ΔU = Q − W',
+    conditions: '封闭系统（无物质交换）；Q 为系统吸热，W 为系统对外做功。',
+    pitfalls: '注意符号约定：系统吸热 Q 为正，系统对外做功 W 为正。',
+    related: ['理想气体', '等温过程', '等压过程', '热力学第二定律'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-isothermal-process',
+    name: '等温过程',
+    english: 'Isothermal Process',
+    subject: '大学物理',
+    definition:
+      '温度保持不变的热力学过程，理想气体等温时内能不变，吸收的热量全部用于对外做功。',
+    formula: 'pV = 常量,  W = nRT ln(V₂/V₁)',
+    conditions: '理想气体，过程缓慢且与恒温热源充分换热。',
+    related: ['等压过程', '等容过程', '理想气体', '热力学第一定律'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-isobaric-process',
+    name: '等压过程',
+    english: 'Isobaric Process',
+    subject: '大学物理',
+    definition:
+      '压力保持不变的热力学过程，理想气体吸收的热量一部分用于做功，一部分增加内能。',
+    formula: 'V/T = 常量,  Q_p = nC_pΔT',
+    conditions: '理想气体、封闭系统、准静态等压过程；C_p 在过程温度范围内近似恒定。',
+    related: ['等温过程', '等容过程', '热力学第一定律'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-isochoric-process',
+    name: '等容过程',
+    english: 'Isochoric Process',
+    subject: '大学物理',
+    definition:
+      '体积保持不变的热力学过程，系统不做体积功，吸收的热量全部用于增加内能。',
+    formula: 'p/T = 常量,  Q_V = nC_VΔT',
+    conditions: '理想气体、封闭系统、准静态等容过程；C_V 在过程温度范围内近似恒定。',
+    related: ['等压过程', '等温过程', '热力学第一定律'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-entropy',
+    name: '熵',
+    english: 'Entropy',
+    subject: '大学物理',
+    definition:
+      '衡量系统无序程度的状态函数，可逆过程中等于热量与温度之比的积分；孤立系统熵不减少。',
+    formula: 'dS = δQ_rev/T,  ΔS ≥ ∫δQ/T',
+    conditions: '沿可逆路径计算熵变，熵是状态函数。',
+    related: ['热力学第二定律', '热力学第一定律', '理想气体'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-second-law-thermodynamics',
+    name: '热力学第二定律',
+    english: 'Second Law of Thermodynamics',
+    subject: '大学物理',
+    definition:
+      '热量不可能自发地从低温物体传到高温物体而不引起其他变化；孤立系统的熵永不减少。',
+    formula: 'ΔS_孤立 ≥ 0',
+    related: ['熵', '热力学第一定律', '等温过程'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-coulombs-law',
+    name: '库仑定律',
+    english: "Coulomb's Law",
+    subject: '大学物理',
+    definition:
+      '真空中两静止点电荷间的静电力与电荷量乘积成正比、与距离平方成反比，方向沿二者连线。',
+    formula: 'F = kq₁q₂/r²,  k = 1/(4πε₀)',
+    conditions: '真空中的点电荷，且处于静止状态。',
+    related: ['电场强度', '电势', '高斯定理'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-electric-field',
+    name: '电场强度',
+    english: 'Electric Field Strength',
+    aliases: ['场强'],
+    subject: '大学物理',
+    definition:
+      '电场中某点的电场强度等于单位正试探电荷在该点所受的电场力，是矢量。',
+    formula: 'E = F/q₀,  E = kq/r²',
+    conditions:
+      'E=F/q₀ 中 q₀ 为正试探电荷且其引入不改变原场；E=kq/r² 仅适用于点电荷，r 为到场源的距离且 r≠0。',
+    related: ['库仑定律', '高斯定理', '电势'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-gauss-law',
+    name: '高斯定理',
+    english: "Gauss's Law",
+    aliases: ['高斯定律'],
+    subject: '大学物理',
+    definition:
+      '通过任意闭合曲面的电通量等于该曲面所包围电荷的代数和除以 ε₀。',
+    formula: '∮E·dA = Q_内/ε₀',
+    conditions: '静电场普遍成立，但用于求场强需具备对称性。',
+    related: ['电场强度', '库仑定律', '电势'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-electric-potential',
+    name: '电势',
+    english: 'Electric Potential',
+    subject: '大学物理',
+    definition:
+      '单位正电荷从该点移到电势零点时静电力所做的功，是标量，沿电场线方向逐渐降低。',
+    formula: 'V = kq/r,  E = −dV/dr',
+    conditions:
+      'V=kq/r 适用于点电荷，取无穷远为零电势且 r≠0；E=−dV/dr 适用于静电场（电势与场强均为空间分布）。',
+    related: ['电场强度', '库仑定律', '电容'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-capacitance',
+    name: '电容',
+    english: 'Capacitance',
+    subject: '大学物理',
+    definition:
+      '导体或电容器储存电荷能力的量度，等于所带电荷量与两极间电势差之比。',
+    formula: 'C = Q/U,  C = ε₀A/d（平行板）',
+    related: ['电势', '电场强度', '电流与电阻'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-current-resistance',
+    name: '电流与电阻',
+    english: 'Current and Resistance',
+    subject: '大学物理',
+    definition:
+      '电流是电荷定向移动的速率；电阻反映导体对电流的阻碍，宏观上满足欧姆定律 U = IR。',
+    formula: 'I = dQ/dt,  R = ρL/A,  U = IR',
+    conditions: '欧姆定律适用于线性电阻，且温度基本不变。',
+    related: ['电容', '磁场', '电磁感应'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-magnetic-field',
+    name: '磁场',
+    english: 'Magnetic Field',
+    subject: '大学物理',
+    definition:
+      '运动电荷或电流在周围空间产生的场，用磁感应强度 B 描述，对运动电荷施加洛伦兹力。',
+    formula: 'B = F/(qv sinθ)',
+    conditions:
+      '运动点电荷在均匀磁场中；v 与 B 不平行（θ≠0、π），F 为洛伦兹力的磁场分量。',
+    related: ['毕奥-萨伐尔定律', '安培力', '洛伦兹力'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-biot-savart',
+    name: '毕奥-萨伐尔定律',
+    english: 'Biot–Savart Law',
+    subject: '大学物理',
+    definition:
+      '电流元在空间某点产生的磁感应强度与电流元大小成正比、与到该点距离的平方成反比。',
+    formula: 'dB = μ₀I dl × r̂/(4πr²)',
+    conditions: '稳恒电流，真空或均匀磁介质。',
+    related: ['磁场', '安培力', '麦克斯韦方程组'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-ampere-force',
+    name: '安培力',
+    english: 'Magnetic Force on a Current-Carrying Wire',
+    subject: '大学物理',
+    definition:
+      '载流导线在磁场中受到的力，大小等于电流、导线长度、磁感应强度与夹角正弦的乘积。',
+    formula: 'F = ILB sinθ,  dF = I dl × B',
+    related: ['磁场', '洛伦兹力', '毕奥-萨伐尔定律'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-lorentz-force',
+    name: '洛伦兹力',
+    english: 'Lorentz Force',
+    subject: '大学物理',
+    definition:
+      '运动电荷在电磁场中受到的力，其中磁场部分始终垂直于速度，只改变运动方向而不做功。',
+    formula: 'F = q(E + v × B)',
+    pitfalls: '磁场力不做功，不改变电荷的动能。',
+    related: ['磁场', '安培力', '电磁感应'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-electromagnetic-induction',
+    name: '电磁感应',
+    english: 'Electromagnetic Induction',
+    subject: '大学物理',
+    definition:
+      '穿过回路的磁通量发生变化时产生感应电动势的现象，其大小与磁通量的变化率成正比。',
+    formula: 'ε = −dΦ/dt',
+    conditions: '回路磁通量发生变化，无论由 B、面积还是取向变化引起。',
+    related: ['楞次定律', '自感与互感', '麦克斯韦方程组'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-lenz-law',
+    name: '楞次定律',
+    english: "Lenz's Law",
+    subject: '大学物理',
+    definition:
+      '感应电流的磁场总是阻碍引起感应电流的磁通量变化，体现了能量守恒。',
+    formula: 'ε = −dΦ/dt（负号即楞次定律）',
+    related: ['电磁感应', '自感与互感', '磁场'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-self-mutual-inductance',
+    name: '自感与互感',
+    english: 'Self-Inductance and Mutual Inductance',
+    subject: '大学物理',
+    definition:
+      '自感是回路电流变化在自身引起感应电动势的现象；互感是一个回路的电流变化在邻近回路引起感应电动势。',
+    formula: 'ε_L = −L dI/dt,  ε₂₁ = −M dI₁/dt',
+    related: ['电磁感应', '楞次定律', '磁场'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-maxwell-equations',
+    name: '麦克斯韦方程组',
+    english: "Maxwell's Equations",
+    subject: '大学物理',
+    definition:
+      '描述电场与磁场如何产生及相互转化的四个基本方程，统一了电、磁与光现象。',
+    formula:
+      '∮E·dA = Q/ε₀;  ∮B·dA = 0;  ∮E·dl = −dΦ_B/dt;  ∮B·dl = μ₀I + μ₀ε₀dΦ_E/dt',
+    conditions:
+      '真空（或线性各向同性均匀介质）中的宏观电磁场；场量在积分区域内可微，第四式包含位移电流项。',
+    related: ['高斯定理', '电磁感应', '磁场'],
+    ...VOL2,
+  },
+  {
+    key: 'phy-geometric-optics',
+    name: '几何光学',
+    english: 'Geometric Optics',
+    subject: '大学物理',
+    definition:
+      '以光线沿直线传播为基础研究光的反射与折射，包括反射定律、折射定律和成像规律。',
+    formula: 'n₁sinθ₁ = n₂sinθ₂,  1/f = 1/u + 1/v',
+    conditions:
+      '几何光学近似（孔径远大于波长）；折射定律要求两介质界面为平面；透镜公式适用于薄透镜、近轴光线，u、v 按实正虚负约定。',
+    related: ['光的干涉', '光的衍射', '偏振'],
+    ...VOL3,
+  },
+  {
+    key: 'phy-optical-interference',
+    name: '光的干涉',
+    english: 'Interference of Light',
+    subject: '大学物理',
+    definition:
+      '两束相干光叠加时，光强在空间形成稳定的明暗相间条纹。',
+    formula: '明纹 δ = kλ,  暗纹 δ = (2k + 1)λ/2',
+    conditions: '两光源相干：同频率、同振动方向、恒定相位差。',
+    related: ['干涉', '光的衍射', '偏振'],
+    ...VOL3,
+  },
+  {
+    key: 'phy-diffraction',
+    name: '光的衍射',
+    english: 'Diffraction of Light',
+    aliases: ['衍射'],
+    subject: '大学物理',
+    definition:
+      '光绕过障碍物或通过狭缝后偏离直线传播、光强重新分布的现象。',
+    formula: 'a sinθ = kλ（单缝暗纹）',
+    conditions:
+      '夫琅禾费衍射（远场或透镜焦面观察）；a 为缝宽，k=±1,±2,…，k=0 对应中央明纹而非暗纹。',
+    related: ['光的干涉', '几何光学', '偏振'],
+    ...VOL3,
+  },
+  {
+    key: 'phy-polarization',
+    name: '偏振',
+    english: 'Polarization',
+    subject: '大学物理',
+    definition:
+      '光波的电场矢量振动方向在某一方向上占优的现象，表明光是横波。',
+    formula: 'I = I₀cos²θ（马吕斯定律）',
+    conditions: '马吕斯定律适用于线偏振光通过理想偏振片。',
+    related: ['光的干涉', '光的衍射', '麦克斯韦方程组'],
+    ...VOL3,
+  },
+  {
+    key: 'phy-photoelectric-effect',
+    name: '光电效应',
+    english: 'Photoelectric Effect',
+    subject: '大学物理',
+    definition:
+      '光照射金属表面使电子逸出的现象，存在截止频率，光电子最大初动能随频率增大而与光强无关。',
+    formula: 'hν = W + ½mv_max²',
+    pitfalls: '经典波动理论无法解释截止频率和光电发射的瞬时性。',
+    related: ['德布罗意波', '光的干涉', '偏振'],
+    ...VOL3,
+  },
+  {
+    key: 'phy-de-broglie-wave',
+    name: '德布罗意波',
+    english: 'de Broglie Wave',
+    aliases: ['物质波'],
+    subject: '大学物理',
+    definition:
+      '一切实物粒子都具有波动性，其德布罗意波长与粒子动量成反比。',
+    formula: 'λ = h/p',
+    conditions: '非相对论自由粒子（或可忽略势能影响的粒子）；p≠0，h 为普朗克常量。',
+    related: ['光电效应', '光的衍射', '光的干涉'],
+    ...VOL3,
+  },
+]

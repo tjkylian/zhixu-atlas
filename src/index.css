@@ -1,0 +1,1205 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- 全站排版 Tokens：字号、行高与字距 ---------- */
+:root {
+  --fs-hero: clamp(50px, 5.6vw, 68px);
+  --fs-page: clamp(27px, 3.2vw, 38px);
+  --fs-concept: clamp(24px, 2.4vw, 30px);
+  --fs-section: 19px;
+  --fs-body: 16px;
+  --fs-nav: 14.5px;
+  --fs-button: 15px;
+  --fs-meta: 13px;
+  --fs-chart: 12px;
+  --lh-body: 1.7;
+  --lh-tight: 1.3;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink;
+    font-size: var(--fs-body);
+    line-height: 1.65;
+    background-image:
+      linear-gradient(rgba(25, 25, 25, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(25, 25, 25, 0.035) 1px, transparent 1px);
+    background-size: 28px 28px;
+    background-position: -1px -1px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: rgba(242, 198, 46, 0.55);
+    color: #191919;
+  }
+
+  :focus-visible {
+    outline: 3px solid #2448d8;
+    outline-offset: 2px;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  [role='button']:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  summary:focus-visible {
+    outline: 3px solid #2448d8;
+    outline-offset: 2px;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #bfb6a0 transparent;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #bfb6a0;
+    border: 3px solid transparent;
+    background-clip: content-box;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  input,
+  textarea {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer components {
+  /* 瑞士式粗黑标题：紧凑字距，靠字重与比例建立秩序 */
+  .editorial-title {
+    @apply font-display;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+  }
+
+  /* 索引式栏目标签：01 / FIGURE */
+  .label-index {
+    @apply font-mono uppercase text-ink-muted;
+    font-size: var(--fs-meta);
+    letter-spacing: 0.1em;
+    line-height: 1.4;
+  }
+
+  /* ---------- 排版层级 ---------- */
+  .type-hero {
+    font-size: var(--fs-hero);
+    line-height: 0.94;
+    letter-spacing: -0.035em;
+    font-weight: 900;
+  }
+
+  .type-page {
+    font-size: var(--fs-page);
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+  }
+
+  .type-concept {
+    font-size: var(--fs-concept);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    font-weight: 800;
+  }
+
+  .type-section {
+    font-size: var(--fs-section);
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+    font-weight: 700;
+  }
+
+  .type-body {
+    font-size: var(--fs-body);
+    line-height: var(--lh-body);
+    color: #2f2d27;
+  }
+
+  .type-nav {
+    font-size: var(--fs-nav);
+    line-height: 1.4;
+    letter-spacing: 0;
+  }
+
+  .type-meta {
+    font-size: var(--fs-meta);
+    line-height: 1.5;
+    letter-spacing: 0.01em;
+  }
+
+  .type-caption {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  /* ---------- 统一按钮 ---------- */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 0 16px;
+    border: 2px solid #191919;
+    font-size: var(--fs-button);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: 0;
+    text-align: center;
+    cursor: pointer;
+    transition:
+      background-color 150ms linear,
+      color 150ms linear,
+      border-color 150ms linear,
+      transform 120ms linear;
+  }
+
+  .btn:active:not(:disabled) {
+    transform: translate(2px, 2px);
+  }
+
+  .btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    transform: none;
+  }
+
+  .btn-primary {
+    background: #191919;
+    color: #fbf8f0;
+  }
+
+  .btn-primary:hover:not(:disabled) {
+    background: #2448d8;
+    border-color: #2448d8;
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: #191919;
+  }
+
+  .btn-secondary:hover:not(:disabled) {
+    background: #f2c62e;
+  }
+
+  .btn-quiet {
+    border-color: rgba(25, 25, 25, 0.35);
+    background: transparent;
+    color: #3b3932;
+    font-weight: 500;
+  }
+
+  .btn-quiet:hover:not(:disabled) {
+    border-color: #191919;
+    background: rgba(242, 198, 46, 0.3);
+    color: #191919;
+  }
+
+  .btn-sm {
+    min-height: 36px;
+    padding: 0 12px;
+    font-size: var(--fs-meta);
+  }
+
+  .btn-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 2px solid #191919;
+    background: transparent;
+    color: #191919;
+    cursor: pointer;
+    transition: background-color 150ms linear;
+  }
+
+  .btn-icon:hover {
+    background: #f2c62e;
+  }
+
+  /* 模型操作提示：明确告诉用户这里可以拖动、可以调参 */
+  .model-hint {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: var(--fs-meta);
+    line-height: 1.5;
+    color: #2f2d27;
+  }
+
+  .model-hint::before {
+    content: '';
+    flex: none;
+    width: 8px;
+    height: 8px;
+    margin-top: 5px;
+    background: #2448d8;
+  }
+
+  @media (max-width: 767px) {
+    .btn,
+    .btn-sm {
+      min-height: 44px;
+      font-size: var(--fs-button);
+    }
+
+    .btn-icon {
+      width: 44px;
+      height: 44px;
+    }
+  }
+
+  /* 移动端图表：保持接近 1:1 的绘制比例，横向滑动查看完整图解，
+     避免 520 单位宽的坐标标注被强行压缩到 6–7px */
+  .model-swipe {
+    display: none;
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    width: max-content;
+    margin: 6px 0 0 8px;
+    padding: 2px 6px;
+    border: 1px solid rgba(25, 25, 25, 0.35);
+    background: rgba(251, 248, 240, 0.94);
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-size: 12px;
+    line-height: 1.4;
+    letter-spacing: 0.02em;
+    color: #3b3932;
+  }
+
+  @media (max-width: 767px) {
+    .model-stage {
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .model-stage > svg {
+      min-width: 520px;
+    }
+
+    .model-swipe {
+      display: block;
+    }
+  }
+
+  .hairline {
+    height: 1px;
+    background: rgba(25, 25, 25, 0.16);
+  }
+
+  /* 硬边纸页：1px 墨线 + 印刷投影，不做大圆角 */
+  .sheet {
+    @apply border border-ink/80 bg-surface shadow-sheet;
+  }
+
+  .row-link {
+    transition:
+      background-color 160ms linear,
+      transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 160ms linear;
+  }
+
+  .row-link:hover {
+    transform: translateX(3px);
+  }
+
+  /* 几何色块入场：从左向右裁切展开 */
+  .block-in {
+    animation: blockIn 620ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .block-rise {
+    animation: blockRise 560ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .rule-grow {
+    transform-origin: left center;
+    animation: ruleGrow 720ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .swiss-grid {
+    background-image:
+      linear-gradient(rgba(25, 25, 25, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(25, 25, 25, 0.05) 1px, transparent 1px);
+    background-size: 24px 24px;
+    background-position: -1px -1px;
+  }
+}
+
+/* ---------- 编辑器排版：安静的纸面，不参与海报式高饱和 ---------- */
+.tiptap {
+  /* 高度跟随正文增长，只保留最低编辑空间，避免短笔记被固定留白撑开 */
+  min-height: 240px;
+  outline: none;
+  font-size: 16.5px;
+  line-height: 1.78;
+  color: #191919;
+  caret-color: #2448d8;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+@media (max-width: 767px) {
+  .tiptap {
+    min-height: 210px;
+  }
+}
+
+.tiptap:focus-visible {
+  outline: none;
+}
+
+.tiptap > * + * {
+  margin-top: 0.85em;
+}
+
+.tiptap p {
+  margin: 0;
+}
+
+.tiptap h1 {
+  margin-top: 1.9em;
+  font-family: 'Helvetica Neue', Helvetica, Arial, 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  font-size: 1.62rem;
+  font-weight: 800;
+  line-height: 1.38;
+  letter-spacing: -0.035em;
+}
+
+.tiptap h2 {
+  margin-top: 1.7em;
+  font-family: 'Helvetica Neue', Helvetica, Arial, 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  font-size: 1.26rem;
+  font-weight: 750;
+  line-height: 1.45;
+  letter-spacing: -0.02em;
+}
+
+.tiptap h3 {
+  margin-top: 1.45em;
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.tiptap h1:first-child,
+.tiptap h2:first-child,
+.tiptap h3:first-child {
+  margin-top: 0;
+}
+
+.tiptap ul,
+.tiptap ol {
+  margin: 0.25em 0 0;
+  padding-left: 1.45em;
+}
+
+.tiptap ul {
+  list-style: disc;
+}
+
+.tiptap ol {
+  list-style: decimal;
+}
+
+.tiptap li {
+  margin: 0.3em 0;
+  padding-left: 0.2em;
+}
+
+.tiptap li > p {
+  margin: 0;
+}
+
+.tiptap li::marker {
+  color: #2448d8;
+}
+
+.tiptap blockquote {
+  margin: 1.15em 0;
+  border-left: 3px solid #2448d8;
+  background: rgba(36, 72, 216, 0.05);
+  padding: 0.7em 1.1em;
+  color: #3b3932;
+}
+
+.tiptap blockquote p {
+  margin: 0;
+}
+
+.tiptap strong {
+  font-weight: 750;
+  color: #191919;
+}
+
+/* 正文中已识别概念：明黄记号笔 + 克莱因蓝底线，安静但明确 */
+.tiptap .concept-hit {
+  border-radius: 0;
+  background-color: rgba(242, 198, 46, 0.24);
+  background-image: linear-gradient(to right, #2448d8, #2448d8);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 100% 1px;
+  cursor: pointer;
+  transition:
+    background-color 180ms linear,
+    background-size 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tiptap .concept-hit:hover {
+  background-color: rgba(242, 198, 46, 0.4);
+  background-size: 100% 2px;
+}
+
+/* 词库自动识别的学科术语：更轻的朱红底线 */
+.tiptap .glossary-hit {
+  border-radius: 0;
+  background-color: transparent;
+  background-image: linear-gradient(to right, #e64b35, #e64b35);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 100% 1px;
+  cursor: pointer;
+  transition: background-size 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tiptap .glossary-hit:hover {
+  background-size: 100% 2px;
+}
+
+/* ---------- 公式节点 ---------- */
+.tiptap .formula-node {
+  position: relative;
+  display: inline-block;
+  margin: 0 2px;
+  padding: 0 3px;
+  vertical-align: middle;
+  line-height: 1.2;
+  animation: formulaPop 280ms cubic-bezier(0.16, 1, 0.3, 1);
+  transition: background-color 160ms linear;
+}
+
+.tiptap .formula-node:hover {
+  background: rgba(36, 72, 216, 0.07);
+}
+
+.tiptap .formula-node.is-selected {
+  background: rgba(36, 72, 216, 0.1);
+  outline: 1px solid #2448d8;
+}
+
+.tiptap .formula-node .formula-render {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.tiptap .formula-node .formula-editor {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 60;
+  display: block;
+  width: 310px;
+  max-width: 78vw;
+  padding: 8px;
+  border: 1px solid #191919;
+  background: #fbf8f0;
+  box-shadow: 4px 4px 0 0 #191919;
+  animation: cardIn 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tiptap .formula-node .formula-editor-label {
+  display: block;
+  margin-bottom: 4px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12.5px;
+  letter-spacing: 0.04em;
+  color: #57534a;
+}
+
+.formula-preview .katex {
+  font-size: 1.08em;
+}
+
+.formula-preview.is-compact .katex {
+  font-size: 0.95em;
+}
+
+.formula-item-preview .katex {
+  font-size: 0.9em;
+}
+
+.tiptap .formula-node ::selection {
+  background: transparent;
+}
+
+.tiptap code {
+  background: rgba(25, 25, 25, 0.07);
+  padding: 0.1em 0.35em;
+  font-size: 0.9em;
+}
+
+/* 导入的代码块：保留换行与缩进，长行可横向滚动 */
+.tiptap pre {
+  margin: 1.1em 0;
+  padding: 0.85em 1.05em;
+  border: 1px solid rgba(25, 25, 25, 0.2);
+  border-left: 3px solid #2448d8;
+  background: #ece7d7;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono',
+    monospace;
+  font-size: 0.86em;
+  line-height: 1.7;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.tiptap pre code {
+  background: none;
+  padding: 0;
+  font-size: inherit;
+  color: #2c2a24;
+}
+
+.tiptap hr {
+  margin: 1.9em 0;
+  border: 0;
+  border-top: 1px solid rgba(25, 25, 25, 0.2);
+}
+
+.tiptap p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  color: #a29a88;
+  pointer-events: none;
+}
+
+/* ---------- 动效 ---------- */
+@keyframes pageIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform: translateY(9px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes formulaPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes blockIn {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes blockRise {
+  from {
+    clip-path: inset(100% 0 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes ruleGrow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.page-enter {
+  animation: pageIn 340ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.stagger-item {
+  animation: cardIn 340ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.stagger-1 {
+  animation-delay: 40ms;
+}
+.stagger-2 {
+  animation-delay: 90ms;
+}
+.stagger-3 {
+  animation-delay: 140ms;
+}
+.stagger-4 {
+  animation-delay: 190ms;
+}
+.stagger-5 {
+  animation-delay: 240ms;
+}
+.stagger-6 {
+  animation-delay: 290ms;
+}
+
+/* 知识脉络：卷宗展开与真实关系织线 */
+@keyframes weaveHeaderDrop {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes weaveTurn {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes weaveCardRise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes weaveThreadDraw {
+  from {
+    stroke-dashoffset: 90;
+    opacity: 0;
+  }
+  to {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+@keyframes weaveDetailIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.weave-header {
+  animation: weaveHeaderDrop 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.weave-turn {
+  animation: weaveTurn 400ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.weave-card-item {
+  animation: weaveCardRise 460ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.weave-thread-line {
+  stroke: #2448d8;
+  stroke-width: 1.4;
+  stroke-dasharray: 90;
+  stroke-dashoffset: 90;
+  animation: weaveThreadDraw 760ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.weave-detail {
+  animation: weaveDetailIn 360ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* 动态模型滑块：清晰轨道 + 墨黑方形滑块，保持图版质感但更容易抓取 */
+.model-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 22px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.model-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  background: rgba(26, 26, 26, 0.22);
+  border: 1px solid rgba(26, 26, 26, 0.25);
+}
+
+.model-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  margin-top: -7px;
+  border: 2px solid #1a1a1a;
+  background: #fbf8f0;
+  box-shadow: 0 0 0 1px #fbf8f0;
+  cursor: grab;
+}
+
+.model-slider:hover::-webkit-slider-thumb {
+  background: #f2c62e;
+}
+
+.model-slider::-webkit-slider-thumb:active {
+  background: #f2c62e;
+  cursor: grabbing;
+}
+
+.model-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #1a1a1a;
+  border-radius: 0;
+  background: #fbf8f0;
+  cursor: grab;
+}
+
+.model-slider:hover::-moz-range-thumb {
+  background: #f2c62e;
+}
+
+.model-slider::-moz-range-track {
+  height: 6px;
+  background: rgba(26, 26, 26, 0.22);
+}
+
+.model-slider:focus-visible {
+  outline: 3px solid #2448d8;
+  outline-offset: 3px;
+}
+
+/* 发现联系：真实笔记之间的短织线 */
+@keyframes noteThreadDraw {
+  from {
+    transform: scaleX(0);
+    opacity: 0.2;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+.note-thread-line {
+  transform-origin: left center;
+  animation: noteThreadDraw 540ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* ---------- 知序图版：科学海报的网格与图解 ---------- */
+.atlas-cover {
+  background-image:
+    linear-gradient(rgba(25, 25, 25, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(25, 25, 25, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: -1px -1px;
+}
+
+.plate-ground {
+  background-image:
+    linear-gradient(rgba(25, 25, 25, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(25, 25, 25, 0.055) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-position: -1px -1px;
+}
+
+.plate-sheet {
+  background: #fbf8f0;
+}
+
+/* SVG 图解：主线条沿路径生长，标注稍后浮现 */
+@keyframes plateDraw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes plateRegionIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes plateDotIn {
+  from {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.plate-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: plateDraw 1100ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.plate-region {
+  animation: plateRegionIn 700ms ease-out both;
+}
+
+.plate-dot {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: plateDotIn 420ms cubic-bezier(0.16, 1, 0.3, 1) 460ms both;
+}
+
+.plate-labels {
+  animation: plateRegionIn 620ms ease-out 280ms both;
+}
+
+/* 缩略图只保留几何，不渲染缩小后无法阅读的标注 */
+.plate-svg.is-thumb .plate-labels {
+  display: none;
+}
+
+/* 首页 → 知识脉络：整页建立，而不是瞬间切换 */
+@keyframes atlasEnter {
+  from {
+    opacity: 0;
+    transform: scale(1.008);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.atlas-enter {
+  animation: atlasEnter 340ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.weave-card-item::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgba(25, 25, 25, 0);
+  transition: box-shadow 200ms linear;
+}
+
+.weave-card-item:hover::after {
+  box-shadow: inset 0 0 0 1px rgba(25, 25, 25, 0.12);
+}
+
+/* ---------- 交互图版：单一滑块，方角、墨黑拇指 ---------- */
+.atlas-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: rgba(25, 25, 25, 0.16);
+  border-radius: 0;
+  cursor: pointer;
+}
+
+.atlas-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 15px;
+  height: 15px;
+  background: #191919;
+  border: 2px solid #fbf8f0;
+  box-shadow: 0 0 0 1px #191919;
+  cursor: grab;
+}
+
+.atlas-range::-moz-range-thumb {
+  width: 13px;
+  height: 13px;
+  background: #191919;
+  border: 2px solid #fbf8f0;
+  border-radius: 0;
+  box-shadow: 0 0 0 1px #191919;
+  cursor: grab;
+}
+
+.atlas-range:active::-webkit-slider-thumb {
+  cursor: grabbing;
+}
+
+.atlas-range:focus-visible {
+  outline: 2px solid #2448d8;
+  outline-offset: 3px;
+}
+
+/* 概念切换：只有真实内容变化时才短暂过渡 */
+@keyframes atlasSwapIn {
+  from {
+    opacity: 0.35;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes atlasPopIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.992);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.atlas-swap-in {
+  animation: atlasSwapIn 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.atlas-pop {
+  animation: atlasPopIn 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* ---------- 学科课程分类弹窗：Neo-Bauhaus 微交互 ---------- */
+.course-menu-in {
+  animation: courseMenuIn 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.course-menu-out {
+  animation: courseMenuOut 140ms cubic-bezier(0.4, 0, 1, 1) both;
+  pointer-events: none;
+}
+
+.course-indicator {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 0;
+  background: #2448d8;
+  transition:
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    height 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.course-item-wrap {
+  animation: courseItemIn 170ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.course-item-wrap-new {
+  overflow: hidden;
+  animation: courseItemExpand 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.course-option {
+  background: transparent;
+}
+
+.course-option-label,
+.course-option-arrow {
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.course-option.is-selected:hover .course-option-label,
+.course-option.is-selected:hover .course-option-arrow {
+  transform: none;
+}
+
+.course-option:not(.is-selected):hover {
+  background: rgba(242, 198, 46, 0.26);
+}
+
+.course-option:not(.is-selected):hover .course-option-label {
+  transform: translateX(3px);
+}
+
+.course-option:not(.is-selected):hover .course-option-arrow {
+  transform: translateX(2px);
+}
+
+.course-item-new {
+  animation: courseItemFlash 900ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.course-add-btn:focus-visible {
+  outline: 3px solid #2448d8;
+  outline-offset: 2px;
+}
+
+.count-swap {
+  animation: courseCountSwap 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes courseMenuIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes courseMenuOut {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.985);
+  }
+}
+
+@keyframes courseItemIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes courseItemExpand {
+  from {
+    max-height: 0;
+    opacity: 0;
+  }
+  to {
+    max-height: 2.5rem;
+    opacity: 1;
+  }
+}
+
+@keyframes courseItemFlash {
+  0%,
+  32% {
+    background: #f2c62e;
+    color: #191919;
+  }
+  58%,
+  100% {
+    background: transparent;
+    color: #ffffff;
+  }
+}
+
+@keyframes courseCountSwap {
+  from {
+    opacity: 0;
+    transform: translateY(-3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- 降低动态效果 ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .stagger-item,
+  .page-enter,
+  .weave-header,
+  .weave-turn,
+  .weave-card-item,
+  .weave-thread-line,
+  .weave-detail,
+  .note-thread-line,
+  .atlas-enter,
+  .atlas-swap-in,
+  .atlas-pop,
+  .plate-draw,
+  .plate-region,
+  .plate-dot,
+  .plate-labels,
+  .block-in,
+  .block-rise,
+  .rule-grow {
+    animation: none !important;
+  }
+}

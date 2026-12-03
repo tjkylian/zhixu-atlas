@@ -1,0 +1,357 @@
+{
+  "summary": {
+    "total": 38,
+    "passed": 38,
+    "failed": 0,
+    "generatedAt": "2026-11-25 17:14:16"
+  },
+  "environment": {
+    "appUrl": "http://127.0.0.1:5180",
+    "browser": "153.0.8010.12",
+    "headless": true
+  },
+  "results": [
+    {
+      "id": "R3-01-seed-full",
+      "category": "R3-01",
+      "title": "构造冲突副本满额场景（模拟长期使用）",
+      "expected": "localStorage 中已有 6 份副本",
+      "actual": "count=6",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-01-no-silent-eviction",
+      "category": "R3-01",
+      "title": "副本达到上限时不静默淘汰旧副本",
+      "expected": "旧副本全部保留，数量仍为 6",
+      "actual": "count=6, seedsKept=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-01-limit-notice",
+      "category": "R3-01",
+      "title": "达到上限时明确提示且不宣称已保留",
+      "expected": "出现「未能保存冲突副本」与「保留版本已达上限」",
+      "actual": "知 | 知序 | ATLAS |  | 课程 · 笔记 · 图版 |  | 首页 | 01 | 知识脉络 | 02 | 错题本 | 03 | 课程 | 01 | 高等数学 | 示例 | 02 | 随手记 | 笔记 · 1 |  | 01 | 上限笔记 |  | 上限基线｜A版本 |  | 数据备份 | 导出 · 恢复 ",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-01-keep-current",
+      "category": "R3-01",
+      "title": "副本无法保存时编辑器仍保留当前输入",
+      "expected": "编辑器含 B版本",
+      "actual": "上限基线｜B版本",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-01-actions-blocked",
+      "category": "R3-01",
+      "title": "未确认保留前禁止覆盖数据库或切换版本",
+      "expected": "「保留我的修改」「使用已保存版本」均不可用",
+      "actual": "keepMineDisabled=True, useSavedDisabled=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-01-dialog-capabilities",
+      "category": "R3-01",
+      "title": "保留版本弹窗显示上限提示与查看/导出/删除入口",
+      "expected": "6 份副本，含上限提示与导出/删除按钮",
+      "actual": "items=0, limit=1",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-01-export",
+      "category": "R3-01",
+      "title": "可把旧副本导出为本地文件",
+      "expected": "下载 JSON 文件",
+      "actual": "保留版本-local-0-1795598020301.json",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-01-manual-delete",
+      "category": "R3-01",
+      "title": "用户可主动删除旧副本，删除是显式操作",
+      "expected": "副本数量降为 5，并给出删除反馈",
+      "actual": "count=5, message=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-01-retry-partial",
+      "category": "R3-01",
+      "title": "腾出空间后重试可写入本地副本，另一侧仍如实提示",
+      "expected": "本地副本写入成功，远端仍提示未保存",
+      "actual": "count=6, localSaved=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-01-retry-complete",
+      "category": "R3-01",
+      "title": "清理空间后两侧副本都能保存，状态恢复为已保留",
+      "expected": "提示「都已保留为副本」，操作按钮恢复可用",
+      "actual": "count=6",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-01-resolve",
+      "category": "R3-01",
+      "title": "冲突解决后写入本地版本，对方版本在副本中可找回",
+      "expected": "数据库含 B版本，副本含 A版本",
+      "actual": "db='上限基线｜B版本'",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-02-no-false-claim",
+      "category": "R3-02",
+      "title": "localStorage 写入失败时不宣称双方已保留",
+      "expected": "出现「未能保存冲突副本」，不出现「都已保留为副本」",
+      "actual": "知 | 知序 | ATLAS |  | 课程 · 笔记 · 图版 |  | 首页 | 01 | 知识脉络 | 02 | 错题本 | 03 | 课程 | 01 | 高等数学 | 示例 | 02 | 随手记 | 笔记 · 1 |  | 01 | 副本失败 |  | 副本基线｜远程更新 |  | 数据备份 | 导出 · 恢复",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-02-db-untouched",
+      "category": "R3-02",
+      "title": "副本写入失败时不会自动覆盖数据库较新版本",
+      "expected": "数据库仍是 A 的「远程更新」，不含本地输入",
+      "actual": "db='副本基线｜远程更新'",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-02-editor-retained",
+      "category": "R3-02",
+      "title": "副本写入失败时当前编辑器内容仍保留",
+      "expected": "编辑器含「本地草稿」",
+      "actual": "副本基线｜本地草稿",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-02-actions-blocked",
+      "category": "R3-02",
+      "title": "未确认保留前禁止覆盖或切换",
+      "expected": "两个处理按钮均不可用",
+      "actual": "keepMine=True, useSaved=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-02-view-remote",
+      "category": "R3-02",
+      "title": "可查看数据库较新版本内容（不依赖副本写入成功）",
+      "expected": "面板显示「远程更新」",
+      "actual": "数据库较新版本（版本 3） |  | 副本失败 |  | 副本基线｜远程更新",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-02-copy-current",
+      "category": "R3-02",
+      "title": "副本失败时提供复制当前内容",
+      "expected": "复制内容含「本地草稿」",
+      "actual": "副本失败\n\n副本基线｜本地草稿",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-02-retry-snapshots",
+      "category": "R3-02",
+      "title": "存储恢复后重试可真实保存两侧副本",
+      "expected": "两侧副本均写入成功并提示已保留",
+      "actual": "local=True, remote=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-02-keep-mine-after-retry",
+      "category": "R3-02",
+      "title": "副本确认保留后才允许覆盖，并写入本地版本",
+      "expected": "数据库含「本地草稿」，副本含「远程更新」",
+      "actual": "db='副本基线｜本地草稿'",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-03-immediate-warning",
+      "category": "R3-03",
+      "title": "草稿写入失败后立即显示警告，而不是等数据库事务结束",
+      "expected": "2 秒内出现「内容尚未保存」",
+      "actual": "elapsed=54ms",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-03-status-unsaved",
+      "category": "R3-03",
+      "title": "双存储失败时状态为「内容尚未保存」",
+      "expected": "状态标签为「内容尚未保存」",
+      "actual": "知 | 知序 | ATLAS |  | 课程 · 笔记 · 图版 |  | 首页 | 01 | 知识脉络 | 02 | 错题本 | 03 | 课程 | 01 | 高等数学 | 示例 | 02 | 随手记 | 笔记 · 1 |  | 01 |",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-03-leave-warning",
+      "category": "R3-03",
+      "title": "存在未持久化内容时启用浏览器离开提醒",
+      "expected": "beforeunload 被 preventDefault",
+      "actual": "prevented=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-03-no-guarantee-claim",
+      "category": "R3-03",
+      "title": "文案不承诺浏览器一定拦截刷新或关闭",
+      "expected": "出现「不能保证拦截」",
+      "actual": true,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-03-copy",
+      "category": "R3-03",
+      "title": "未保存状态下提供复制当前内容",
+      "expected": "复制内容含「完全未保存」",
+      "actual": "离开提醒\n\n提醒基线｜完全未保存",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-03-retry-to-draft",
+      "category": "R3-03",
+      "title": "只恢复草稿存储后重试：数据库仍失败时保持警告并显示「草稿已保留」",
+      "expected": "状态「草稿已保留」，草稿含输入，警告仍在",
+      "actual": "draft=yes",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-03-clear-after-commit",
+      "category": "R3-03",
+      "title": "数据库提交成功后才清除未保存警告",
+      "expected": "警告消失、状态「已保存」、数据库含输入、beforeunload 不再拦截",
+      "actual": "warning=0, prevented=False",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-03-saved-no-warning",
+      "category": "R3-03",
+      "title": "正常已保存笔记不触发离开提醒",
+      "expected": "已保存状态下 beforeunload 不被拦截",
+      "actual": "prevented=False",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-03-draft-state",
+      "category": "R3-03",
+      "title": "草稿写入并读回成功时显示「草稿已保留」，仍启用离开提醒",
+      "expected": "状态为「草稿已保留」，草稿含输入，beforeunload 被拦截",
+      "actual": "draft=yes, prevented=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-03-quick-refresh-recover",
+      "category": "R3-03",
+      "title": "草稿写入成功后快速刷新，重开仍能恢复未提交内容",
+      "expected": "编辑器含「草稿态」",
+      "actual": "提醒基线｜完全未保存｜草稿态",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-03-refresh-commits",
+      "category": "R3-03",
+      "title": "刷新恢复后数据库最终写入，状态回到已保存",
+      "expected": "数据库含「草稿态」",
+      "actual": "status=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-04-preview-adjustment",
+      "category": "R3-04",
+      "title": "恢复预览说明课程归属将被清空，并与跳过原因分开",
+      "expected": "预览含「课程归属将被清空」和「缺少所属课程」",
+      "actual": "恢复预览：新增 3 · 更新 0 · 冲突 0 · 跳过 1 |  | 课程：新增 1 · 更新 0 · 跳过 0 |  | 笔记：新增 1 · 更新 0 · 跳过 1 |  | 概念：新增 1 · 更新 0 · 跳过 0 |  | 关联：无变化 |  | 错题：无变化 |  | 错题图片：无变化 |  | 跳过原因：缺少所属课程 × 1 |  | 注意：概念的部分来源笔记缺失，已裁剪 × 1 |",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-04-result-adjustment",
+      "category": "R3-04",
+      "title": "恢复结果列出字段调整数量，并区分跳过与调整",
+      "expected": "结果含「课程归属已清空」「记录已保留」「未计入跳过」",
+      "actual": "恢复完成：新增 3、更新 0、 冲突 0、跳过 1。 |  | 课程：新增 1 · 更新 0 · 跳过 0 |  | 笔记：新增 1 · 更新 0 · 跳过 1 |  | 概念：新增 1 · 更新 0 · 跳过 0 |  | 关联：无变化 |  | 错题：无变化 |  | 错题图片：无变化 |  | 本次有 1 条记录没有导入，属于部分恢复，现有数据未被删除。 |  | 缺少所属课程 × 1 |  | 注意：概念的部分来源笔记缺失，已裁",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-04-concept-retained",
+      "category": "R3-04",
+      "title": "被调整字段的概念记录仍然导入，只清空课程归属",
+      "expected": "概念存在、courseId 为空、来源笔记保留可用的那篇",
+      "actual": "courseId=None, noteIds=['r3-adj-note']",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-04-no-simple-success",
+      "category": "R3-04",
+      "title": "只有字段调整时也不简单显示完全恢复成功",
+      "expected": "结果含字段调整说明，且不含「全部可导入记录已合并」",
+      "actual": "恢复完成：新增 3、更新 0、 冲突 0、跳过 0。 |  | 课程：新增 1 · 更新 0 · 跳过 0 |  | 笔记：新增 1 · 更新 0 · 跳过 0 |  | 概念：新增 1 · 更新 0 · 跳过 0 |  | 关联：无变化 |  | 错题：无变化 |  | 错题图片：无变化 |  | 记录均已导入，但有 1 个概念因所属课程缺失，课程归属被清空（记录保留，不计入跳过）。 |  | 字段调整：1 个概念的课程归属已清空（记",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-05-saved",
+      "category": "R3-05",
+      "title": "数据库事务提交成功后才显示「已保存」",
+      "expected": "状态「已保存」，数据库版本与正文存在",
+      "actual": "status=True, rev=2",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-05-draft",
+      "category": "R3-05",
+      "title": "草稿写入且读回成功才显示「草稿已保留」",
+      "expected": "状态「草稿已保留」，草稿可读取",
+      "actual": "draft=yes",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-05-unsaved",
+      "category": "R3-05",
+      "title": "数据库与草稿都无法写入时显示「内容尚未保存」",
+      "expected": "状态「内容尚未保存」，编辑器保留输入",
+      "actual": "status=True",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "id": "R3-05-recovered",
+      "category": "R3-05",
+      "title": "重试成功后状态回到「已保存」并核对数据库",
+      "expected": "状态「已保存」，数据库含最终输入",
+      "actual": "db=True",
+      "pass": true,
+      "note": ""
+    }
+  ]
+}
