@@ -26,6 +26,6 @@
 ### 文档
 
 - 重写 README，补齐界面截图、内置内容规模、技术栈与数据隐私说明。
-- 补充 LICENSE（保留所有权利）、`.nvmrc`、`.editorconfig` 与本更新日志。
+- 补充 LICENSE（MIT）、`.nvmrc`、`.editorconfig` 与本更新日志。
 
 [V0.1.0]: https://github.com/tjkylian/zhixu-atlas/releases/tag/v0.1.0

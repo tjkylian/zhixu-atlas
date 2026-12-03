@@ -21,7 +21,11 @@
 
 <p align="center"><strong>当前版本 V0.1.0 · 本阶段功能定稿</strong></p>
 
-> 在线体验：<https://37mhr622naqqrpwm3wh.traesite.cn>
+> **在线体验**：<https://37mhr622naqqrpwm3wh.traesite.cn>
+>
+> **版本**：V0.1.0　·　**技术栈**：React 18 + TypeScript + Vite 5 + Tailwind CSS
+>
+> **AI 声明**：本项目使用 Trae / AI 辅助开发，核心设计、内容组织、验收由作者完成。
 
 ---
 
@@ -240,7 +244,7 @@ tests/
 
 ## 许可证
 
-本项目**保留所有权利**（All Rights Reserved）。未经作者书面许可，不得复制、修改、分发、公开传播或用于商业用途。详见 [LICENSE](LICENSE)。
+本项目采用 [MIT 许可证](LICENSE)。Copyright (c) 2026 tjkylian。
 
 ---
 

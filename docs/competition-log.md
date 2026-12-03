@@ -1091,5 +1091,5 @@ src/
 - 缺陷与修复：手机横屏 844×390 下，侧栏头部+导航+搜索+底部合计高于视口，且侧栏本身不可滚动，导致「关于知序」「数据备份」被裁切、点不到。修复：底部固定，导航+搜索+课程/笔记列表移入 `min-h-0 flex-1 overflow-y-auto` 滚动区。
 - 部署：`dep_6b1172609d338c649ab38bc2`，资源版本 `dc9a9628ee294feab2cabd967fc03bb5`，入口 `index-BvsCbrmQ.js`，44 s 成功，状态 9 / 进度 100%，截图已刷新。
 - 公网验收（`verify_final_public.py`）：首页引用本次版本资源；844×390 下「数据备份」位于视口内（top 286 / bottom 329 / 屏高 390），可打开备份弹层与「关于知序」；无脚本错误。`FAILS: none`。
-- 仓库：重写 README；补齐 `LICENSE`（保留所有权利）、`.nvmrc`、`.editorconfig`、`CHANGELOG.md`；提交并推送，Git 标签 `v0.1.0`。
+- 仓库：重写 README；补齐 `LICENSE`（MIT）、`.nvmrc`、`.editorconfig`、`CHANGELOG.md`；提交并推送，Git 标签 `v0.1.0`。
 
